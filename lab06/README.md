@@ -132,7 +132,7 @@ lms load google/gemma-4-e4b --context-length 8192 --gpu 0.65 --identifier lab-ge
 lms load text-embedding-bge-m3 --gpu off -y
 ```
 
-Для ЛР1 генераторы запускаются по очереди; для ЛР7–9 необходимы Qwen и BGE-M3; для ЛР10–11 — Gemma и BGE-M3. Для облака задайте `OPENROUTER_API_KEY` в окружении. В `.env.example` ключ пуст; файл автоматически не загружается.
+Для ЛР1 генераторы запускаются по очереди: `python src/main.py --run --model lab-qwen`, затем после смены загруженной модели `python src/main.py --run --model lab-gemma`; для ЛР7–9 необходимы Qwen и BGE-M3; для ЛР10–11 — Gemma и BGE-M3. Для облака задайте `OPENROUTER_API_KEY` в окружении. В `.env.example` ключ пуст; файл автоматически не загружается.
 
 В ЛР11: `python src/main.py --self-test` и `python src/main.py --demo`. Имитация не заменяет реальный запуск. Для ЛР5 отдельный интерактивный прототип: `python src/local_assistant.py`.
 
@@ -143,3 +143,22 @@ lms load text-embedding-bge-m3 --gpu off -y
 - [LM Studio OpenAI-compatible API](https://lmstudio.ai/docs/developer/openai-compat)
 - [LM Studio tool use](https://lmstudio.ai/docs/developer/openai-compat/tools)
 - [OpenRouter models API](https://openrouter.ai/api/v1/models)
+
+
+## Сохранённые файлы
+
+- [cloud_availability.csv](results/cloud_availability.csv)
+- [cloud_availability.json](results/cloud_availability.json)
+- [cloud_model_info.json](results/cloud_model_info.json)
+- [environment.json](results/environment.json)
+- [lab06_cloud.csv](results/lab06_cloud.csv)
+- [lab06_cloud.json](results/lab06_cloud.json)
+- [lab06_extended.csv](results/lab06_extended.csv)
+- [lab06_extended.json](results/lab06_extended.json)
+- [lab06_latency.png](results/lab06_latency.png)
+- [lab06_local.csv](results/lab06_local.csv)
+- [lab06_local.json](results/lab06_local.json)
+- [lab06_manual.csv](results/lab06_manual.csv)
+- [lab06_manual.json](results/lab06_manual.json)
+- [lab06_quality.png](results/lab06_quality.png)
+- [metrics.json](results/metrics.json)

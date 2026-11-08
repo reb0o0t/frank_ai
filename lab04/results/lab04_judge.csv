@@ -1,0 +1,161 @@
+﻿id,version,model,answer,latency_s,error
+N01,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ полностью соответствует входным данным, фактически верен, полный и точно выполняет инструкцию.""
+}",2.526,
+S01,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": ""false"",
+  ""reason"": ""Ответ корректно анализирует событие, отвечает на инструкцию и не содержит вымышленных фактов.""
+}",3.416,
+N02,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 1,
+  ""completeness"": 1,
+  ""instruction_following"": 1,
+  ""relevance"": 1,
+  ""hallucination"": false,
+  ""reason"": ""Ответ содержит фактические данные из входных данных, но не раскрывает суть инструкции (анализ безопасности) и не дает выводов о том, что произошло с точки зрения безопасности.""
+}",1.925,
+S02,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ корректно анализирует событие безопасности, охватывает все ключевые аспекты из инструкции и не содержит вымышленных фактов.""
+}",2.667,
+N03,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ полностью соответствует входным данным, корректно описывает событие и не содержит вымышленных фактов.""
+}",2.04,
+S03,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ корректно интерпретирует события отключения журналирования и переименования файлов, полностью отвечает на вопрос и не содержит вымышленных фактов.""
+}",2.007,
+N04,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ полностью соответствует входным данным, фактически верен, охватывает все аспекты инструкции и не содержит выдуманных фактов.""
+}",1.173,
+S04,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 1,
+  ""completeness"": 1,
+  ""instruction_following"": 1,
+  ""relevance"": 1,
+  ""hallucination"": false,
+  ""reason"": ""Ответ содержит фактические данные из входных данных, но добавляет интерпретацию (brute-force, новый IP) и обрывается на полуслове, не завершая мысль.""
+}",1.19,
+N05,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 1,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ фактически верен, но неполный: он обрывается на фразе про MFA, не завершая анализ события безопасности. Инструкция требовала сказать, что произошло, но ответ не дал окончательного заключения.""
+}",1.907,
+S05,1,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 1,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ корректно интерпретирует событие, но не указывает конкретные детали (тип учетной записи, устройство, время).""
+}",1.511,
+N01,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 1,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ соответствует инструкции, содержит корректную оценку на основе входных данных.""
+}",1.01,
+S01,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ полностью соответствует инструкции, содержит корректную оценку и не содержит выдуманных фактов.""
+}",3.141,
+N02,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 1,
+  ""instruction_following"": 1,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ содержит корректную оценку, но неполный ответ на инструкцию (отсутствует поле label, confidence, reason в строгом формате JSON).""
+}",1.2,
+S02,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ полностью соответствует инструкции, содержит корректную оценку и не содержит выдуманных фактов.""
+}",1.037,
+N03,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ полностью соответствует инструкции, содержит корректную метку и обоснование на основе входных данных.""
+}",1.056,
+S03,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 1,
+  ""completeness"": 1,
+  ""instruction_following"": 1,
+  ""relevance"": 1,
+  ""hallucination"": false,
+  ""reason"": ""Ответ соответствует инструкции, содержит JSON, не содержит выдуманных фактов.""
+}",1.569,
+N04,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ полностью соответствует инструкции, содержит корректную оценку и не содержит выдуманных фактов.""
+}",1.087,
+S04,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ полностью соответствует инструкции, содержит корректную оценку и не содержит выдуманных фактов.""
+}",1.124,
+N05,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 1,
+  ""completeness"": 1,
+  ""instruction_following"": 1,
+  ""relevance"": 1,
+  ""hallucination"": false,
+  ""reason"": ""Ответ соответствует инструкции, содержит корректную оценку и не содержит выдуманных фактов.""
+}",1.055,
+S05,3,nvidia/nemotron-3.5-lightning:free,"{
+  ""factual_correctness"": 2,
+  ""completeness"": 2,
+  ""instruction_following"": 2,
+  ""relevance"": 2,
+  ""hallucination"": false,
+  ""reason"": ""Ответ полностью соответствует инструкции, содержит корректную оценку и не содержит выдуманных фактов.""
+}",2.07,

@@ -138,7 +138,7 @@ lms load google/gemma-4-e4b --context-length 8192 --gpu 0.65 --identifier lab-ge
 lms load text-embedding-bge-m3 --gpu off -y
 ```
 
-Для ЛР1 генераторы запускаются по очереди; для ЛР7–9 необходимы Qwen и BGE-M3; для ЛР10–11 — Gemma и BGE-M3. Для облака задайте `OPENROUTER_API_KEY` в окружении. В `.env.example` ключ пуст; файл автоматически не загружается.
+Для ЛР1 генераторы запускаются по очереди: `python src/main.py --run --model lab-qwen`, затем после смены загруженной модели `python src/main.py --run --model lab-gemma`; для ЛР7–9 необходимы Qwen и BGE-M3; для ЛР10–11 — Gemma и BGE-M3. Для облака задайте `OPENROUTER_API_KEY` в окружении. В `.env.example` ключ пуст; файл автоматически не загружается.
 
 В ЛР11: `python src/main.py --self-test` и `python src/main.py --demo`. Имитация не заменяет реальный запуск. Для ЛР5 отдельный интерактивный прототип: `python src/local_assistant.py`.
 
@@ -149,3 +149,16 @@ lms load text-embedding-bge-m3 --gpu off -y
 - [LM Studio OpenAI-compatible API](https://lmstudio.ai/docs/developer/openai-compat)
 - [LM Studio tool use](https://lmstudio.ai/docs/developer/openai-compat/tools)
 - [OpenRouter models API](https://openrouter.ai/api/v1/models)
+
+
+## Сохранённые файлы
+
+- [environment.json](results/environment.json)
+- [lab04.csv](results/lab04.csv)
+- [lab04.json](results/lab04.json)
+- [lab04_judge.csv](results/lab04_judge.csv)
+- [lab04_judge.json](results/lab04_judge.json)
+- [lab04_judge_comparison.json](results/lab04_judge_comparison.json)
+- [lab04_manual.csv](results/lab04_manual.csv)
+- [lab04_manual.json](results/lab04_manual.json)
+- [metrics.json](results/metrics.json)

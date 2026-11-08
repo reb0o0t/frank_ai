@@ -1,0 +1,4 @@
+﻿model,status,latency_s,error,provider,answer
+recursive/flint-v1.0:free,400,3.069,Reasoning is mandatory for this endpoint and cannot be disabled.,,
+nvidia/nemotron-3.5-lightning:free,200,3.661,,,Москва
+liquid/lfm-2.5-2.6b:free,400,3.22,Reasoning is mandatory for this endpoint and cannot be disabled.,,

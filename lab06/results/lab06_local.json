@@ -1,0 +1,557 @@
+[
+  {
+    "id": 1,
+    "repeat": 1,
+    "answer": "Хеширование - это преобразование данных в уникальный код, без обратного процесса. Симметричное шифрование - это заменение информации так, чтобы только владелец ключей мог ее расшифровать.",
+    "message": {
+      "role": "assistant",
+      "content": "Хеширование - это преобразование данных в уникальный код, без обратного процесса. Симметричное шифрование - это заменение информации так, чтобы только владелец ключей мог ее расшифровать.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 57,
+      "total_tokens": 120,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.7935145999999804,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 2,
+    "repeat": 1,
+    "answer": "Критично.\n\nОбъяснение: После 15 неудачных попыток входа с одного IP-адреса, а затем успешного входа администратора, это указывает на высокий уровень подозрения к возможной атаке или взлому.",
+    "message": {
+      "role": "assistant",
+      "content": "Критично.\n\nОбъяснение: После 15 неудачных попыток входа с одного IP-адреса, а затем успешного входа администратора, это указывает на высокий уровень подозрения к возможной атаке или взлому.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 66,
+      "total_tokens": 142,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9219481000000087,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 3,
+    "repeat": 1,
+    "answer": "1. Учебная сеть внедрила MFA для защиты.\n2. Администраторы имеют отдельные учётные записи.\n3. Ежедневно создается резервная копия, а восстановление проверяется ежемесячно.",
+    "message": {
+      "role": "assistant",
+      "content": "1. Учебная сеть внедрила MFA для защиты.\n2. Администраторы имеют отдельные учётные записи.\n3. Ежедневно создается резервная копия, а восстановление проверяется ежемесячно.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 67,
+      "total_tokens": 175,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9532546000009461,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Сожми в 3 тезиса: В учебной сети включили MFA. Администраторы получают отдельные учётные записи. Резервные копии создаются ежедневно. Восстановление проверяется ежемесячно. События входа поступают в SIEM."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 4,
+    "repeat": 1,
+    "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 93,
+      "completion_tokens": 65,
+      "total_tokens": 158,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.03346959999908,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 5,
+    "repeat": 1,
+    "answer": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```\n\nЭта функция принимает строку `text` и ожидаемый шестнадцатеричный код `expected_hex`, проверяет их SHA-256 совпадение, и возвращает True если они совпадают.",
+    "message": {
+      "role": "assistant",
+      "content": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```\n\nЭта функция принимает строку `text` и ожидаемый шестнадцатеричный код `expected_hex`, проверяет их SHA-256 совпадение, и возвращает True если они совпадают.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 64,
+      "completion_tokens": 93,
+      "total_tokens": 157,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.3145143000001553,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Напиши Python-функцию sha256_matches(text, expected_hex), которая проверяет SHA-256 строки UTF-8. Верни код."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 1,
+    "repeat": 2,
+    "answer": "Хеширование - это преобразование данных в уникальный код, неизменяемый без исходных данных. Симметричное шифрование - это заменяющее или добавляющее к сообщению ключевое значение для его расшифровки.",
+    "message": {
+      "role": "assistant",
+      "content": "Хеширование - это преобразование данных в уникальный код, неизменяемый без исходных данных. Симметричное шифрование - это заменяющее или добавляющее к сообщению ключевое значение для его расшифровки.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 64,
+      "total_tokens": 127,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8918775000001915,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 2,
+    "repeat": 2,
+    "answer": "Подозрительно\n\nОбъяснение: После 15 неудачных попыток входа с одного IP-адреса, а затем успешного входа администратора, можно предположить, что это может быть атакой на систему безопасности. Это может указывать на то, что кто-то пытался проникнуть в систему через несанкционированный IP-адрес или использует методы, которые обычно используют хакеры для обнаружения слабостей системы.",
+    "message": {
+      "role": "assistant",
+      "content": "Подозрительно\n\nОбъяснение: После 15 неудачных попыток входа с одного IP-адреса, а затем успешного входа администратора, можно предположить, что это может быть атакой на систему безопасности. Это может указывать на то, что кто-то пытался проникнуть в систему через несанкционированный IP-адрес или использует методы, которые обычно используют хакеры для обнаружения слабостей системы.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 117,
+      "total_tokens": 193,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.6340980000004492,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 3,
+    "repeat": 2,
+    "answer": "1. В учебной сети внедрена MFA для администраторов.\n2. Ежедневные резервные копии создаются и проверяются ежемесячно.\n3. События входа в систему собираются в SIEM.",
+    "message": {
+      "role": "assistant",
+      "content": "1. В учебной сети внедрена MFA для администраторов.\n2. Ежедневные резервные копии создаются и проверяются ежемесячно.\n3. События входа в систему собираются в SIEM.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 64,
+      "total_tokens": 172,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8951833999999508,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Сожми в 3 тезиса: В учебной сети включили MFA. Администраторы получают отдельные учётные записи. Резервные копии создаются ежедневно. Восстановление проверяется ежемесячно. События входа поступают в SIEM."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 4,
+    "repeat": 2,
+    "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"login\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"login\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 93,
+      "completion_tokens": 63,
+      "total_tokens": 156,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.869516200000362,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 5,
+    "repeat": 2,
+    "answer": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```\n\nЭта функция принимает строку `text` и ожидаемый шестнадцатеричный код `expected_hex`, проверяет их SHA-256 совпадение, и возвращает `True` если они совпадают.",
+    "message": {
+      "role": "assistant",
+      "content": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```\n\nЭта функция принимает строку `text` и ожидаемый шестнадцатеричный код `expected_hex`, проверяет их SHA-256 совпадение, и возвращает `True` если они совпадают.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 64,
+      "completion_tokens": 95,
+      "total_tokens": 159,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.4226008000005095,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Напиши Python-функцию sha256_matches(text, expected_hex), которая проверяет SHA-256 строки UTF-8. Верни код."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 1,
+    "repeat": 3,
+    "answer": "Хеширование - это преобразование данных в уникальный код, не обратимый. Симметричное шифрование - это замена символов исходного текста на другие, чтобы скрыть его содержание.",
+    "message": {
+      "role": "assistant",
+      "content": "Хеширование - это преобразование данных в уникальный код, не обратимый. Симметричное шифрование - это замена символов исходного текста на другие, чтобы скрыть его содержание.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 55,
+      "total_tokens": 118,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8040971999998874,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 2,
+    "repeat": 3,
+    "answer": "Подозрительно.\n\nОбъяснение: После 15 неудачных попыток входа с одного IP-адреса, а затем успешного входа администратора, можно предположить, что это может быть следствием междугородной связи или использования поддельного IP-адреса.",
+    "message": {
+      "role": "assistant",
+      "content": "Подозрительно.\n\nОбъяснение: После 15 неудачных попыток входа с одного IP-адреса, а затем успешного входа администратора, можно предположить, что это может быть следствием междугородной связи или использования поддельного IP-адреса.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 75,
+      "total_tokens": 151,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.0702686000004178,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 3,
+    "repeat": 3,
+    "answer": "1. Учебная сеть внедрила MFA для администраторов.\n2. Резервные копии создаются ежедневно, а восстановление проверяется ежемесячно.\n3. Входные события отслеживаются в SIEM.",
+    "message": {
+      "role": "assistant",
+      "content": "1. Учебная сеть внедрила MFA для администраторов.\n2. Резервные копии создаются ежедневно, а восстановление проверяется ежемесячно.\n3. Входные события отслеживаются в SIEM.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 69,
+      "total_tokens": 177,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9778988999987632,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Сожми в 3 тезиса: В учебной сети включили MFA. Администраторы получают отдельные учётные записи. Резервные копии создаются ежедневно. Восстановление проверяется ежемесячно. События входа поступают в SIEM."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 4,
+    "repeat": 3,
+    "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 93,
+      "completion_tokens": 65,
+      "total_tokens": 158,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.0003014999983861,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 5,
+    "repeat": 3,
+    "answer": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 64,
+      "completion_tokens": 39,
+      "total_tokens": 103,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.5643643999992491,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Напиши Python-функцию sha256_matches(text, expected_hex), которая проверяет SHA-256 строки UTF-8. Верни код."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  }
+]

@@ -135,7 +135,7 @@ lms load google/gemma-4-e4b --context-length 8192 --gpu 0.65 --identifier lab-ge
 lms load text-embedding-bge-m3 --gpu off -y
 ```
 
-Для ЛР1 генераторы запускаются по очереди; для ЛР7–9 необходимы Qwen и BGE-M3; для ЛР10–11 — Gemma и BGE-M3. Для облака задайте `OPENROUTER_API_KEY` в окружении. В `.env.example` ключ пуст; файл автоматически не загружается.
+Для ЛР1 генераторы запускаются по очереди: `python src/main.py --run --model lab-qwen`, затем после смены загруженной модели `python src/main.py --run --model lab-gemma`; для ЛР7–9 необходимы Qwen и BGE-M3; для ЛР10–11 — Gemma и BGE-M3. Для облака задайте `OPENROUTER_API_KEY` в окружении. В `.env.example` ключ пуст; файл автоматически не загружается.
 
 В ЛР11: `python src/main.py --self-test` и `python src/main.py --demo`. Имитация не заменяет реальный запуск. Для ЛР5 отдельный интерактивный прототип: `python src/local_assistant.py`.
 
@@ -146,3 +146,51 @@ lms load text-embedding-bge-m3 --gpu off -y
 - [LM Studio OpenAI-compatible API](https://lmstudio.ai/docs/developer/openai-compat)
 - [LM Studio tool use](https://lmstudio.ai/docs/developer/openai-compat/tools)
 - [OpenRouter models API](https://openrouter.ai/api/v1/models)
+
+
+## Сохранённые файлы
+
+- [dense_1200_100_k4.csv](results/dense_1200_100_k4.csv)
+- [dense_1200_100_k4.json](results/dense_1200_100_k4.json)
+- [dense_300_100_k4.csv](results/dense_300_100_k4.csv)
+- [dense_300_100_k4.json](results/dense_300_100_k4.json)
+- [dense_600_0_k4.csv](results/dense_600_0_k4.csv)
+- [dense_600_0_k4.json](results/dense_600_0_k4.json)
+- [dense_600_100_k2.csv](results/dense_600_100_k2.csv)
+- [dense_600_100_k2.json](results/dense_600_100_k2.json)
+- [dense_600_100_k4.csv](results/dense_600_100_k4.csv)
+- [dense_600_100_k4.json](results/dense_600_100_k4.json)
+- [dense_600_100_k8.csv](results/dense_600_100_k8.csv)
+- [dense_600_100_k8.json](results/dense_600_100_k8.json)
+- [dense_600_200_k4.csv](results/dense_600_200_k4.csv)
+- [dense_600_200_k4.json](results/dense_600_200_k4.json)
+- [environment.json](results/environment.json)
+- [hybrid_600_100_k4.csv](results/hybrid_600_100_k4.csv)
+- [hybrid_600_100_k4.json](results/hybrid_600_100_k4.json)
+- [lab07_09_search.csv](results/lab07_09_search.csv)
+- [lab07_09_search.json](results/lab07_09_search.json)
+- [lab08_09_rag.csv](results/lab08_09_rag.csv)
+- [lab08_09_rag.json](results/lab08_09_rag.json)
+- [lab09_chunks.png](results/lab09_chunks.png)
+- [lab09_quality.png](results/lab09_quality.png)
+- [metrics.json](results/metrics.json)
+- [rag_dense_300_100_k4.csv](results/rag_dense_300_100_k4.csv)
+- [rag_dense_300_100_k4.json](results/rag_dense_300_100_k4.json)
+- [rag_dense_600_100_k2.csv](results/rag_dense_600_100_k2.csv)
+- [rag_dense_600_100_k2.json](results/rag_dense_600_100_k2.json)
+- [rag_dense_600_100_k4.csv](results/rag_dense_600_100_k4.csv)
+- [rag_dense_600_100_k4.json](results/rag_dense_600_100_k4.json)
+- [rag_dense_600_100_k8.csv](results/rag_dense_600_100_k8.csv)
+- [rag_dense_600_100_k8.json](results/rag_dense_600_100_k8.json)
+- [rag_hybrid_600_100_k4.csv](results/rag_hybrid_600_100_k4.csv)
+- [rag_hybrid_600_100_k4.json](results/rag_hybrid_600_100_k4.json)
+- [rag_manual.csv](results/rag_manual.csv)
+- [rag_manual.json](results/rag_manual.json)
+- [rag_repeat_dense_300_100_k4.csv](results/rag_repeat_dense_300_100_k4.csv)
+- [rag_repeat_dense_300_100_k4.json](results/rag_repeat_dense_300_100_k4.json)
+- [rag_repeat_dense_600_100_k4.csv](results/rag_repeat_dense_600_100_k4.csv)
+- [rag_repeat_dense_600_100_k4.json](results/rag_repeat_dense_600_100_k4.json)
+- [rag_repeat_hybrid_600_100_k4.csv](results/rag_repeat_hybrid_600_100_k4.csv)
+- [rag_repeat_hybrid_600_100_k4.json](results/rag_repeat_hybrid_600_100_k4.json)
+- [tfidf_600_100_k4.csv](results/tfidf_600_100_k4.csv)
+- [tfidf_600_100_k4.json](results/tfidf_600_100_k4.json)

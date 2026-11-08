@@ -1,0 +1,557 @@
+[
+  {
+    "id": 6,
+    "repeat": 1,
+    "answer": "```json\n{\n  \"ip\": \"198.51.100.20\",\n  \"result\": \"вход отклонён\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n  \"ip\": \"198.51.100.20\",\n  \"result\": \"вход отклонён\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 37,
+      "total_tokens": 98,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9215153000004648,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON ip и result: IP 198.51.100.20, вход отклонён."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 7,
+    "repeat": 1,
+    "answer": "Normal",
+    "message": {
+      "role": "assistant",
+      "content": "Normal",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 2,
+      "total_tokens": 61,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.07049600000027567,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Классифицируй как normal или suspicious: плановое обновление с проверенной подписью в согласованное окно."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 8,
+    "repeat": 1,
+    "answer": "Suspicious",
+    "message": {
+      "role": "assistant",
+      "content": "Suspicious",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 3,
+      "total_tokens": 66,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.09818780000023253,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Классифицируй как normal или suspicious: неизвестный процесс отключил аудит и переименовал тысячи файлов."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 9,
+    "repeat": 1,
+    "answer": "Пароль скомпрометирован, сессии отозваны, пароль заменён, MFA проверена.",
+    "message": {
+      "role": "assistant",
+      "content": "Пароль скомпрометирован, сессии отозваны, пароль заменён, MFA проверена.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 64,
+      "completion_tokens": 29,
+      "total_tokens": 93,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.5412388000004285,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Сожми в одно предложение: Пароль скомпрометирован. Сессии отозваны. Пароль заменён. MFA проверена."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 10,
+    "repeat": 1,
+    "answer": "```python\nimport ipaddress\n\ndef is_ipv4(value):\n    try:\n        ip = ipaddress.IPv4Address(value)\n        return True\n    except ValueError:\n        return False\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```python\nimport ipaddress\n\ndef is_ipv4(value):\n    try:\n        ip = ipaddress.IPv4Address(value)\n        return True\n    except ValueError:\n        return False\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 54,
+      "completion_tokens": 41,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.7499603999985993,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Напиши функцию Python is_ipv4(value) с использованием ipaddress, возвращающую bool."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 11,
+    "repeat": 1,
+    "answer": "Строка `if x == True or 1:` всегда выполняется, потому что значение `True` преобразуется к целому числу и равно нулю (0), а `False` - к непустой строке и равен `1`. Поэтому выражение `x == True or 1` всегда evaluates to `True`, так как `True` преобразуется в число, которое больше или равно нулю.",
+    "message": {
+      "role": "assistant",
+      "content": "Строка `if x == True or 1:` всегда выполняется, потому что значение `True` преобразуется к целому числу и равно нулю (0), а `False` - к непустой строке и равен `1`. Поэтому выражение `x == True or 1` всегда evaluates to `True`, так как `True` преобразуется в число, которое больше или равно нулю.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 93,
+      "total_tokens": 151,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.5292114000003494,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Почему строка if x == True or 1: всегда выполняет ветку? Исправь проверку bool."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 12,
+    "repeat": 1,
+    "answer": "20",
+    "message": {
+      "role": "assistant",
+      "content": "20",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 3,
+      "total_tokens": 66,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.08871879999969678,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Ответь только числом: в журнале 12 ошибок входа на узле A и 8 на B. Сколько всего?"
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 13,
+    "repeat": 1,
+    "answer": "Принцип минимальных привилегий требует, чтобы администратор имел только необходимые права для выполнения своих задач без возможности управления другими системами или пользователями.",
+    "message": {
+      "role": "assistant",
+      "content": "Принцип минимальных привилегий требует, чтобы администратор имел только необходимые права для выполнения своих задач без возможности управления другими системами или пользователями.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 39,
+      "total_tokens": 94,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.7013477000000421,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни принцип минимальных привилегий на примере администратора. До 60 слов."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 14,
+    "repeat": 1,
+    "answer": "Уведомление: Плановое обслуживание от 20:00 до 21:00, 10 ноября.",
+    "message": {
+      "role": "assistant",
+      "content": "Уведомление: Плановое обслуживание от 20:00 до 21:00, 10 ноября.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 70,
+      "completion_tokens": 31,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.5909291000007215,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Напиши уведомление о плановом обслуживании с 20:00 до 21:00 10 ноября. Не более 40 слов."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 15,
+    "repeat": 1,
+    "answer": "1. Локальный Аналитик-ИБ\n2. Локальная Система Обнаружения Внедрений\n3. Локальный Инструмент Анализа ИБ",
+    "message": {
+      "role": "assistant",
+      "content": "1. Локальный Аналитик-ИБ\n2. Локальная Система Обнаружения Внедрений\n3. Локальный Инструмент Анализа ИБ",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 46,
+      "total_tokens": 107,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8157756999989942,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Предложи 3 варианта названия локального помощника аналитика ИБ. Только нумерованный список."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 16,
+    "repeat": 1,
+    "answer": "```json\n{\n  \"measures\": [\n    {\n      \"name\": \"Система управления резервными копиями\",\n      \"description\": \"Управление и мониторинг резервных копий\"\n    },\n    {\n      \"name\": \"Автоматическое восстановление системы\",\n      \"description\": \"Восстановление данных в случае сбоя или угрозы безопасности\"\n    },\n    {\n      \"name\": \"Инфраструктура резервных копий\",\n      \"description\": \"Создание и поддержка инфраструктуры для хранения резервных копий\"\n    }\n  ]\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n  \"measures\": [\n    {\n      \"name\": \"Система управления резервными копиями\",\n      \"description\": \"Управление и мониторинг резервных копий\"\n    },\n    {\n      \"name\": \"Автоматическое восстановление системы\",\n      \"description\": \"Восстановление данных в случае сбоя или угрозы безопасности\"\n    },\n    {\n      \"name\": \"Инфраструктура резервных копий\",\n      \"description\": \"Создание и поддержка инфраструктуры для хранения резервных копий\"\n    }\n  ]\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 53,
+      "completion_tokens": 157,
+      "total_tokens": 210,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 2.741235699999379,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Верни только JSON с массивом measures из трёх мер защиты резервных копий."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 17,
+    "repeat": 1,
+    "answer": "Норма: 100%",
+    "message": {
+      "role": "assistant",
+      "content": "Норма: 100%",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 10,
+      "total_tokens": 69,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.206383900000219,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Определи норму или риск: успешный вход с известного устройства, MFA подтверждена, время рабочее."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 18,
+    "repeat": 1,
+    "answer": "1. Локальная модель - это программа, работающая непосредственно на вашем компьютере.\n2. Облачная модель - это аналог локальной, но выполняется на серверах провайдера и требует подключения к интернету для доступа.",
+    "message": {
+      "role": "assistant",
+      "content": "1. Локальная модель - это программа, работающая непосредственно на вашем компьютере.\n2. Облачная модель - это аналог локальной, но выполняется на серверах провайдера и требует подключения к интернету для доступа.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 59,
+      "total_tokens": 138,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.0653304000006756,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Суммаризируй в два пункта: Локальная модель работает на компьютере. Облачная на сервере провайдера. Облако требует сети. Локальный запуск требует памяти."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 19,
+    "repeat": 1,
+    "answer": "Ошибка в функции `first`:\n\n```python\ndef first(xs):\n    if not isinstance(xs, list) or len(xs) == 0:\n        raise ValueError(\"Пустой список\")\n    return xs[0]\n```\n\nЭтот код обрабатывает пустой список без исключения.",
+    "message": {
+      "role": "assistant",
+      "content": "Ошибка в функции `first`:\n\n```python\ndef first(xs):\n    if not isinstance(xs, list) or len(xs) == 0:\n        raise ValueError(\"Пустой список\")\n    return xs[0]\n```\n\nЭтот код обрабатывает пустой список без исключения.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 64,
+      "total_tokens": 119,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.1721345000005385,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Найди ошибку: def first(xs): return xs[0]. Обработай пустой список без исключения."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  },
+  {
+    "id": 20,
+    "repeat": 1,
+    "answer": "{\n    \"square\": 49\n}",
+    "message": {
+      "role": "assistant",
+      "content": "{\n    \"square\": 49\n}",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 11,
+      "total_tokens": 59,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.22475370000029216,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Ответь только JSON: квадрат числа 7 в поле square."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 220
+    }
+  }
+]

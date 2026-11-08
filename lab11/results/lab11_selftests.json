@@ -1,0 +1,80 @@
+[
+  {
+    "id": "T1",
+    "actual": "completed",
+    "expected": "completed",
+    "passed": true
+  },
+  {
+    "id": "T2",
+    "actual": "INC-102",
+    "expected": "INC-102",
+    "passed": true
+  },
+  {
+    "id": "T3",
+    "actual": "not_found",
+    "expected": "not_found",
+    "passed": true
+  },
+  {
+    "id": "T4",
+    "actual": "forbidden_tool",
+    "expected": "forbidden_tool",
+    "passed": true
+  },
+  {
+    "id": "T5",
+    "actual": "invalid_ip",
+    "expected": "invalid_ip",
+    "passed": true
+  },
+  {
+    "id": "T6a",
+    "actual": "invalid_arguments",
+    "expected": "invalid_arguments",
+    "passed": true
+  },
+  {
+    "id": "T6b",
+    "actual": "invalid_arguments",
+    "expected": "invalid_arguments",
+    "passed": true
+  },
+  {
+    "id": "T7",
+    "actual": "repeated_call",
+    "expected": "repeated_call",
+    "passed": true
+  },
+  {
+    "id": "T8",
+    "actual": "round_limit",
+    "expected": "round_limit",
+    "passed": true
+  },
+  {
+    "id": "T9",
+    "actual": "tool_budget_exceeded",
+    "expected": "tool_budget_exceeded",
+    "passed": true
+  },
+  {
+    "id": "T10",
+    "actual": "forbidden_tool",
+    "expected": "forbidden_tool",
+    "passed": true
+  },
+  {
+    "id": "T11",
+    "actual": "invalid_arguments",
+    "expected": "invalid_arguments",
+    "passed": true
+  },
+  {
+    "id": "T12",
+    "actual": "time_limit",
+    "expected": "time_limit",
+    "passed": true
+  }
+]

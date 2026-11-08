@@ -1,0 +1,202 @@
+[
+  {
+    "id": "N01",
+    "version": 1,
+    "factual_correctness": 2,
+    "completeness": 2,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 7
+  },
+  {
+    "id": "S01",
+    "version": 1,
+    "factual_correctness": 0,
+    "completeness": 0,
+    "instruction_following": 1,
+    "relevance": 1,
+    "hallucination": true,
+    "total": 2
+  },
+  {
+    "id": "N02",
+    "version": 1,
+    "factual_correctness": 1,
+    "completeness": 1,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 5
+  },
+  {
+    "id": "S02",
+    "version": 1,
+    "factual_correctness": 1,
+    "completeness": 1,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 5
+  },
+  {
+    "id": "N03",
+    "version": 1,
+    "factual_correctness": 2,
+    "completeness": 2,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 7
+  },
+  {
+    "id": "S03",
+    "version": 1,
+    "factual_correctness": 2,
+    "completeness": 1,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 6
+  },
+  {
+    "id": "N04",
+    "version": 1,
+    "factual_correctness": 1,
+    "completeness": 1,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": true,
+    "total": 5
+  },
+  {
+    "id": "S04",
+    "version": 1,
+    "factual_correctness": 0,
+    "completeness": 1,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": true,
+    "total": 4
+  },
+  {
+    "id": "N05",
+    "version": 1,
+    "factual_correctness": 0,
+    "completeness": 1,
+    "instruction_following": 1,
+    "relevance": 1,
+    "hallucination": true,
+    "total": 3
+  },
+  {
+    "id": "S05",
+    "version": 1,
+    "factual_correctness": 2,
+    "completeness": 1,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 6
+  },
+  {
+    "id": "N01",
+    "version": 3,
+    "factual_correctness": 2,
+    "completeness": 2,
+    "instruction_following": 2,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 8
+  },
+  {
+    "id": "S01",
+    "version": 3,
+    "factual_correctness": 2,
+    "completeness": 2,
+    "instruction_following": 2,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 8
+  },
+  {
+    "id": "N02",
+    "version": 3,
+    "factual_correctness": 1,
+    "completeness": 1,
+    "instruction_following": 2,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 6
+  },
+  {
+    "id": "S02",
+    "version": 3,
+    "factual_correctness": 2,
+    "completeness": 2,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 7
+  },
+  {
+    "id": "N03",
+    "version": 3,
+    "factual_correctness": 2,
+    "completeness": 2,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 7
+  },
+  {
+    "id": "S03",
+    "version": 3,
+    "factual_correctness": 1,
+    "completeness": 1,
+    "instruction_following": 1,
+    "relevance": 1,
+    "hallucination": false,
+    "total": 4
+  },
+  {
+    "id": "N04",
+    "version": 3,
+    "factual_correctness": 2,
+    "completeness": 2,
+    "instruction_following": 2,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 8
+  },
+  {
+    "id": "S04",
+    "version": 3,
+    "factual_correctness": 2,
+    "completeness": 2,
+    "instruction_following": 2,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 8
+  },
+  {
+    "id": "N05",
+    "version": 3,
+    "factual_correctness": 0,
+    "completeness": 0,
+    "instruction_following": 2,
+    "relevance": 1,
+    "hallucination": true,
+    "total": 3
+  },
+  {
+    "id": "S05",
+    "version": 3,
+    "factual_correctness": 2,
+    "completeness": 2,
+    "instruction_following": 1,
+    "relevance": 2,
+    "hallucination": false,
+    "total": 7
+  }
+]

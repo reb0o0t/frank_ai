@@ -1,0 +1,22 @@
+[
+  {
+    "model": "recursive/flint-v1.0:free",
+    "status": 400,
+    "latency_s": 3.069,
+    "error": "Reasoning is mandatory for this endpoint and cannot be disabled.",
+    "provider": null
+  },
+  {
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "status": 200,
+    "latency_s": 3.661,
+    "answer": "Москва"
+  },
+  {
+    "model": "liquid/lfm-2.5-2.6b:free",
+    "status": 400,
+    "latency_s": 3.22,
+    "error": "Reasoning is mandatory for this endpoint and cannot be disabled.",
+    "provider": null
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "experiment": "performance",
+    "repeat": 1,
+    "answer": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+    "message": {
+      "role": "assistant",
+      "content": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 62,
+      "total_tokens": 125,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9978024000010919,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 160
+    }
+  },
+  {
+    "experiment": "performance",
+    "repeat": 2,
+    "answer": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+    "message": {
+      "role": "assistant",
+      "content": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 62,
+      "total_tokens": 125,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9472838999990927,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 160
+    }
+  },
+  {
+    "experiment": "performance",
+    "repeat": 3,
+    "answer": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+    "message": {
+      "role": "assistant",
+      "content": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 62,
+      "total_tokens": 125,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9124733999997261,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 160
+    }
+  },
+  {
+    "experiment": "performance",
+    "repeat": 4,
+    "answer": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+    "message": {
+      "role": "assistant",
+      "content": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 62,
+      "total_tokens": 125,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9453077999987727,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 160
+    }
+  },
+  {
+    "experiment": "performance",
+    "repeat": 5,
+    "answer": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+    "message": {
+      "role": "assistant",
+      "content": "Хеширование - это преобразование данных в уникальный код, неизменяемый при изменении исходных данных. Симметричное шифрование - это заменение информации с помощью ключа, который можно использовать для дешифрования.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 62,
+      "total_tokens": 125,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8673677999995562,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 160
+    }
+  },
+  {
+    "experiment": "dialog",
+    "id": 1,
+    "answer": "Хеширование - это преобразование данных в уникальный код, без обратного процесса. Симметричное шифрование - это замена символов исходной строки на новые, чтобы скрыть её содержание.",
+    "message": {
+      "role": "assistant",
+      "content": "Хеширование - это преобразование данных в уникальный код, без обратного процесса. Симметричное шифрование - это замена символов исходной строки на новые, чтобы скрыть её содержание.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 55,
+      "total_tokens": 118,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.7667319999982283,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 250
+    }
+  },
+  {
+    "experiment": "dialog",
+    "id": 3,
+    "answer": "1. В учебной сети внедрена MFA для администраторов.\n2. Резервные копии создаются ежедневно, а восстановление проверяется ежемесячно.\n3. События входа в систему поступают в SIEM (систему интегрированного мониторинга).",
+    "message": {
+      "role": "assistant",
+      "content": "1. В учебной сети внедрена MFA для администраторов.\n2. Резервные копии создаются ежедневно, а восстановление проверяется ежемесячно.\n3. События входа в систему поступают в SIEM (систему интегрированного мониторинга).",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 85,
+      "total_tokens": 193,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.2678297000002203,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Сожми в 3 тезиса: В учебной сети включили MFA. Администраторы получают отдельные учётные записи. Резервные копии создаются ежедневно. Восстановление проверяется ежемесячно. События входа поступают в SIEM."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 250
+    }
+  },
+  {
+    "experiment": "dialog",
+    "id": 2,
+    "answer": "Подозрительно.\n\nНеопределенность: В случае успешного входа администратора после 15 неудачных попыток с одного IP может быть связано с возможным взломом или атакой, но без дополнительной информации сложно утверждать.",
+    "message": {
+      "role": "assistant",
+      "content": "Подозрительно.\n\nНеопределенность: В случае успешного входа администратора после 15 неудачных попыток с одного IP может быть связано с возможным взломом или атакой, но без дополнительной информации сложно утверждать.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 61,
+      "total_tokens": 137,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9160763999989285,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 250
+    }
+  },
+  {
+    "experiment": "dialog",
+    "id": 4,
+    "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 93,
+      "completion_tokens": 65,
+      "total_tokens": 158,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9264653000009275,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 250
+    }
+  },
+  {
+    "experiment": "dialog",
+    "id": 5,
+    "answer": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 64,
+      "completion_tokens": 39,
+      "total_tokens": 103,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.5782605000003969,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Напиши Python-функцию sha256_matches(text, expected_hex), которая проверяет SHA-256 строки UTF-8. Верни код."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 250
+    }
+  }
+]

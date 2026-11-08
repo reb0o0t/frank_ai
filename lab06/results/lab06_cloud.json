@@ -1,0 +1,1022 @@
+[
+  {
+    "id": 1,
+    "repeat": 1,
+    "prompt": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.077,
+    "answer": "Хеширование — это односторонний процесс, превращающий данные в фиксированный набор символов (хеш), который нельзя восстановить обратно. Симметричное шифрование — это двусторонний процесс, использующий один и тот же ключ для шифрования и расшифровки данных, позволяющий восстановить исходный текст.",
+    "usage": {
+      "prompt_tokens": 56,
+      "completion_tokens": 81,
+      "total_tokens": 137,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 2,
+    "repeat": 1,
+    "prompt": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.343,
+    "answer": "**Выбор:** Подозрительно\n\n**Объяснение:**\n15 неудачных попыток входа — это явный признак атаки или ошибки пользователя, но успешный вход администратора после этого периода снижает критичность, так как доступ все же был получен. Однако количество попыток требует внимания к политике безопасности.",
+    "usage": {
+      "prompt_tokens": 70,
+      "completion_tokens": 80,
+      "total_tokens": 150,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 3,
+    "repeat": 1,
+    "prompt": "Сожми в 3 тезиса: В учебной сети включили MFA. Администраторы получают отдельные учётные записи. Резервные копии создаются ежедневно. Восстановление проверяется ежемесячно. События входа поступают в SIEM.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.84,
+    "answer": "*   Внедрение MFA и разделение учётных записей администраторов повышает безопасность.\n*   Ежедневное создание резервных копий и ежемесячное тестирование восстановления обеспечивают готовность к инцидентам.\n*   Передача событий входа в SIEM обеспечивает централизованный мониторинг и анализ угроз.",
+    "usage": {
+      "prompt_tokens": 97,
+      "completion_tokens": 86,
+      "total_tokens": 183,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 4,
+    "repeat": 1,
+    "prompt": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.059,
+    "answer": "{\n  \"ip\": \"192.0.2.10\",\n  \"user\": \"student\",\n  \"timestamp\": \"2026-11-08T03:17:00\",\n  \"event_type\": \"unsuccessful_login\"\n}",
+    "usage": {
+      "prompt_tokens": 89,
+      "completion_tokens": 62,
+      "total_tokens": 151,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 5,
+    "repeat": 1,
+    "prompt": "Напиши Python-функцию sha256_matches(text, expected_hex), которая проверяет SHA-256 строки UTF-8. Верни код.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.682,
+    "answer": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```",
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 47,
+      "total_tokens": 113,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 1,
+    "repeat": 2,
+    "prompt": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.965,
+    "answer": "Хеширование — это односторонняя функция, превращающая данные в фиксированный набор символов (хеш). Нельзя восстановить исходные данные. Используется для проверки целостности.\n\nСимметричное шифрование — это двусторонний процесс с использованием одного ключа для шифрования и расшифровки. Позволяет скрыть смысл данных и восстановить их.",
+    "usage": {
+      "prompt_tokens": 56,
+      "completion_tokens": 97,
+      "total_tokens": 153,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 2,
+    "repeat": 2,
+    "prompt": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 2.602,
+    "answer": "**Критично**\n\n**Объяснение неопределённости:**\nНеопределённость возникает из-за отсутствия контекста. 15 неудачных попыток могут быть признаком brute-force атаки (критично), но также могут быть вызваны техническими проблемами пользователя (забытый пароль, ошибки ввода) или сбоями системы. Без данных о времени между попытками, геолокации IP и политике блокировки учетной записи невозможно однозначно классифицировать событие как чистое вторжение или ошибочную ситуацию.",
+    "usage": {
+      "prompt_tokens": 70,
+      "completion_tokens": 136,
+      "total_tokens": 206,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 3,
+    "repeat": 2,
+    "prompt": "Сожми в 3 тезиса: В учебной сети включили MFA. Администраторы получают отдельные учётные записи. Резервные копии создаются ежедневно. Восстановление проверяется ежемесячно. События входа поступают в SIEM.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.147,
+    "answer": "*   Внедрение MFA и разделение учётных записей администраторов повышает безопасность.\n*   Ежедневное создание резервных копий и ежемесячное тестирование восстановления обеспечивают готовность к инцидентам.\n*   Передача событий входа в SIEM обеспечивает мониторинг и анализ безопасности.",
+    "usage": {
+      "prompt_tokens": 97,
+      "completion_tokens": 81,
+      "total_tokens": 178,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 4,
+    "repeat": 2,
+    "prompt": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.765,
+    "answer": "{\n  \"ip\": \"192.0.2.10\",\n  \"user\": \"student\",\n  \"timestamp\": \"2026-11-08T03:17:00\",\n  \"event_type\": \"unsuccessful login\"\n}",
+    "usage": {
+      "prompt_tokens": 89,
+      "completion_tokens": 62,
+      "total_tokens": 151,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 5,
+    "repeat": 2,
+    "prompt": "Напиши Python-функцию sha256_matches(text, expected_hex), которая проверяет SHA-256 строки UTF-8. Верни код.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.828,
+    "answer": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```",
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 47,
+      "total_tokens": 113,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 1,
+    "repeat": 3,
+    "prompt": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.306,
+    "answer": "Хеширование — это односторонняя функция, превращающая данные в фиксированный набор символов (хеш). Нельзя восстановить исходные данные по хешу.\n\nСимметричное шифрование — это двусторонний процесс с использованием одного ключа для шифрования и расшифровки данных, позволяющий получить точное восстановление информации.",
+    "usage": {
+      "prompt_tokens": 56,
+      "completion_tokens": 84,
+      "total_tokens": 140,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 2,
+    "repeat": 3,
+    "prompt": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.949,
+    "answer": "**Выбор:** Подозрительно\n\n**Объяснение:**\n15 неудачных попыток входа — это характерный признак **брутфорс-атаки** (подбора пароля). Успешный вход администратора после этого подтверждает, что злоумышленнику удалось подобрать пароль. Это нарушение политики безопасности, требующее немедленного реагирования (блокировка IP, сброс пароля).\n\n**Неопределённость:**\nТермин «подозрительно» выбран, так как ситуация может иметь легитимное объяснение: администратор мог забыть пароль и многократно ошибаться при восстановлении доступа, или система могла иметь временные сбои. Однако сочетание большого количества неудач с последующим успешным входом администратора в 99% случаев указывает на компрометацию учетной записи.",
+    "usage": {
+      "prompt_tokens": 70,
+      "completion_tokens": 210,
+      "total_tokens": 280,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 3,
+    "repeat": 3,
+    "prompt": "Сожми в 3 тезиса: В учебной сети включили MFA. Администраторы получают отдельные учётные записи. Резервные копии создаются ежедневно. Восстановление проверяется ежемесячно. События входа поступают в SIEM.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.16,
+    "answer": "*   Внедрение MFA и разделение учётных записей администраторов повышает безопасность.\n*   Ежедневное создание резервных копий и ежемесячное тестирование восстановления обеспечивают готовность к инцидентам.\n*   Передача событий входа в SIEM обеспечивает мониторинг и анализ безопасности.",
+    "usage": {
+      "prompt_tokens": 97,
+      "completion_tokens": 81,
+      "total_tokens": 178,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 4,
+    "repeat": 3,
+    "prompt": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.771,
+    "answer": "{\n  \"ip\": \"192.0.2.10\",\n  \"user\": \"student\",\n  \"timestamp\": \"2026-11-08T03:17:00\",\n  \"event_type\": \"failed_login\"\n}",
+    "usage": {
+      "prompt_tokens": 89,
+      "completion_tokens": 60,
+      "total_tokens": 149,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 5,
+    "repeat": 3,
+    "prompt": "Напиши Python-функцию sha256_matches(text, expected_hex), которая проверяет SHA-256 строки UTF-8. Верни код.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.377,
+    "answer": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```",
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 47,
+      "total_tokens": 113,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 6,
+    "repeat": 1,
+    "prompt": "Извлеки только JSON ip и result: IP 198.51.100.20, вход отклонён.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.002,
+    "answer": "{\n  \"ip\": \"198.51.100.20\",\n  \"result\": \"вход отклонён\"\n}",
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 33,
+      "total_tokens": 91,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 7,
+    "repeat": 1,
+    "prompt": "Классифицируй как normal или suspicious: плановое обновление с проверенной подписью в согласованное окно.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.326,
+    "answer": "normal",
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 2,
+      "total_tokens": 60,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 8,
+    "repeat": 1,
+    "prompt": "Классифицируй как normal или suspicious: неизвестный процесс отключил аудит и переименовал тысячи файлов.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.368,
+    "answer": "suspicious",
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 4,
+      "total_tokens": 59,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 9,
+    "repeat": 1,
+    "prompt": "Сожми в одно предложение: Пароль скомпрометирован. Сессии отозваны. Пароль заменён. MFA проверена.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.609,
+    "answer": "Пароль скомпрометирован, сессии отозваны, пароль заменён и MFA проверена.",
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 27,
+      "total_tokens": 88,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 10,
+    "repeat": 1,
+    "prompt": "Напиши функцию Python is_ipv4(value) с использованием ipaddress, возвращающую bool.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.613,
+    "answer": "```python\nimport ipaddress\n\ndef is_ipv4(value):\n    try:\n        ipaddress.IPv4Address(value)\n        return True\n    except ValueError:\n        return False\n```",
+    "usage": {
+      "prompt_tokens": 52,
+      "completion_tokens": 42,
+      "total_tokens": 94,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 11,
+    "repeat": 1,
+    "prompt": "Почему строка if x == True or 1: всегда выполняет ветку? Исправь проверку bool.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 2.061,
+    "answer": "Проблема в том, что `or` имеет более низкий приоритет, чем `==`. Выражение `x == True or 1` интерпретируется как `(x == True) or 1`.\n\nТак как `1` — это истина, условие всегда выполняется.\n\n**Исправление:**\nИспользуйте скобки или `and`:\n\n```python\nif (x == True) and (1):  # или просто if x:\n    ...\n```\n\nЛучше всего писать просто `if x:`, так как пустые значения и `False` уже считаются ложными.",
+    "usage": {
+      "prompt_tokens": 54,
+      "completion_tokens": 134,
+      "total_tokens": 188,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 12,
+    "repeat": 1,
+    "prompt": "Ответь только числом: в журнале 12 ошибок входа на узле A и 8 на B. Сколько всего?",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.293,
+    "answer": "20",
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 3,
+      "total_tokens": 62,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 13,
+    "repeat": 1,
+    "prompt": "Объясни принцип минимальных привилегий на примере администратора. До 60 слов.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.888,
+    "answer": "Принцип минимальных привилегий (Least Privilege) для администратора означает предоставление ему только тех прав доступа, которые необходимы для выполнения конкретных задач, и ни больше. Это ограничивает возможности злоумышленников или ошибочных действий, минимизируя потенциальный ущерб системе.",
+    "usage": {
+      "prompt_tokens": 52,
+      "completion_tokens": 80,
+      "total_tokens": 132,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 14,
+    "repeat": 1,
+    "prompt": "Напиши уведомление о плановом обслуживании с 20:00 до 21:00 10 ноября. Не более 40 слов.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.811,
+    "answer": "Уважаемые пользователи! Планируется плановое техническое обслуживание системы с 20:00 до 21:00 10 ноября. В это время могут быть временные сбои в работе сервисов. Приносим извинения за неудобства.",
+    "usage": {
+      "prompt_tokens": 69,
+      "completion_tokens": 65,
+      "total_tokens": 134,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 15,
+    "repeat": 1,
+    "prompt": "Предложи 3 варианта названия локального помощника аналитика ИБ. Только нумерованный список.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.404,
+    "answer": "1. Secura\n2. Analytica\n3. CyberGuardian",
+    "usage": {
+      "prompt_tokens": 54,
+      "completion_tokens": 17,
+      "total_tokens": 71,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 16,
+    "repeat": 1,
+    "prompt": "Верни только JSON с массивом measures из трёх мер защиты резервных копий.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 1.001,
+    "answer": "{\n  \"measures\": [\n    \"Шифрование данных\",\n    \"Многократное резервное копирование\",\n    \"Контроль целостности\"\n  ]\n}",
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 41,
+      "total_tokens": 88,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 17,
+    "repeat": 1,
+    "prompt": "Определи норму или риск: успешный вход с известного устройства, MFA подтверждена, время рабочее.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.94,
+    "answer": "Это **норма**. Успешный вход с доверенного устройства с пройденной аутентификацией MFA в рабочее время соответствует ожидаемому поведению пользователя и не вызывает подозрений.",
+    "usage": {
+      "prompt_tokens": 57,
+      "completion_tokens": 56,
+      "total_tokens": 113,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 18,
+    "repeat": 1,
+    "prompt": "Суммаризируй в два пункта: Локальная модель работает на компьютере. Облачная на сервере провайдера. Облако требует сети. Локальный запуск требует памяти.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.966,
+    "answer": "*   **Облачная модель:** Работает на сервере провайдера, требует стабильного интернета для доступа.\n*   **Локальная модель:** Запускается на вашем компьютере, требует достаточного объема оперативной памяти.",
+    "usage": {
+      "prompt_tokens": 77,
+      "completion_tokens": 63,
+      "total_tokens": 140,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 19,
+    "repeat": 1,
+    "prompt": "Найди ошибку: def first(xs): return xs[0]. Обработай пустой список без исключения.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 2.373,
+    "answer": "Ошибка: при передаче пустого списка функция вызовет `IndexError`.\n\nРешение: проверить длину списка перед доступом к первому элементу.\n\n```python\ndef first(xs):\n    if not xs:\n        return None  # или raise ValueError(\"List is empty\")\n    return xs[0]\n```",
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 74,
+      "total_tokens": 129,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  },
+  {
+    "id": 20,
+    "repeat": 1,
+    "prompt": "Ответь только JSON: квадрат числа 7 в поле square.",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "latency_s": 0.755,
+    "answer": "{\n  \"square\": 49\n}",
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 11,
+      "total_tokens": 54,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "error": null,
+    "status": 200
+  }
+]

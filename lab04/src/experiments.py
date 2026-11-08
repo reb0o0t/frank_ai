@@ -6,7 +6,9 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 DATA=ROOT/'data'; DATA.mkdir(exist_ok=True)
 RESULTS=ROOT/'results'; RESULTS.mkdir(exist_ok=True)
-BASE='http://127.0.0.1:1234/v1'
+CONFIG_PATH=ROOT/'config'/'config.json'
+CONFIG=json.loads(CONFIG_PATH.read_text(encoding='utf-8')) if CONFIG_PATH.exists() else {}
+BASE=CONFIG.get('local_url','http://127.0.0.1:1234/v1')
 def post(endpoint,payload,timeout=120):
     if endpoint=='/chat/completions' and payload.get('model')=='lab-gemma':payload.setdefault('reasoning_effort','none')
     req=urllib.request.Request(BASE+endpoint,json.dumps(payload,ensure_ascii=False).encode('utf-8'),{'Content-Type':'application/json'})

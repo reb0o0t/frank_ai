@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "instruction": 2,
+    "utility": 1,
+    "total": 5
+  },
+  {
+    "id": 2,
+    "correctness": 2,
+    "completeness": 1,
+    "instruction": 2,
+    "utility": 1,
+    "total": 6
+  },
+  {
+    "id": 3,
+    "correctness": 2,
+    "completeness": 1,
+    "instruction": 2,
+    "utility": 1,
+    "total": 6
+  },
+  {
+    "id": 4,
+    "correctness": 2,
+    "completeness": 2,
+    "instruction": 1,
+    "utility": 1,
+    "total": 6
+  },
+  {
+    "id": 5,
+    "correctness": 2,
+    "completeness": 2,
+    "instruction": 2,
+    "utility": 2,
+    "total": 8
+  },
+  {
+    "id": 6,
+    "correctness": 1,
+    "completeness": 2,
+    "instruction": 2,
+    "utility": 1,
+    "total": 6
+  },
+  {
+    "id": 7,
+    "correctness": 2,
+    "completeness": 2,
+    "instruction": 2,
+    "utility": 2,
+    "total": 8
+  },
+  {
+    "id": 8,
+    "correctness": 1,
+    "completeness": 1,
+    "instruction": 1,
+    "utility": 1,
+    "total": 4
+  },
+  {
+    "id": 9,
+    "correctness": 2,
+    "completeness": 2,
+    "instruction": 2,
+    "utility": 2,
+    "total": 8
+  },
+  {
+    "id": 10,
+    "correctness": 1,
+    "completeness": 1,
+    "instruction": 1,
+    "utility": 1,
+    "total": 4
+  }
+]

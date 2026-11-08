@@ -1,0 +1,8 @@
+{
+  "local_url": "http://127.0.0.1:1234/v1",
+  "model": "lab-gemma",
+  "embedding_model": "text-embedding-bge-m3",
+  "temperature": 0.2,
+  "max_tokens": 220,
+  "date": "2026-11-08"
+}

@@ -182,3 +182,7 @@ lms load text-embedding-bge-m3 --gpu off -y
 - [lab11_selftests.csv](results/lab11_selftests.csv)
 - [lab11_selftests.json](results/lab11_selftests.json)
 - [metrics.json](results/metrics.json)
+
+## Дополнительные команды воспроизведения
+
+`python src/evaluate.py` пересчитывает основные показатели без модели. Для точного повтора сохранённой серии с полем request: `python src/replay.py --file results/ИМЯ_СЕРИИ.json`. Используются исходные сообщения и параметры; ответы сохраняются отдельно с префиксом replay. Для работы с облаком используется запуск ЛР6, а не локальный replay.

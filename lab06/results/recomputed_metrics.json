@@ -1,0 +1,26 @@
+{
+  "cloud_availability.json": {
+    "n": 3,
+    "mean_s": 3.316666666666667,
+    "median_s": 3.22,
+    "errors": 2
+  },
+  "lab06_cloud.json": {
+    "n": 30,
+    "mean_s": 1.1093666666666666,
+    "median_s": 0.9834999999999999,
+    "errors": 0
+  },
+  "lab06_extended.json": {
+    "n": 15,
+    "mean_s": 0.767814613333394,
+    "median_s": 0.7013477000000421,
+    "errors": 0
+  },
+  "lab06_local.json": {
+    "n": 15,
+    "mean_s": 1.009793846666556,
+    "median_s": 0.9532546000009461,
+    "errors": 0
+  }
+}

@@ -150,3 +150,9 @@ lms load text-embedding-bge-m3 --gpu off -y
 - [lab10_single_policy_v1.csv](results/lab10_single_policy_v1.csv)
 - [lab10_single_policy_v1.json](results/lab10_single_policy_v1.json)
 - [metrics.json](results/metrics.json)
+
+## Дополнительные команды воспроизведения
+
+`python src/evaluate.py` пересчитывает основные показатели без модели. Для точного повтора сохранённой серии с полем request: `python src/replay.py --file results/ИМЯ_СЕРИИ.json`. Используются исходные сообщения и параметры; ответы сохраняются отдельно с префиксом replay. Для работы с облаком используется запуск ЛР6, а не локальный replay.
+
+Проверки dispatcher без генератора: `python src/main.py --self-test`. Результаты таких же проверок сохранены в dispatcher_checks.json.

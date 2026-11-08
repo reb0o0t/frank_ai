@@ -1,0 +1,26 @@
+{
+  "lab10.json": {
+    "n": 8,
+    "mean_s": 4.339890175000164,
+    "median_s": 3.7410984000007375,
+    "errors": 0
+  },
+  "lab10_initial.json": {
+    "n": 8,
+    "mean_s": 17.240741699999717,
+    "median_s": 16.402804749999632,
+    "errors": 0
+  },
+  "lab10_prompt_v1.json": {
+    "n": 8,
+    "mean_s": 3.3740447375002987,
+    "median_s": 3.3857901500005028,
+    "errors": 0
+  },
+  "lab10_single_policy_v1.json": {
+    "n": 8,
+    "mean_s": 5.114790249999942,
+    "median_s": 4.230056649999824,
+    "errors": 0
+  }
+}

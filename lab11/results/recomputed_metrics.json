@@ -1,0 +1,20 @@
+{
+  "lab11_real.json": {
+    "n": 3,
+    "mean_s": 17.933895266666394,
+    "median_s": 17.792734500000734,
+    "errors": 0
+  },
+  "lab11_real_initial.json": {
+    "n": 3,
+    "mean_s": 55.31209156666652,
+    "median_s": 56.11383079999905,
+    "errors": 0
+  },
+  "lab11_real_prompt_v1.json": {
+    "n": 3,
+    "mean_s": 31.12867373333332,
+    "median_s": 30.7748315000008,
+    "errors": 0
+  }
+}

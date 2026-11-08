@@ -1,0 +1,38 @@
+{
+  "lab04.json": {
+    "n": 90,
+    "mean_s": 1.8308727844443637,
+    "median_s": 1.2415673000004972,
+    "errors": 0
+  },
+  "classification": {
+    "1": {
+      "n": 30,
+      "accuracy": 0.0,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "format_rate": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 15
+    },
+    "3": {
+      "n": 30,
+      "accuracy": 0.43333333333333335,
+      "precision": 0.7,
+      "recall": 0.4666666666666667,
+      "f1": 0.56,
+      "format_rate": 0.5333333333333333,
+      "tp": 7,
+      "fp": 3,
+      "fn": 8
+    }
+  },
+  "lab04_judge.json": {
+    "n": 20,
+    "mean_s": 1.73555,
+    "median_s": 1.54,
+    "errors": 0
+  }
+}

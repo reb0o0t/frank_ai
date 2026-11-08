@@ -1,0 +1,20 @@
+{
+  "lab01_gemma_no_thinking.json": {
+    "n": 10,
+    "mean_s": 8.394136760000219,
+    "median_s": 5.37536584999998,
+    "errors": 0
+  },
+  "lab01_lab-gemma.json": {
+    "n": 10,
+    "mean_s": 16.90202322999994,
+    "median_s": 17.07166424999923,
+    "errors": 0
+  },
+  "lab01_lab-qwen.json": {
+    "n": 10,
+    "mean_s": 1.4442779200000586,
+    "median_s": 1.1633526499990694,
+    "errors": 0
+  }
+}

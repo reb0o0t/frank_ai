@@ -1,0 +1,194 @@
+{
+  "dense_1200_100_k4.json": {
+    "n": 15,
+    "mean_s": 0.002201986666477751,
+    "median_s": 0.0020022999997308943,
+    "errors": 0
+  },
+  "dense_300_100_k4.json": {
+    "n": 15,
+    "mean_s": 0.0024887266663427,
+    "median_s": 0.0022386999989976175,
+    "errors": 0
+  },
+  "dense_600_0_k4.json": {
+    "n": 15,
+    "mean_s": 0.0019940466663683765,
+    "median_s": 0.0017936000003828667,
+    "errors": 0
+  },
+  "dense_600_100_k2.json": {
+    "n": 15,
+    "mean_s": 0.003371999999702287,
+    "median_s": 0.0032766999993327772,
+    "errors": 0
+  },
+  "dense_600_100_k4.json": {
+    "n": 15,
+    "mean_s": 0.041137060000013055,
+    "median_s": 0.030602599999838276,
+    "errors": 0
+  },
+  "dense_600_100_k8.json": {
+    "n": 15,
+    "mean_s": 0.0037926666665346904,
+    "median_s": 0.003356399998665438,
+    "errors": 0
+  },
+  "dense_600_200_k4.json": {
+    "n": 15,
+    "mean_s": 0.003846993333354476,
+    "median_s": 0.0032480999998369953,
+    "errors": 0
+  },
+  "hybrid_600_100_k4.json": {
+    "n": 15,
+    "mean_s": 0.002019013333362333,
+    "median_s": 0.0020101999998587416,
+    "errors": 0
+  },
+  "lab07_09_search.json": {
+    "n": 135,
+    "mean_s": 0.007224872592444255,
+    "median_s": 0.002733799999987241,
+    "errors": 0
+  },
+  "retrieval": {
+    "dense_1200_100_k4": {
+      "hit": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "mrr": 0.95,
+      "context_chars": 1343.2
+    },
+    "dense_300_100_k4": {
+      "hit": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "context_chars": 931.4
+    },
+    "dense_600_0_k4": {
+      "hit": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "mrr": 0.95,
+      "context_chars": 1343.2
+    },
+    "dense_600_100_k2": {
+      "hit": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "mrr": 0.95,
+      "context_chars": 657.9
+    },
+    "dense_600_100_k4": {
+      "hit": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "mrr": 0.95,
+      "context_chars": 1343.2
+    },
+    "dense_600_100_k8": {
+      "hit": 1,
+      "precision": 0.125,
+      "recall": 1.0,
+      "mrr": 0.95,
+      "context_chars": 2622.7
+    },
+    "dense_600_200_k4": {
+      "hit": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "mrr": 0.95,
+      "context_chars": 1343.2
+    },
+    "hybrid_600_100_k4": {
+      "hit": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "mrr": 0.9,
+      "context_chars": 1529.2
+    },
+    "tfidf_600_100_k4": {
+      "hit": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "mrr": 0.8083333333333333,
+      "context_chars": 1381.5
+    }
+  },
+  "lab08_09_rag.json": {
+    "n": 75,
+    "mean_s": 1.6895758480000707,
+    "median_s": 1.1889459999983956,
+    "errors": 0
+  },
+  "rag_dense_300_100_k4.json": {
+    "n": 15,
+    "mean_s": 1.5774792599998666,
+    "median_s": 0.9946980999993684,
+    "errors": 0
+  },
+  "rag_dense_600_100_k2.json": {
+    "n": 15,
+    "mean_s": 1.6021884066668766,
+    "median_s": 1.0316278000009333,
+    "errors": 0
+  },
+  "rag_dense_600_100_k4.json": {
+    "n": 15,
+    "mean_s": 1.7390093000000586,
+    "median_s": 1.475333700000192,
+    "errors": 0
+  },
+  "rag_dense_600_100_k8.json": {
+    "n": 15,
+    "mean_s": 1.8829003333333578,
+    "median_s": 1.2662655000003724,
+    "errors": 0
+  },
+  "rag_hybrid_600_100_k4.json": {
+    "n": 15,
+    "mean_s": 1.646301940000194,
+    "median_s": 1.452611300001081,
+    "errors": 0
+  },
+  "rag_quality": {
+    "dense_300_100_k4": 1.1,
+    "dense_600_100_k2": 1.1,
+    "dense_600_100_k4": 1.1,
+    "dense_600_100_k8": 1.2,
+    "hybrid_600_100_k4": 1.1
+  },
+  "rag_repeat_dense_300_100_k4.json": {
+    "n": 15,
+    "mean_s": 1.148999173333262,
+    "median_s": 0.5813717000000906,
+    "errors": 0
+  },
+  "rag_repeat_dense_600_100_k2.json": {
+    "n": 15,
+    "mean_s": 0.9963379733331142,
+    "median_s": 0.629983099999663,
+    "errors": 0
+  },
+  "rag_repeat_dense_600_100_k4.json": {
+    "n": 15,
+    "mean_s": 1.34893765333339,
+    "median_s": 1.014229599999453,
+    "errors": 0
+  },
+  "rag_repeat_hybrid_600_100_k4.json": {
+    "n": 15,
+    "mean_s": 1.3097690600002048,
+    "median_s": 0.9944715000001452,
+    "errors": 0
+  },
+  "tfidf_600_100_k4.json": {
+    "n": 15,
+    "mean_s": 0.004171359999842631,
+    "median_s": 0.0039027000002533896,
+    "errors": 0
+  }
+}

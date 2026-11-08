@@ -8,7 +8,7 @@ DATA=ROOT/'data'; DATA.mkdir(exist_ok=True)
 RESULTS=ROOT/'results'; RESULTS.mkdir(exist_ok=True)
 BASE='http://127.0.0.1:1234/v1'
 def post(endpoint,payload,timeout=120):
-    if endpoint=='/chat/completions' and payload.get('model')=='lab-gemma':payload.setdefault('reasoning','off')
+    if endpoint=='/chat/completions' and payload.get('model')=='lab-gemma':payload.setdefault('reasoning_effort','none')
     req=urllib.request.Request(BASE+endpoint,json.dumps(payload,ensure_ascii=False).encode('utf-8'),{'Content-Type':'application/json'})
     with urllib.request.urlopen(req,timeout=timeout) as r:return json.load(r)
 def call(model,prompt,system='Отвечай точно и кратко на русском языке.',temperature=0.2,max_tokens=220,**kwargs):

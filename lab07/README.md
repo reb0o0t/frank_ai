@@ -22,6 +22,8 @@ Qwen2.5 VL 3B Instruct Q4_K_M загружалась с контекстом 819
 
 Размерность BGE-M3 - 1024. Для базовых 30 фрагментов матрица имеет форму 30 × 1024; при размере 300 получается 40 × 1024. При изменении разбиения векторы вычисляются заново; кэш ключуется хешем текста.
 
+![Модель BGE-M3 в библиотеке LM Studio](results/lmstudio-embeddings.jpg)
+
 | Метод | P@4 | Recall@4 | MRR | Время с |
 | --- | --- | --- | --- | --- |
 | BGE-M3 | 0.250 | 1.000 | 0.950 | 0.048 |
@@ -43,12 +45,6 @@ query_vector = embed([question])[0]
 scores = vectors @ query_vector
 order = np.argsort(-scores)[:k]
 ```
-
-## Результаты выполнения
-
-![Результаты эксперимента](results/lab07_1.png)
-
-![Результаты эксперимента](results/lab07_2.png)
 
 ## Вывод
 
@@ -146,7 +142,3 @@ lms load text-embedding-bge-m3 --gpu off -y
 - [LM Studio OpenAI-compatible API](https://lmstudio.ai/docs/developer/openai-compat)
 - [LM Studio tool use](https://lmstudio.ai/docs/developer/openai-compat/tools)
 - [OpenRouter models API](https://openrouter.ai/api/v1/models)
-
-## Скриншоты результатов
-
-Скриншоты сделаны при просмотре сохранённых ответов и измерений. Файлы HTML в results позволяют открыть тот же результат локально. Исходные JSON сохранены без изменений.

@@ -1,0 +1,42 @@
+[
+  {
+    "key": "qwen2.5-vl-3b-instruct",
+    "display_name": "Qwen2.5 VL 3B Instruct",
+    "type": "llm",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits_per_weight": 4
+    },
+    "size_bytes": 3268329184
+  },
+  {
+    "key": "text-embedding-bge-m3",
+    "display_name": "Bge M3",
+    "type": "embedding",
+    "quantization": {
+      "name": "Q8_0",
+      "bits_per_weight": 8
+    },
+    "size_bytes": 634553760
+  },
+  {
+    "key": "text-embedding-nomic-embed-text-v1.5",
+    "display_name": "Nomic Embed Text v1.5",
+    "type": "embedding",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits_per_weight": 4
+    },
+    "size_bytes": 84106624
+  },
+  {
+    "key": "google/gemma-4-e4b",
+    "display_name": "Gemma 4 E4B",
+    "type": "llm",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits_per_weight": 4
+    },
+    "size_bytes": 6326918619
+  }
+]

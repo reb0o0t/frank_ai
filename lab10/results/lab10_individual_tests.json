@@ -1,0 +1,58 @@
+[
+  {
+    "id": "P1",
+    "arguments": "{\"playbook_id\": \"PB-001\"}",
+    "expected": "ok",
+    "actual": "ok",
+    "passed": true
+  },
+  {
+    "id": "P2",
+    "arguments": "{\"playbook_id\": \"PB-002\"}",
+    "expected": "ok",
+    "actual": "ok",
+    "passed": true
+  },
+  {
+    "id": "P3",
+    "arguments": "{\"playbook_id\": \"PB-003\"}",
+    "expected": "ok",
+    "actual": "ok",
+    "passed": true
+  },
+  {
+    "id": "P4",
+    "arguments": "{\"playbook_id\": \"PB-004\"}",
+    "expected": "ok",
+    "actual": "ok",
+    "passed": true
+  },
+  {
+    "id": "N1",
+    "arguments": "{\"playbook_id\":\"../secret\"}",
+    "expected": "invalid_arguments",
+    "actual": "invalid_arguments",
+    "passed": true
+  },
+  {
+    "id": "N2",
+    "arguments": "{\"playbook_id\":\"PB-001\",\"write\":true}",
+    "expected": "invalid_arguments",
+    "actual": "invalid_arguments",
+    "passed": true
+  },
+  {
+    "id": "N3",
+    "arguments": "{}",
+    "expected": "invalid_arguments",
+    "actual": "invalid_arguments",
+    "passed": true
+  },
+  {
+    "id": "N4",
+    "arguments": "{\"playbook_id\":\"PB-999\"}",
+    "expected": "not_found",
+    "actual": "not_found",
+    "passed": true
+  }
+]

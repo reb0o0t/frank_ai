@@ -1,1 +1,2 @@
 numpy==2.3.5
+faiss-cpu==1.15.1

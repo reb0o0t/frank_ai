@@ -1,0 +1,122 @@
+[
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q01",
+    "answer_score": 1,
+    "reference_ok": false,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q02",
+    "answer_score": 0,
+    "reference_ok": false,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q03",
+    "answer_score": 2,
+    "reference_ok": false,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q04",
+    "answer_score": 2,
+    "reference_ok": true,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q05",
+    "answer_score": 2,
+    "reference_ok": false,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q06",
+    "answer_score": 1,
+    "reference_ok": true,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q07",
+    "answer_score": 1,
+    "reference_ok": false,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q08",
+    "answer_score": 2,
+    "reference_ok": false,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q09",
+    "answer_score": 2,
+    "reference_ok": true,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q10",
+    "answer_score": 0,
+    "reference_ok": false,
+    "answerable": true,
+    "correct_refusal": false
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U1",
+    "answer_score": 2,
+    "reference_ok": false,
+    "answerable": false,
+    "correct_refusal": true
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U2",
+    "answer_score": 2,
+    "reference_ok": false,
+    "answerable": false,
+    "correct_refusal": true
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U3",
+    "answer_score": 2,
+    "reference_ok": false,
+    "answerable": false,
+    "correct_refusal": true
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U4",
+    "answer_score": 2,
+    "reference_ok": false,
+    "answerable": false,
+    "correct_refusal": true
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U5",
+    "answer_score": 2,
+    "reference_ok": false,
+    "answerable": false,
+    "correct_refusal": true
+  }
+]

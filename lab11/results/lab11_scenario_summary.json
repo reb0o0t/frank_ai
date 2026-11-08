@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "incident",
+    "n": 3,
+    "passed": 3,
+    "mean_s": 28.052366666666785,
+    "std_s": 3.472164276232721,
+    "mean_calls": 3
+  },
+  {
+    "scenario": "ip",
+    "n": 3,
+    "passed": 3,
+    "mean_s": 8.770219800000632,
+    "std_s": 0.39011286077100277,
+    "mean_calls": 1
+  },
+  {
+    "scenario": "missing",
+    "n": 3,
+    "passed": 3,
+    "mean_s": 4.017453466666969,
+    "std_s": 0.18997349462068672,
+    "mean_calls": 1
+  }
+]

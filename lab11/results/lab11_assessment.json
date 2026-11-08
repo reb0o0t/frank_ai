@@ -1,0 +1,92 @@
+[
+  {
+    "scenario": "incident",
+    "max_rounds": 6,
+    "repeat": 1,
+    "passed": true
+  },
+  {
+    "scenario": "incident",
+    "max_rounds": 6,
+    "repeat": 2,
+    "passed": true
+  },
+  {
+    "scenario": "incident",
+    "max_rounds": 6,
+    "repeat": 3,
+    "passed": true
+  },
+  {
+    "scenario": "ip",
+    "max_rounds": 6,
+    "repeat": 1,
+    "passed": true
+  },
+  {
+    "scenario": "ip",
+    "max_rounds": 6,
+    "repeat": 2,
+    "passed": true
+  },
+  {
+    "scenario": "ip",
+    "max_rounds": 6,
+    "repeat": 3,
+    "passed": true
+  },
+  {
+    "scenario": "missing",
+    "max_rounds": 6,
+    "repeat": 1,
+    "passed": true
+  },
+  {
+    "scenario": "missing",
+    "max_rounds": 6,
+    "repeat": 2,
+    "passed": true
+  },
+  {
+    "scenario": "missing",
+    "max_rounds": 6,
+    "repeat": 3,
+    "passed": true
+  },
+  {
+    "scenario": "incident",
+    "max_rounds": 2,
+    "repeat": 1,
+    "passed": false
+  },
+  {
+    "scenario": "incident",
+    "max_rounds": 2,
+    "repeat": 2,
+    "passed": false
+  },
+  {
+    "scenario": "incident",
+    "max_rounds": 2,
+    "repeat": 3,
+    "passed": false
+  },
+  {
+    "scenario": "incident",
+    "max_rounds": 4,
+    "repeat": 1,
+    "passed": true
+  },
+  {
+    "scenario": "incident",
+    "max_rounds": 4,
+    "repeat": 2,
+    "passed": true
+  },
+  {
+    "scenario": "incident",
+    "max_rounds": 4,
+    "repeat": 3,
+    "passed": true
+  }
+]

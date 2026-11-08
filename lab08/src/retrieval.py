@@ -99,7 +99,7 @@ def main():
         save(name,rr);rows+=rr;print(name,'done',flush=True)
     save('lab07_09_search',rows)
     generation=[]
-    for name in ['dense_600_100_k2','dense_600_100_k4','dense_600_100_k8','dense_300_100_k4','hybrid_600_100_k4']:
+    for name in ['dense_600_100_k2','dense_600_100_k4','dense_600_100_k8','dense_300_100_k4','dense_1200_100_k4','hybrid_600_100_k4']:
         rr=json.loads((RESULTS/(name+'.json')).read_text(encoding='utf-8'));path=RESULTS/('rag_'+name+'.json')
         done=json.loads(path.read_text(encoding='utf-8')) if path.exists() else []
         for r in rr[len(done):]:

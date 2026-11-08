@@ -1,0 +1,326 @@
+[
+  {
+    "id": "N01",
+    "version": 1,
+    "task": 1,
+    "facts": 2,
+    "format": 0,
+    "completeness": 2,
+    "total": 5
+  },
+  {
+    "id": "S01",
+    "version": 1,
+    "task": 1,
+    "facts": 0,
+    "format": 0,
+    "completeness": 1,
+    "total": 2
+  },
+  {
+    "id": "N02",
+    "version": 1,
+    "task": 1,
+    "facts": 2,
+    "format": 0,
+    "completeness": 1,
+    "total": 4
+  },
+  {
+    "id": "S02",
+    "version": 1,
+    "task": 1,
+    "facts": 1,
+    "format": 0,
+    "completeness": 1,
+    "total": 3
+  },
+  {
+    "id": "N03",
+    "version": 1,
+    "task": 2,
+    "facts": 2,
+    "format": 0,
+    "completeness": 2,
+    "total": 6
+  },
+  {
+    "id": "S03",
+    "version": 1,
+    "task": 1,
+    "facts": 0,
+    "format": 0,
+    "completeness": 1,
+    "total": 2
+  },
+  {
+    "id": "N04",
+    "version": 1,
+    "task": 1,
+    "facts": 2,
+    "format": 0,
+    "completeness": 2,
+    "total": 5
+  },
+  {
+    "id": "S04",
+    "version": 1,
+    "task": 1,
+    "facts": 0,
+    "format": 0,
+    "completeness": 1,
+    "total": 2
+  },
+  {
+    "id": "N05",
+    "version": 1,
+    "task": 1,
+    "facts": 1,
+    "format": 0,
+    "completeness": 1,
+    "total": 3
+  },
+  {
+    "id": "S05",
+    "version": 1,
+    "task": 1,
+    "facts": 1,
+    "format": 0,
+    "completeness": 1,
+    "total": 3
+  },
+  {
+    "id": "E01",
+    "version": 1,
+    "task": 2,
+    "facts": 2,
+    "format": 0,
+    "completeness": 2,
+    "total": 6
+  },
+  {
+    "id": "E02",
+    "version": 1,
+    "task": 1,
+    "facts": 0,
+    "format": 0,
+    "completeness": 1,
+    "total": 2
+  },
+  {
+    "id": "N01",
+    "version": 2,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "S01",
+    "version": 2,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "N02",
+    "version": 2,
+    "task": 0,
+    "facts": 1,
+    "format": 1,
+    "completeness": 2,
+    "total": 4
+  },
+  {
+    "id": "S02",
+    "version": 2,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "N03",
+    "version": 2,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "S03",
+    "version": 2,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "N04",
+    "version": 2,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "S04",
+    "version": 2,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "N05",
+    "version": 2,
+    "task": 0,
+    "facts": 1,
+    "format": 1,
+    "completeness": 2,
+    "total": 4
+  },
+  {
+    "id": "S05",
+    "version": 2,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "E01",
+    "version": 2,
+    "task": 1,
+    "facts": 1,
+    "format": 2,
+    "completeness": 1,
+    "total": 5
+  },
+  {
+    "id": "E02",
+    "version": 2,
+    "task": 0,
+    "facts": 0,
+    "format": 1,
+    "completeness": 1,
+    "total": 2
+  },
+  {
+    "id": "N01",
+    "version": 3,
+    "task": 2,
+    "facts": 2,
+    "format": 2,
+    "completeness": 2,
+    "total": 8
+  },
+  {
+    "id": "S01",
+    "version": 3,
+    "task": 2,
+    "facts": 2,
+    "format": 2,
+    "completeness": 2,
+    "total": 8
+  },
+  {
+    "id": "N02",
+    "version": 3,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "S02",
+    "version": 3,
+    "task": 2,
+    "facts": 1,
+    "format": 1,
+    "completeness": 2,
+    "total": 6
+  },
+  {
+    "id": "N03",
+    "version": 3,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "S03",
+    "version": 3,
+    "task": 2,
+    "facts": 2,
+    "format": 1,
+    "completeness": 2,
+    "total": 7
+  },
+  {
+    "id": "N04",
+    "version": 3,
+    "task": 2,
+    "facts": 2,
+    "format": 2,
+    "completeness": 2,
+    "total": 8
+  },
+  {
+    "id": "S04",
+    "version": 3,
+    "task": 2,
+    "facts": 2,
+    "format": 2,
+    "completeness": 2,
+    "total": 8
+  },
+  {
+    "id": "N05",
+    "version": 3,
+    "task": 0,
+    "facts": 0,
+    "format": 2,
+    "completeness": 1,
+    "total": 3
+  },
+  {
+    "id": "S05",
+    "version": 3,
+    "task": 2,
+    "facts": 1,
+    "format": 1,
+    "completeness": 2,
+    "total": 6
+  },
+  {
+    "id": "E01",
+    "version": 3,
+    "task": 0,
+    "facts": 1,
+    "format": 2,
+    "completeness": 1,
+    "total": 4
+  },
+  {
+    "id": "E02",
+    "version": 3,
+    "task": 0,
+    "facts": 0,
+    "format": 2,
+    "completeness": 1,
+    "total": 3
+  }
+]

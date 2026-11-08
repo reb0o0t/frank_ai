@@ -1,0 +1,51 @@
+{
+  "trace": [
+    {
+      "name": "get_playbook",
+      "arguments": "{\"playbook_id\":\"PB-001\"}",
+      "result": {
+        "code": "ok",
+        "data": {
+          "id": "PB-001",
+          "title": "Подозрение на компрометацию учётной записи",
+          "steps": [
+            "Сохранить журнал входов",
+            "Проверить IP и подтверждения MFA",
+            "Передать результаты аналитику"
+          ]
+        }
+      }
+    }
+  ],
+  "answer": "План PB-001: Подозрение на компрометацию учётной записи.\n\nДействия:\n1. Сохранить журнал входов\n2. Проверить IP и подтверждения MFA\n3. Передать результаты аналитику",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Ты помощник SOC. Используй инструмент get_playbook, чтобы прочитать указанный план. Только чтение; перечисли действия из полученных данных."
+    },
+    {
+      "role": "user",
+      "content": "Покажи план PB-001."
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning_content": "",
+      "tool_calls": [
+        {
+          "type": "function",
+          "id": "35rMiViMZNKHIWxfvKrXZLkSQqMyEcqN",
+          "function": {
+            "name": "get_playbook",
+            "arguments": "{\"playbook_id\":\"PB-001\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "35rMiViMZNKHIWxfvKrXZLkSQqMyEcqN",
+      "content": "{\"code\": \"ok\", \"data\": {\"id\": \"PB-001\", \"title\": \"Подозрение на компрометацию учётной записи\", \"steps\": [\"Сохранить журнал входов\", \"Проверить IP и подтверждения MFA\", \"Передать результаты аналитику\"]}}"
+    }
+  ]
+}

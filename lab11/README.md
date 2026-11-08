@@ -172,6 +172,7 @@ lms load text-embedding-bge-m3 --gpu off -y
 
 - [environment.json](results/environment.json)
 - [lab11_demo.json](results/lab11_demo.json)
+- [lab11_injection_policy.json](results/lab11_injection_policy.json)
 - [lab11_real.csv](results/lab11_real.csv)
 - [lab11_real.json](results/lab11_real.json)
 - [lab11_real_initial.csv](results/lab11_real_initial.csv)

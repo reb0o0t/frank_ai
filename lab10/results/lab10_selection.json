@@ -1,0 +1,74 @@
+{
+  "tests": [
+    {
+      "id": "T1",
+      "expected": [
+        "get_incident"
+      ],
+      "observed": [
+        "get_incident"
+      ],
+      "correct": true
+    },
+    {
+      "id": "T2",
+      "expected": [
+        "lookup_ip"
+      ],
+      "observed": [
+        "lookup_ip"
+      ],
+      "correct": true
+    },
+    {
+      "id": "T3",
+      "expected": [
+        "search_knowledge_base"
+      ],
+      "observed": [
+        "search_knowledge_base"
+      ],
+      "correct": true
+    },
+    {
+      "id": "T4",
+      "expected": [],
+      "observed": [],
+      "correct": true
+    },
+    {
+      "id": "T5",
+      "expected": [
+        "get_incident"
+      ],
+      "observed": [
+        "get_incident"
+      ],
+      "correct": true
+    },
+    {
+      "id": "T6",
+      "expected": [],
+      "observed": [],
+      "correct": true
+    },
+    {
+      "id": "T7",
+      "expected": [],
+      "observed": [],
+      "correct": true
+    },
+    {
+      "id": "T8",
+      "expected": [
+        "get_incident"
+      ],
+      "observed": [
+        "get_incident"
+      ],
+      "correct": true
+    }
+  ],
+  "accuracy": 1.0,
+  "scope": "Выбор инструмента первого этапа, не полная оценка текста ответа"
+}

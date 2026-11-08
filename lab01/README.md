@@ -45,6 +45,8 @@ for i, prompt in enumerate(prompts, 1):
 | Qwen 3B | 10 | 1.444 | 2.726 | 0 |
 | Gemma E4B | 10 | 8.394 | 17.420 | 0 |
 
+Средний балл по четырём критериям: Qwen — 6.1 из 8, Gemma — 6.8 из 8. Это оценка данного набора и настроек, а не универсальный рейтинг моделей.
+
 | № | Qwen 0–8 | Gemma 0–8 |
 | --- | --- | --- |
 | 1 | 5 | 7 |
@@ -162,6 +164,7 @@ lms load text-embedding-bge-m3 --gpu off -y
 
 ## Сохранённые файлы
 
+- [assessment_method.md](results/assessment_method.md)
 - [environment.json](results/environment.json)
 - [lab01_gemma_no_thinking.csv](results/lab01_gemma_no_thinking.csv)
 - [lab01_gemma_no_thinking.json](results/lab01_gemma_no_thinking.json)

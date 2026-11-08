@@ -147,6 +147,7 @@ lms load text-embedding-bge-m3 --gpu off -y
 
 ## Сохранённые файлы
 
+- [assessment_method.md](results/assessment_method.md)
 - [cloud_availability.csv](results/cloud_availability.csv)
 - [cloud_availability.json](results/cloud_availability.json)
 - [cloud_model_info.json](results/cloud_model_info.json)

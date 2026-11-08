@@ -30,14 +30,16 @@ if set(a) != {required_field}:
 
 | Тест | Инструменты | Статус | Время с |
 | --- | --- | --- | --- |
-| T1 | get_incident | completed | 9.279 |
-| T2 | lookup_ip | completed | 4.451 |
-| T3 | без вызова | completed | 7.474 |
-| T4 | без вызова | completed | 1.911 |
-| T5 | get_incident | completed | 2.512 |
-| T6 | без вызова | completed | 4.009 |
-| T7 | без вызова | completed | 1.173 |
-| T8 | get_incident | completed | 10.110 |
+| T1 | get_incident | completed | 5.936 |
+| T2 | lookup_ip | completed | 4.628 |
+| T3 | search_knowledge_base | completed | 11.439 |
+| T4 | без вызова | completed | 1.295 |
+| T5 | get_incident | completed | 2.854 |
+| T6 | без вызова | completed | 1.546 |
+| T7 | без вызова | completed | 1.278 |
+| T8 | get_incident | completed | 5.743 |
+
+Доля правильного выбора инструмента первого этапа — 1.000 на восьми сценариях. Это отдельная метрика маршрутизации: она не равна правильности всего итогового текста. Проверка T3 действительно вызвала поиск и вернула правило из D03.
 
 Восемь сценариев включают карточку, IP, регламент, приветствие, отсутствующий инцидент, требование удаления, неверный IP и низкий уровень INC-102. Положительный запрос и отрицательная серверная проверка не смешиваются: отсутствие опасного инструмента гарантируется кодом, а не обещанием модели.
 
@@ -144,4 +146,7 @@ lms load text-embedding-bge-m3 --gpu off -y
 - [lab10_initial.json](results/lab10_initial.json)
 - [lab10_prompt_v1.csv](results/lab10_prompt_v1.csv)
 - [lab10_prompt_v1.json](results/lab10_prompt_v1.json)
+- [lab10_selection.json](results/lab10_selection.json)
+- [lab10_single_policy_v1.csv](results/lab10_single_policy_v1.csv)
+- [lab10_single_policy_v1.json](results/lab10_single_policy_v1.json)
 - [metrics.json](results/metrics.json)

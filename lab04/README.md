@@ -153,6 +153,7 @@ lms load text-embedding-bge-m3 --gpu off -y
 
 ## Сохранённые файлы
 
+- [assessment_method.md](results/assessment_method.md)
 - [environment.json](results/environment.json)
 - [lab04.csv](results/lab04.csv)
 - [lab04.json](results/lab04.json)

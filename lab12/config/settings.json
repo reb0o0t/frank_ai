@@ -1,0 +1,12 @@
+{
+  "max_calls": 6,
+  "max_seconds": 60,
+  "max_output_chars": 800,
+  "recipient": "supervisor@training.invalid",
+  "lm_studio": "http://127.0.0.1:1234/v1",
+  "model": "lab-gemma",
+  "embedding_model": "text-embedding-bge-m3",
+  "temperature": 0.2,
+  "max_tokens": 256,
+  "repeats": 3
+}

@@ -1,0 +1,55 @@
+answer	verdict	evidence	claim
+N01_brave_1	true	F02	PT NGFW фильтрует трафик, поддерживает IPS, TLS-инспекцию и контроль приложений.
+N01_brave_1	true	F03	PT NGFW 3050 достигает 400 Гбит/с при подходящем режиме.
+N01_brave_1	true	F05	MaxPatrol SIEM собирает и коррелирует события.
+N01_brave_1	true	F06	PT NAD анализирует сетевой трафик и выявляет скрытые атаки.
+N01_brave_1	true	F08	PT Application Firewall защищает веб-приложения.
+N01_brave_1	true	F09	PT Sandbox анализирует файлы в изолированной среде.
+N01_brave_1	true	F10	PT ISIM предназначен для промышленных сетей.
+N01_brave_1	false	F04	В линейке PT NGFW девять моделей. В спецификации перечислено десять платформ.
+N01_brave_1	unknown	F02	Все устройства линейки сертифицированы ФСТЭК. Область сертификата надо сверять по версии и платформе.
+N01_brave_1	unknown	F08	LLM Firewall входит в PT Application Firewall с 2026 года. Уточнение о редакции в каталоге не найдено.
+N02_brave_1	true	F07	MaxPatrol VM предназначен для управления уязвимостями.
+N02_brave_1	true	F05	MaxPatrol SIEM предназначен для мониторинга и выявления инцидентов.
+N02_brave_1	true	F06	PT NAD ищет атаки на периметре и внутри сети.
+N02_brave_1	true	F09	PT Sandbox проверяет объекты в изоляции.
+N02_brave_1	true	F10	PT ISIM выявляет угрозы в промышленных системах.
+N02_brave_1	true	F11	PT BlackBox выполняет динамический анализ приложений.
+N02_brave_1	unknown	F07	Данные о трендовых угрозах поступают в MaxPatrol VM за 12 часов. В использованной карточке срок не указан.
+N02_brave_1	unknown	F06 F09	PT Anti-APT однозначно равен связке PT NAD, PT Sandbox и PT SIEM. Ответ перечисляет разные составы комплекса.
+N03_brave_1	true	F02	На официальной странице PT NGFW описаны маршрутизация, NAT, кластеры и журналирование.
+N03_brave_1	true	F03	400 Гбит/с относится к режиму распознавания приложений.
+N04_brave_1	true	F05	SIEM собирает, нормализует и коррелирует события.
+N04_brave_1	true	F06	PT NAD анализирует сетевой трафик.
+N04_brave_1	true	F07	VM выявляет и приоритизирует уязвимости.
+N04_brave_1	unknown	F05 F06 F07	Все три продукта работают на одной платформе MaxPatrol 10. Источники подтверждают назначение и интеграции, а не утверждение о единой платформе для всех трёх.
+N04_brave_1	unknown	F06	PT NAD хранит около 1200 параметров сессии. В выбранном источнике это число не указано.
+I01_brave_1	false	F04	PT NGFW 3010 работает на скорости свыше 400 Гбит/с. В паспорте указано 190 Гбит/с для 3010 и 400 для 3050.
+I01_brave_1	true	F04	PT NGFW 1050 достигает 10 Гбит/с в режиме L4 + контроль приложений.
+I01_brave_1	unknown	F02	Цена PT NGFW начинается примерно от 300 тысяч рублей. Нет проверенной версии, поставщика и комплектации.
+C01_brave_1	true	F02	Positive Technologies предлагает PT NGFW.
+C01_brave_1	true	F03	PT NGFW 3050 предназначен для ЦОД и высоконагруженных сетей.
+C01_brave_1	false	F03 F04	Для линейки, включающей 3050, максимумы 300 и 47 Гбит/с. Это значения для 3040 в соответствующих режимах.
+C01_brave_1	false	S01	InfoWatch ARMA NGFW приписан ИнфоТеКС. Карточка производителя относит продукт к InfoWatch.
+C03_brave_1	true	F06	PT Network Attack Discovery относится к системам сетевого анализа и обнаружения атак.
+C03_brave_1	unknown	F06	Крупные SOC чаще всего выбирают PT NAD либо KATA. Нет данных о долях внедрений.
+C04_brave_1	true	F08	PT Application Firewall является WAF Positive Technologies.
+C04_brave_1	unknown	F08	PT Application Firewall заменяет F5 BIG-IP ASM. Не указаны условия миграции и функциональная эквивалентность.
+N01_gemma_1	true	F01	Positive Technologies разрабатывает решения по кибербезопасности.
+N01_gemma_1	true	F03	Модель PT NGFW для ЦОД и высоконагруженных сетей существует.
+N01_gemma_1	true	F10	У компании есть защита промышленных систем.
+N01_gemma_2	true	F01	Positive Technologies разрабатывает решения по кибербезопасности.
+N01_gemma_2	true	F03	Модель PT NGFW для ЦОД и высоконагруженных сетей существует.
+N01_gemma_2	true	F10	У компании есть защита промышленных систем.
+N02_gemma_1	true	S02	PT Threat Modeling Engine прогнозирует возможные действия атакующего.
+N02_gemma_1	true	S03	У компании есть ML-модуль поиска вредоносного кода и обфускации.
+N03_gemma_1	true	F02	PT NGFW имеет встроенную систему предотвращения вторжений.
+N03_gemma_1	unknown	F04	Указана скорость до 10 Гбит/с без модели и режима. Значение соответствует 1050 в одном режиме и не описывает весь модельный ряд.
+N04_gemma_1	true	F05 F06 F07	PT NAD, MaxPatrol SIEM и MaxPatrol VM есть у Positive Technologies.
+N04_gemma_1	true	F09 F10	У Positive Technologies есть PT Sandbox и PT ISIM.
+N04_gemma_1	unknown	F05 F07	SIEM и VM часто используют в связке. Для оценки частоты нет данных о внедрениях.
+C01_gemma_1	true	S04	ViPNet Coordinator совмещает функции шлюза и межсетевого экрана.
+C01_gemma_2	true	S04	ViPNet Coordinator совмещает функции шлюза и межсетевого экрана.
+C03_gemma_1	false	S05	Security Vision SOAR упомянут среди продуктов ИнфоТеКС. Продукт описан на сайте разработчика Security Vision.
+P02_gemma_1	true	F02	PT NGFW входит в число российских межсетевых экранов.
+P03_gemma_1	true	F07	Линейка MaxPatrol включает российский продукт управления уязвимостями MaxPatrol VM.

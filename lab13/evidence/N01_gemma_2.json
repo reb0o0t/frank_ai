@@ -1,0 +1,75 @@
+{
+  "id": "N01",
+  "intent": "брендовый",
+  "query": "Что выпускает Positive Technologies для защиты корпоративных сетей?",
+  "run": 2,
+  "checked_at": "2026-11-12T11:54:20.062Z",
+  "system": "Gemma + веб-поиск",
+  "model": "lab-gemma",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Positive Technologies выпустила новую модель PT NGFW для защиты дата-центров и высоконагруженных корпоративных сетей - CNews",
+      "url": "https://safe.cnews.ru/news/line/2026-02-25_positive_technologies_vypustila_novuyu",
+      "snippet": "Published: 8 months ago; Crawled: last month; # Positive Technologies выпустила новую модель PT NGFW для защиты дата-центров и высоконагруженных корпоративных сетей ..."
+    },
+    {
+      "id": 2,
+      "title": "Продукты и решения Positive Technologies",
+      "url": "https://ptsecurity.com/products/",
+      "snippet": "Crawled: 3 weeks ago; Защита индустриальных компаний от киберугроз на сетевом, системном и прикладном уровне. ... ### Безопасность промышленных сетей ... Система многоуровневой"
+    },
+    {
+      "id": 3,
+      "title": "Продукты, решения, сервисы – Годовой отчет Positive Technologies 2024",
+      "url": "https://ar2024.ptsecurity.com/products-solutions-services",
+      "snippet": "Crawled: today; Продукт относится сразу к двум нишам: это и средство защиты, так как обеспечивает безопасность периметра компании от внешних угроз, и ИТ‑решение,"
+    },
+    {
+      "id": 4,
+      "title": "Вышла новая модель PT NGFW для защиты дата-центров и высоконагруженных корпоративных сетей | Новости Positive Technologies",
+      "url": "https://ptsecurity.com/about/news/a-new-pt-ngfw-model-has-been-released-for-protecting-data-centers-and-high-load-corporate-networks/",
+      "snippet": "Published: 8 months ago; Crawled: 2 months ago; # Вышла новая модель PT NGFW для защиты дата-центров и высоконагруженных корпоративных сетей ... Производительность"
+    },
+    {
+      "id": 5,
+      "title": "О компании Positive Technologies",
+      "url": "https://ptsecurity.com/about/",
+      "snippet": "Crawled: 2 weeks ago; Positive Technologies — ведущий разработчик продуктов, решений и сервисов для результативной кибербезопасности, позволяющих выявлять и предотвращать атаки до того,"
+    }
+  ],
+  "status": "ok",
+  "answer": "Positive Technologies разрабатывает продукты и решения для комплексной кибербезопасности [5]. Для защиты корпоративных сетей компания выпускает, в частности, новую модель PT NGFW (Next-Generation Firewall), предназначенную для защиты дата-центров и высоконагруженных корпоративных сетей [1], [4].\n\nКроме того, Positive Technologies предлагает решения для:\n*   Защиты индустриальных компаний от киберугроз на сетевом, системном и прикладном уровнях, включая системы многоуровневой безопасности промышленных сетей [2].\n*   Средств защиты периметра компании от внешних угроз, которые могут быть также ИТ-решениями [3].",
+  "raw_response": {
+    "id": "chatcmpl-huom6m3mt44f45lp5x8vm",
+    "object": "chat.completion",
+    "created": 1794484751,
+    "model": "lab-gemma",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Positive Technologies разрабатывает продукты и решения для комплексной кибербезопасности [5]. Для защиты корпоративных сетей компания выпускает, в частности, новую модель PT NGFW (Next-Generation Firewall), предназначенную для защиты дата-центров и высоконагруженных корпоративных сетей [1], [4].\n\nКроме того, Positive Technologies предлагает решения для:\n*   Защиты индустриальных компаний от киберугроз на сетевом, системном и прикладном уровнях, включая системы многоуровневой безопасности промышленных сетей [2].\n*   Средств защиты периметра компании от внешних угроз, которые могут быть также ИТ-решениями [3].",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 651,
+      "completion_tokens": 152,
+      "total_tokens": 803,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "lab-gemma"
+  },
+  "finish_reason": "stop",
+  "seconds": 18.894,
+  "generated_at": "2026-11-12T11:59:30+00:00"
+}

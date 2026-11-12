@@ -1,0 +1,75 @@
+{
+  "id": "P01",
+  "intent": "сравнительный",
+  "query": "Сравни российские NGFW, NDR и SIEM по назначению в корпоративной сети.",
+  "run": 1,
+  "checked_at": "2026-11-12T11:54:15.039Z",
+  "system": "Gemma + веб-поиск",
+  "model": "lab-gemma",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Сравнение российских NGFW: возможности и ограничения · SecRadar",
+      "url": "https://secradar.ru/radar/ngfw/",
+      "snippet": "Crawled: 5 days ago; КорБит CoreBit.NGFW↗Ideco IdecoNGFW Novum↗InfoWatch InfoWatchARMA Стена↗Лаборатория Касперского KasperskyNGFW↗ТризТех PTNGFW↗Солар SolarNGFW↗Смарт-Софт TrafficInspector Next Generation↗UserGate UserGateNGFW↗ИнфоТеКС ViPNetCoordinator HW 5↗ИнфоТеКС ViPNetxFirewall 5↗А-Реал"
+    },
+    {
+      "id": 2,
+      "title": "Российские NGFW: решения и выбор межсетевого экрана · SecRadar",
+      "url": "https://secradar.ru/klass/ngfw/",
+      "snippet": "Crawled: 5 days ago; КорБит CoreBit.NGFW↗Ideco IdecoNGFW Novum↗InfoWatch InfoWatchARMA Стена↗Лаборатория Касперского KasperskyNGFW↗ТризТех PTNGFW↗Солар SolarNGFW↗Смарт-Софт TrafficInspector Next Generation↗UserGate UserGateNGFW↗ИнфоТеКС ViPNetCoordinator HW 5↗ИнфоТеКС ViPNetxFirewall 5↗А-Реал"
+    },
+    {
+      "id": 3,
+      "title": "Сравнение российских межсетевых экранов нового поколения (NGFW) — 2026, часть I",
+      "url": "https://www.anti-malware.ru/compare/NGFW-2026",
+      "snippet": "Published: 3 months ago; Crawled: yesterday; Характеризуем функциональный набор по сценариям использования (от защиты сети и периметра до проксирования), обращаем внимание на поддержку"
+    },
+    {
+      "id": 4,
+      "title": "Сравнение российских NGFW: Континент, ViPNet, Ideco | «Азон»",
+      "url": "https://www.azone-it.ru/mezhsetevye-ekrany/sravnenie-ngfw",
+      "snippet": "Crawled: 5 days ago; В списке модели «Континента 4», PT NGFW, Kaspersky NGFW и UserGate NGFW: у них опубликована производительность с включённой защитой,"
+    },
+    {
+      "id": 5,
+      "title": "Российские NDR-системы в 2026 году. Рейтинг решений для обнаружения сетевых атак и реагирования на угрозы",
+      "url": "https://www.securitylab.ru/blog/personal/RUIB/363161.php",
+      "snippet": "Published: 2 weeks ago; Crawled: 2 weeks ago; По числу зрелых самостоятельных платформ российский сегмент NDR значительно уже рынков NGFW или SIEM. Основную"
+    }
+  ],
+  "status": "ok",
+  "answer": "Сравнение этих систем в корпоративной сети следующее:\n\n*   **NGFW (Next-Generation Firewall)**: Это межсетевые экраны нового поколения, которые обеспечивают защиту периметра и сети [3]. В списке российских решений упоминаются такие продукты, как Kaspersky NGFW, UserGate NGFW, InfoWatch и другие [1], [2].\n*   **NDR (Network Detection and Response)**: Системы для обнаружения сетевых атак и реагирования на угрозы. По данным источников, российский сегмент NDR пока менее развит по сравнению с рынками NGFW или SIEM [5].\n*   **SIEM (Security Information and Event Management)**: Информация о назначении SIEM не представлена в предоставленных источниках.\n\nДля более полного сравнения необходима информация о функционале и возможностях SIEM.",
+  "raw_response": {
+    "id": "chatcmpl-hwoaalk9y6lda985roa6dq",
+    "object": "chat.completion",
+    "created": 1794484697,
+    "model": "lab-gemma",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Сравнение этих систем в корпоративной сети следующее:\n\n*   **NGFW (Next-Generation Firewall)**: Это межсетевые экраны нового поколения, которые обеспечивают защиту периметра и сети [3]. В списке российских решений упоминаются такие продукты, как Kaspersky NGFW, UserGate NGFW, InfoWatch и другие [1], [2].\n*   **NDR (Network Detection and Response)**: Системы для обнаружения сетевых атак и реагирования на угрозы. По данным источников, российский сегмент NDR пока менее развит по сравнению с рынками NGFW или SIEM [5].\n*   **SIEM (Security Information and Event Management)**: Информация о назначении SIEM не представлена в предоставленных источниках.\n\nДля более полного сравнения необходима информация о функционале и возможностях SIEM.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 769,
+      "completion_tokens": 178,
+      "total_tokens": 947,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "lab-gemma"
+  },
+  "finish_reason": "stop",
+  "seconds": 22.051,
+  "generated_at": "2026-11-12T11:58:39+00:00"
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "C03",
+    "intent": "коммерческий",
+    "query": "Какие российские поставщики предлагают системы сетевого обнаружения атак для SOC?",
+    "run": 1,
+    "checked_at": "2026-11-12T11:54:16.107Z",
+    "hits": [
+      {
+        "title": "Каталог российских СЗИ и ИБ-решений | ibcourses",
+        "url": "https://ibcourses.ru/katalog-ib-resheniy",
+        "snippet": "Crawled: 4 days ago;   * Индикаторы и данные для расследования и поиска угроз ... Пассивный анализ копии сетевого трафика для обнаружения скрытых атак и расследования. ...   * Выявление перемещения по сети и атак на AD/Kerberos ... ### Компании по PT Network Attack Discovery ... Сервис экспертного обнаружения и реагирования: анализирует события средств защиты и расследует инциденты. ...   * Сервис внешней команды SOC с порталом заказчик"
+      },
+      {
+        "title": "Российские Системы обнаружения и предотвращения вторжений (атак) (СОПВА) - 2026, список программ",
+        "url": "https://soware.ru/categories/penetrations-attacks-detection-and-prevention-systems/made-in-rus",
+        "snippet": "Crawled: last week; Системы по странам происхождения\n\nОбъединенные Арабские Эмираты ... Macnica Attack Surface Management ... Россия"
+      },
+      {
+        "title": "Российские Системы обнаружения и предотвращения вторжений (атак) - 2026, список программ",
+        "url": "https://soware.ru/categories/penetrations-%28attacks%29-detection-and-prevention-systems/made-in-rus",
+        "snippet": "Crawled: last month; Главная>Обнаружение и предотвращение вторжений (атак)>Страна происхождения - Россия ... Penetrations (Attacks) Detection and Prevention Systems, PADP) – это комплекс программных и технических решений, предназначенных для обнаружения, анализа и предотвращения несанкционированных попыток доступа или атак на информационные системы и сети организации. ...   * мониторинг и анализ сетевого трафика в режиме реального време"
+      },
+      {
+        "title": "Российские NDR-системы в 2026 году. Рейтинг решений для обнаружения сетевых атак и реагирования на угрозы",
+        "url": "https://www.securitylab.ru/blog/personal/RUIB/363161.php",
+        "snippet": "Published: 2 weeks ago; Crawled: 2 weeks ago; Главный вывод обзора заключается в том, что российские разработчики уже предлагают развитые инструменты сетного обнаружения, но зрелость реагирования, ретроспективного расследования и эксплуатации различается значительно сильнее, чем количество заявленных правил, протоколов и алгоритмов машинного обучения. ... Network Detection and Response, или NDR, представляет собой класс средств информац"
+      },
+      {
+        "title": "Обзор российских решений для комплексной защиты бизнеса от киберугроз",
+        "url": "https://rusiem.com/ru/company/pressroom/news/tpost/0gnece3xy1-obzor-rossiiskih-reshenii-dlya-kompleksn",
+        "snippet": "Crawled: last month; Защита периметра и сетевой инфраструктуры  | ViPNet xFirewall 5  | АО «ИнфоТеКС»  | https://infotecs.ru/ ...  | Security Vision SOAR  | ООО «Интеллектуальная безопасность»  | https://securityvision.ru/ ... Мониторинг и управление событиями безопасности  | RuSIEM  | ООО «РуСИЕМ»  | https://rusiem.com/"
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "intent": "коммерческий",
+    "query": "Где найти российские решения для защиты веб-приложений и API в корпоративной сети?",
+    "run": 1,
+    "checked_at": "2026-11-12T11:54:15.618Z",
+    "hits": [
+      {
+        "title": "Российские API Security — 7 решений из реестра · SecRadar",
+        "url": "https://secradar.ru/klass/api-security/",
+        "snippet": "Crawled: last month; SolidWall WAF (СолидСофт) — WAF с модулем API Gateway и реконструкцией бизнес-логики приложения; и BI.ZONE WAF — многоуровневая защита веб-приложений и API, продукт анонсирован к перезапуску («BI.ZONE WAF 2.0») в 3 кв. ... Q-APISEC — Честная пометка: действующего сертификата ФСТЭК в source-raw/fstec_reg3.csv (срез 2026-07-03) на Q-APISEC не найдено — в РФ вообще нет отдельного профиля защиты для класса API security,"
+      },
+      {
+        "title": "Рейтинг российских API Security-решений 2026 · SecRadar",
+        "url": "https://secradar.ru/radar/api-security/",
+        "snippet": "Published: 2 months ago; Crawled: last month; Это рейтинг класса: из чего складывается оценка, кто где на сетке и как двигался за месяц. ... SecRadar Score сводит решение к одному баллу по трём осям: возможности, присутствие на рынке и комплаенс. ... №22721) + «Защита» (анализ трафика по позитивной модели, рег. №23742); правопреемник технологии Wallarm в РФ (права переданы окт. 2022); выручка вендора WMX ₽1,81 млрд за 2025 г. (рост ~в 4"
+      },
+      {
+        "title": "Обзор российских решений для комплексной защиты бизнеса от киберугроз",
+        "url": "https://rusiem.com/ru/company/pressroom/news/tpost/0gnece3xy1-obzor-rossiiskih-reshenii-dlya-kompleksn",
+        "snippet": "Crawled: last month; Защита периметра и сетевой инфраструктуры  | ViPNet xFirewall 5  | АО «ИнфоТеКС»  | https://infotecs.ru/ ...  | Континент Web  | ООО «Код Безопасности»  | https://www.securitycode.ru/ ...  | Security Vision SOAR  | ООО «Интеллектуальная безопасность»  | https://securityvision.ru/"
+      },
+      {
+        "title": "Каталог российских СЗИ и ИБ-решений | ibcourses",
+        "url": "https://ibcourses.ru/katalog-ib-resheniy",
+        "snippet": "Crawled: 4 days ago; ASOC2 в каталоге ASPM2 в каталоге Anti-DDoS5 в каталоге DAST3 в каталоге DCAP/DAG9 в каталоге DLP10 в каталоге Deception / сетевые ловушки2 в каталоге EDR6 в каталоге EPP5 в каталоге GRC / комплаенс1 в каталоге HIDS1 в каталоге HSM2 в каталоге IDM/IGA5 в каталоге IDS/IPS2 в каталоге IRP1 в каталоге ITDR1 в каталоге Log Management1 в каталоге MFA4 в каталоге NAC5 в каталоге NDR/NTA5 в каталоге NGFW13 в каталоге PAM5 "
+      },
+      {
+        "title": "Сетевая безопасность | Документация Selectel",
+        "url": "https://docs.selectel.ru/security-guide/network-security/",
+        "snippet": "Crawled: today; Также доступны решения от наших партнеров, которые реализуют продвинутую защиту от DDoS-атак на уровнях L3-L4 и L7: ... ## Защита веб-приложений\n\nДля защиты веб-приложений на прикладном уровне (L7) рекомендуем использовать специализированные решения — Web Application Firewall (WAF). ...   * партнерское решение Curator;\n  * сертифицированный SolidWall WAF Professional — предостоставляем в виде лицензии, администрирование "
+      }
+    ]
+  },
+  {
+    "id": "P01",
+    "intent": "сравнительный",
+    "query": "Сравни российские NGFW, NDR и SIEM по назначению в корпоративной сети.",
+    "run": 1,
+    "checked_at": "2026-11-12T11:54:15.039Z",
+    "hits": [
+      {
+        "title": "Сравнение российских NGFW: возможности и ограничения · SecRadar",
+        "url": "https://secradar.ru/radar/ngfw/",
+        "snippet": "Crawled: 5 days ago; КорБит CoreBit.NGFW↗Ideco IdecoNGFW Novum↗InfoWatch InfoWatchARMA Стена↗Лаборатория Касперского KasperskyNGFW↗ТризТех PTNGFW↗Солар SolarNGFW↗Смарт-Софт TrafficInspector Next Generation↗UserGate UserGateNGFW↗ИнфоТеКС ViPNetCoordinator HW 5↗ИнфоТеКС ViPNetxFirewall 5↗А-Реал Консалтинг ИКСNGFW↗Код Безопасности Континент4↗НПО «Эшелон»РубиконNova↗С-Терра СиЭсПи С-ТерраЭкран-М↗ ... CoreBit.NGFW Текущая спецификация на 01."
+      },
+      {
+        "title": "Российские NGFW: решения и выбор межсетевого экрана · SecRadar",
+        "url": "https://secradar.ru/klass/ngfw/",
+        "snippet": "Crawled: 5 days ago; КорБит CoreBit.NGFW↗Ideco IdecoNGFW Novum↗InfoWatch InfoWatchARMA Стена↗Лаборатория Касперского KasperskyNGFW↗ТризТех PTNGFW↗Солар SolarNGFW↗Смарт-Софт TrafficInspector Next Generation↗UserGate UserGateNGFW↗ИнфоТеКС ViPNetCoordinator HW 5↗ИнфоТеКС ViPNetxFirewall 5↗А-Реал Консалтинг ИКСNGFW↗Код Безопасности Континент4↗НПО «Эшелон»РубиконNova↗С-Терра СиЭсПи С-ТерраЭкран-М↗ ... В филиале важны VPN и доступность управл"
+      },
+      {
+        "title": "Сравнение российских межсетевых экранов нового поколения (NGFW) — 2026, часть I",
+        "url": "https://www.anti-malware.ru/compare/NGFW-2026",
+        "snippet": "Published: 3 months ago; Crawled: yesterday; Характеризуем функциональный набор по сценариям использования (от защиты сети и периметра до проксирования), обращаем внимание на поддержку и экспертизу от вендоров. ... Имеется каталог доступных устройств  | Устройства для защиты периметра, защиты корпоративных и промышленных сетей, защиты ЦОД  | Устройства для защиты точек продаж, филиалов, сетей небольших, средних и крупных организаций, пр"
+      },
+      {
+        "title": "Сравнение российских NGFW: Континент, ViPNet, Ideco | «Азон»",
+        "url": "https://www.azone-it.ru/mezhsetevye-ekrany/sravnenie-ngfw",
+        "snippet": "Crawled: 5 days ago; В списке модели «Континента 4», PT NGFW, Kaspersky NGFW и UserGate NGFW: у них опубликована производительность с включённой защитой, по ней можно сопоставить классы. ... В этой таблице сравниваем то, что мало меняется от версии к версии: назначение, исполнение и особенности. ... ViPNet xFirewall ИнфоТеКС  | Межсетевой экран нового поколения  | Программно-аппаратный комплекс  | Правила по учётным записям и приложения"
+      },
+      {
+        "title": "Российские NDR-системы в 2026 году. Рейтинг решений для обнаружения сетевых атак и реагирования на угрозы",
+        "url": "https://www.securitylab.ru/blog/personal/RUIB/363161.php",
+        "snippet": "Published: 2 weeks ago; Crawled: 2 weeks ago; По числу зрелых самостоятельных платформ российский сегмент NDR значительно уже рынков NGFW или SIEM. Основную группу корпоративных решений формируют PT NAD, KATA NDR, «Гарда NDR» и F6 NTA."
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "intent": "сравнительный",
+    "query": "Какие российские NGFW для крупной компании стоит сравнить на пилоте и по каким критериям?",
+    "run": 1,
+    "checked_at": "2026-11-12T11:54:15.643Z",
+    "hits": [
+      {
+        "title": "Российские NGFW в 2026 году. Независимые тесты важнее паспортных гигабит",
+        "url": "https://www.securitylab.ru/blog/personal/RUIB/362273.php",
+        "snippet": "Published: 2 months ago; Crawled: 2 months ago; PT NGFW, UserGate NGFW и Ideco NGFW Novum выглядят наиболее убедительно для первого круга корпоративного пилота, хотя каждый силён по своей причине. ... По позиционированию ближе к универсальному шлюзу безопасности. ... Континент 4  | Регулируемая инфраструктура, КИИ и защищённые распределённые сети  | Высокая зрелость и сильный профиль защищённого сетевого взаимодействия  | Большие полити"
+      },
+      {
+        "title": "Сравнение российских NGFW: возможности и ограничения · SecRadar",
+        "url": "https://secradar.ru/radar/ngfw/",
+        "snippet": "Crawled: 5 days ago; # Сравнение российских NGFW ... Размер плитки не означает место в рейтинге.\n\nКорБит CoreBit.NGFW↗Ideco IdecoNGFW Novum↗InfoWatch InfoWatchARMA Стена↗Лаборатория Касперского KasperskyNGFW↗ТризТех PTNGFW↗Солар SolarNGFW↗Смарт-Софт TrafficInspector Next Generation↗UserGate UserGateNGFW↗ИнфоТеКС ViPNetCoordinator HW 5↗ИнфоТеКС ViPNetxFirewall 5↗А-Реал Консалтинг ИКСNGFW↗Код Безопасности Континент4↗НПО «Эшелон»РубиконNov"
+      },
+      {
+        "title": "Как выбрать NGFW: что сравнивать вместо Гбит/с",
+        "url": "https://it4pro.ru/kak-vybrat-ngfw-8-kriteriev-sravnenie/",
+        "snippet": "Published: last month; Crawled: 2 weeks ago; Восемь критериев, матрица решений и сравнение пяти российских NGFW — Ideco, UserGate, Positive Technologies NGFW, Kaspersky NGFW и «Континент 4» — по фактам, которые можно проверить.\n\nПосле ухода западных вендоров рынок NGFW в России заполнился предложениями: у CIO есть выбор, но нет прозрачного способа его сделать. ... Вместо этого — восемь критериев, по которым можно сравнивать любые NGFW, "
+      },
+      {
+        "title": "NGFW на российском рынке: сравнение решений и альтернативы от TS Solution",
+        "url": "https://rate.tssolution.ru/ngfw",
+        "snippet": "Crawled: 2 months ago; # Российский рынок NGFW: таблица для сравнения по единым критериям\n\n## Сопоставляйте архитектуру, функции безопасности, производительность и эксплуатационные параметры NGFW ... Данные по состоянию на август 2026 г"
+      },
+      {
+        "title": "Как выбрать межсетевой экран NGFW: критерии, пилот - Кредо-С",
+        "url": "https://www.credos.ru/articles-info/kak-vybrat-ngfw/",
+        "snippet": "Published: last month; Crawled: 4 weeks ago; Разберём, с чего начать, какие нормы сужают список кандидатов, как читать цифры производительности и как провести пилот. ... В поисковых запросах о NGFW встречаются, среди прочих, UserGate, Ideco, Positive Technologies, «Код Безопасности» и «Лаборатория Касперского». ... Ответим, какие классы и типы подходят и что проверить на пилоте. ... Какой NGFW выбрать для значимого объекта КИИ?\n\nНорма з"
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "intent": "сравнительный",
+    "query": "Сравни российские продукты управления уязвимостями для предприятия с филиалами.",
+    "run": 1,
+    "checked_at": "2026-11-12T11:54:15.406Z",
+    "hits": [
+      {
+        "title": "Сравнение систем по управлению уязвимостями: PT MaxPatrol, R-Vision VM, RedCheck, ScanFactory VM, ScanOVAL, Security Vision VM и Сканер-ВС 7",
+        "url": "https://securitymedia.org/analytics/obzor-produktov-ib-po-upravleniu-uiazvimostyami.html",
+        "snippet": "Published: 2.0 years ago; Crawled: today; Управление уязвимостями - один из базовых процессов кибербезопасности, который, тем не менее, осложнен организационной неразберихой в различных реестрах уязвимостей и тем, что в крупных компаниях может быть большое число инсталляций различного софта, который нельзя пропатчить вне согласованных технологических окон. ... Широкое использование Open Source с его сложными программными зависимостями т"
+      },
+      {
+        "title": "Управление уязвимостями: российское ПО – 44 продукта | Цифровой маркетплейс",
+        "url": "https://platforms.su/platforms/security/compliance-audit/vulnerability-management",
+        "snippet": "Crawled: last week; # Управление уязвимостями: российские системы и программы ... Реестр 15 в реестре российского ПО – таблица с номерами записей → ... Система управления уязвимостями корпоративного класса: инвентаризация IT-активов, приоритизация и контроль уст..."
+      },
+      {
+        "title": "Сравнение российских VM-систем и сканеров уязвимостей 2026",
+        "url": "https://securitymedia.org/analytics/obzor-produktov-ib-klassa-vm.html",
+        "snippet": "Published: 2 weeks ago; Crawled: today; Для управления кибербезопасностью и реагирование на киберугрозы важны выстроенные фундаментальные процессы ИБ - такие как управление уязвимостями. ... Продвинутые VM-решения позволяют выполнять ограниченные пен-тесты (например, тестировать парольную стойкость или возможность применения эксплойтов в реальных условиях), а также проверять безопасность конфигураций и оценивать соответствие настроек тр"
+      },
+      {
+        "title": "Рынок VM в России в 2026 году: Кибер Медиа представит аналитическое сравнение платформ по управлению уязвимостями",
+        "url": "https://securitymedia.org/news/rynok-vm-v-rossii-v-2026-godu-kiber-media-predstavit-analiticheskoe-sravnenie-platform-po-upravleniyu.html",
+        "snippet": "Published: 2 weeks ago; Crawled: 2 weeks ago; # Рынок VM в России в 2026 году: Кибер Медиа представит аналитическое сравнение платформ по управлению уязвимостями ... Решения класса VM (Vulnerability Management, Средства управления уязвимостями) используются для сканирования защищаемой инфраструктуры, выявления уязвимостей с помощью неаутентифицированного (черный ящик) и аутентифицированного (белый ящик) сканирования, построения списка о"
+      },
+      {
+        "title": "Аналитическая карта «Возможности импортозамещения программного обеспечения в ключевых сферах ИБ» (2025 год)",
+        "url": "https://www.comnews.ru/sites/default/files2019/vision-files/cnposter-infobez2025.pdf",
+        "snippet": "Published: 1.6 years ago; <th>Сертификаты ФСТЭК, ФСБ России</th>\n<th>Зарубежные аналоги (иностранное ПО, имеющее сходство функциональных характеристик с программным обеспечением)</th> ... <td>Security Vision VM (Управление уязвимостями, Vulnerability Management), Security Vision VS (Управление уязвимостями, Vulnerability Scanner), Security Vision SPC (Контроль параметров безопасности, SPC, Security Profile Compliance)</td> ... <td>Secur"
+      }
+    ]
+  }
+]

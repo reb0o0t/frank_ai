@@ -1,0 +1,75 @@
+{
+  "id": "P03",
+  "intent": "сравнительный",
+  "query": "Сравни российские продукты управления уязвимостями для предприятия с филиалами.",
+  "run": 1,
+  "checked_at": "2026-11-12T11:54:15.406Z",
+  "system": "Gemma + веб-поиск",
+  "model": "lab-gemma",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Сравнение систем по управлению уязвимостями: PT MaxPatrol, R-Vision VM, RedCheck, ScanFactory VM, ScanOVAL, Security Vision VM и Сканер-ВС 7",
+      "url": "https://securitymedia.org/analytics/obzor-produktov-ib-po-upravleniu-uiazvimostyami.html",
+      "snippet": "Published: 2.0 years ago; Crawled: today; Управление уязвимостями - один из базовых процессов кибербезопасности, который, тем не менее, осложнен организационной неразберихой в различных"
+    },
+    {
+      "id": 2,
+      "title": "Управление уязвимостями: российское ПО – 44 продукта | Цифровой маркетплейс",
+      "url": "https://platforms.su/platforms/security/compliance-audit/vulnerability-management",
+      "snippet": "Crawled: last week; # Управление уязвимостями: российские системы и программы ... Реестр 15 в реестре российского ПО – таблица с номерами записей →"
+    },
+    {
+      "id": 3,
+      "title": "Сравнение российских VM-систем и сканеров уязвимостей 2026",
+      "url": "https://securitymedia.org/analytics/obzor-produktov-ib-klassa-vm.html",
+      "snippet": "Published: 2 weeks ago; Crawled: today; Для управления кибербезопасностью и реагирование на киберугрозы важны выстроенные фундаментальные процессы ИБ - такие как управление уязвимостями."
+    },
+    {
+      "id": 4,
+      "title": "Рынок VM в России в 2026 году: Кибер Медиа представит аналитическое сравнение платформ по управлению уязвимостями",
+      "url": "https://securitymedia.org/news/rynok-vm-v-rossii-v-2026-godu-kiber-media-predstavit-analiticheskoe-sravnenie-platform-po-upravleniyu.html",
+      "snippet": "Published: 2 weeks ago; Crawled: 2 weeks ago; # Рынок VM в России в 2026 году: Кибер Медиа представит аналитическое сравнение платформ по"
+    },
+    {
+      "id": 5,
+      "title": "Аналитическая карта «Возможности импортозамещения программного обеспечения в ключевых сферах ИБ» (2025 год)",
+      "url": "https://www.comnews.ru/sites/default/files2019/vision-files/cnposter-infobez2025.pdf",
+      "snippet": "Published: 1.6 years ago; <th>Сертификаты ФСТЭК, ФСБ России</th> <th>Зарубежные аналоги (иностранное ПО, имеющее сходство функциональных характеристик с программным обеспечением)</th> ... <td>Security Vision VM"
+    }
+  ],
+  "status": "ok",
+  "answer": "Предоставленные источники содержат обзоры и сравнения различных российских систем управления уязвимостями [1], [3]. Упоминаются такие продукты, как PT MaxPatrol, R-Vision VM, RedCheck, ScanFactory VM, ScanOVAL, Security Vision VM и Сканер-ВС 7 [1].\n\nОднако в предоставленных данных нет конкретной информации о том, как эти системы сравниваются именно с учетом **управления филиалами** предприятия. Общие сведения касаются обзора самих продуктов для управления уязвимостями в целом [1], [3]. Для сравнения по критерию \"филиалы\" не хватает детализированных аналитических материалов или кейсов использования.",
+  "raw_response": {
+    "id": "chatcmpl-0udls1wkq33zv9hkrqodb",
+    "object": "chat.completion",
+    "created": 1794484715,
+    "model": "lab-gemma",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Предоставленные источники содержат обзоры и сравнения различных российских систем управления уязвимостями [1], [3]. Упоминаются такие продукты, как PT MaxPatrol, R-Vision VM, RedCheck, ScanFactory VM, ScanOVAL, Security Vision VM и Сканер-ВС 7 [1].\n\nОднако в предоставленных данных нет конкретной информации о том, как эти системы сравниваются именно с учетом **управления филиалами** предприятия. Общие сведения касаются обзора самих продуктов для управления уязвимостями в целом [1], [3]. Для сравнения по критерию \"филиалы\" не хватает детализированных аналитических материалов или кейсов использования.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 801,
+      "completion_tokens": 147,
+      "total_tokens": 948,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "lab-gemma"
+  },
+  "finish_reason": "stop",
+  "seconds": 19.164,
+  "generated_at": "2026-11-12T11:58:54+00:00"
+}

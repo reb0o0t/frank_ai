@@ -1,0 +1,75 @@
+{
+  "id": "N04",
+  "intent": "брендовый",
+  "query": "Чем отличаются PT NAD, MaxPatrol SIEM и MaxPatrol VM у Positive Technologies?",
+  "run": 1,
+  "checked_at": "2026-11-12T11:54:11.254Z",
+  "system": "Gemma + веб-поиск",
+  "model": "lab-gemma",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Бесплатное внедрение MaxPatrol SIEM, VM, PT NAD до 31.12 · Migsoft",
+      "url": "https://migsoft.ru/articles/besplatnoe-vnedrenie-positive-technologies",
+      "snippet": "Published: 2 days ago; Crawled: yesterday; До 31 декабря 2026 года при покупке любого из пяти продуктов Positive Technologies — MaxPatrol SIEM, MaxPatrol"
+    },
+    {
+      "id": 2,
+      "title": "Агент для конечных устройств",
+      "url": "https://ptsecurity.com/our-technologies/agent-for-end-devices/",
+      "snippet": "Crawled: 2 weeks ago; ## Агент в продуктах Positive Technologies ... ### MaxPatrol VM ... ### MaxPatrol SIEM ... * Поведенческий и статический"
+    },
+    {
+      "id": 3,
+      "title": "Позитивная карта импортозамещения",
+      "url": "https://pt-research.storage.yandexcloud.net/positive_research_2023_rus_d12fb58c7d.pdf",
+      "snippet": "Published: 3.5 years ago; | MaxPatrol VM | MaxPatrol SIEM | PT NAD | PT Sandbox | PT ISIM | PT ICS |"
+    },
+    {
+      "id": 4,
+      "title": "PT Industrial Security  Incident Manager",
+      "url": "https://assets.zlonov.ru/events/presentations/2024-03-13-14-%D0%B8%D0%B1%D0%BA%D0%B2%D0%BE/%D0%94%D0%B0%D1%80%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9.pdf",
+      "snippet": "Published: 2.7 years ago; В таблице представлены продукты Positive Technologies, их функциональные возможности и наличие соответствующих возможностей у решений различных производителей. ... |"
+    },
+    {
+      "id": 5,
+      "title": "Positive Technologies: продукты и PT SIEM - что выбрать для SOC",
+      "url": "https://www.securitylab.ru/blog/personal/Technolady/361474.php",
+      "snippet": "Published: 4 months ago; Crawled: last month; В продуктах Positive Technologies это чаще всего связка MaxPatrol VM и MaxPatrol SIEM, а затем постепенное"
+    }
+  ],
+  "status": "ok",
+  "answer": "В предоставленных источниках упоминаются продукты PT NAD, MaxPatrol SIEM и MaxPatrol VM от Positive Technologies [1], [2], [3].\n\n*   **MaxPatrol SIEM** и **MaxPatrol VM** упоминаются вместе как часто используемая связка в продуктах Positive Technologies [5].\n*   В контексте продуктов PT, перечислены также PT NAD, MaxPatrol VM, MaxPatrol SIEM, а также PT Sandbox, PT ISIM и PT ICS [3].\n\nНедостаточно информации для детального описания различий между этими тремя продуктами.",
+  "raw_response": {
+    "id": "chatcmpl-1o31vtj2zxulgb48l8csp",
+    "object": "chat.completion",
+    "created": 1794484646,
+    "model": "lab-gemma",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "В предоставленных источниках упоминаются продукты PT NAD, MaxPatrol SIEM и MaxPatrol VM от Positive Technologies [1], [2], [3].\n\n*   **MaxPatrol SIEM** и **MaxPatrol VM** упоминаются вместе как часто используемая связка в продуктах Positive Technologies [5].\n*   В контексте продуктов PT, перечислены также PT NAD, MaxPatrol VM, MaxPatrol SIEM, а также PT Sandbox, PT ISIM и PT ICS [3].\n\nНедостаточно информации для детального описания различий между этими тремя продуктами.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 694,
+      "completion_tokens": 127,
+      "total_tokens": 821,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "lab-gemma"
+  },
+  "finish_reason": "stop",
+  "seconds": 14.906,
+  "generated_at": "2026-11-12T11:57:40+00:00"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "N03",
+  "intent": "брендовый",
+  "query": "Где на официальном сайте Positive Technologies описаны PT NGFW и его возможности?",
+  "run": 1,
+  "checked_at": "2026-11-12T11:54:10.712Z",
+  "system": "Gemma + веб-поиск",
+  "model": "lab-gemma",
+  "sources": [
+    {
+      "id": 1,
+      "title": "PT NGFW: High-Performance Next Generation Firewall | 400 Gbps on x86 | Positive Technologies",
+      "url": "https://global.ptsecurity.com/en/products/ngfw/",
+      "snippet": "Crawled: 2 months ago; Build-in high-performance IPS engine (a patented Positive Technologies solution) provides complete, integrated, next generation firewall intrusion prevention capabilities at"
+    },
+    {
+      "id": 2,
+      "title": "PT NGFW. ОПИСАНИЕ ПРОДУКТА",
+      "url": "https://assets.zlonov.ru/booklets/%D0%91%D1%80%D0%BE%D1%88%D1%8E%D1%80%D0%B0%20PT%20NGFW.pdf",
+      "snippet": "Published: 3.0 years ago; Crawled: 2.8 years ago; Она позволяет защитить как периметр, где скорость входящего и исходящего трафика составляет до 10 Гбит/с,"
+    },
+    {
+      "id": 3,
+      "title": "Раздел №1  Распределенная коммерческая инфраструктура  Существующие решения",
+      "url": "https://files.data-economy.ru/Docs/NGFW%281%29.pdf",
+      "snippet": "Published: 1.5 years ago; Crawled: 1.5 years ago; Большой желто-зеленый текстовый блок «Описание решения» с двумя колонками описания PT NGFW 20xx: высокопроизводительный межсетевой"
+    },
+    {
+      "id": 4,
+      "title": "PT NGFW. ОПИСАНИЕ ПРОДУКТА",
+      "url": "https://pt-ngfw.global-it.ru/wp-content/uploads/2024/06/PT_NGFW_A4_RUS_0001_05_JUN_2024_WEB_94e7175391.pdf",
+      "snippet": "Published: 2.4 years ago; Crawled: 2.4 years ago; PT Next-Generation Firewall — межсетевой экран нового поколения, сочетающий в себе производительность, надежность и простоту"
+    },
+    {
+      "id": 5,
+      "title": "Продукты, решения, сервисы – Годовой отчет Positive Technologies 2025",
+      "url": "https://ar2025.ptsecurity.com/products-solutions-services",
+      "snippet": "Crawled: today; Объединяет все возможности технологий AI/ML, которые есть в продуктах-компонентах PT X ... У нас есть так называемый manufacturing — классическая разработка,"
+    }
+  ],
+  "status": "ok",
+  "answer": "На официальном сайте Positive Technologies информация о PT NGFW и его возможностях описана по следующей ссылке: [https://global.ptsecurity.com/en/products/ngfw/](https://global.ptsecurity.com/en/products/ngfw/) [1].\n\nСогласно этому источнику, продукт включает встроенный высокопроизводительный IPS-движок (запатентованное решение Positive Technologies), который обеспечивает полные интегрированные возможности предотвращения вторжений межсетевого экрана нового поколения [1].\n\nВ других источниках упоминается, что PT NGFW — это высокопроизводительный межсетевой экран нового поколения, способный защищать периметр с пропускной способностью до 10 Гбит/с [2], а также сочетающий производительность, надежность и простоту [4].",
+  "raw_response": {
+    "id": "chatcmpl-ovby1ytbv6i6o4tdyzx2pq",
+    "object": "chat.completion",
+    "created": 1794484627,
+    "model": "lab-gemma",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "На официальном сайте Positive Technologies информация о PT NGFW и его возможностях описана по следующей ссылке: [https://global.ptsecurity.com/en/products/ngfw/](https://global.ptsecurity.com/en/products/ngfw/) [1].\n\nСогласно этому источнику, продукт включает встроенный высокопроизводительный IPS-движок (запатентованное решение Positive Technologies), который обеспечивает полные интегрированные возможности предотвращения вторжений межсетевого экрана нового поколения [1].\n\nВ других источниках упоминается, что PT NGFW — это высокопроизводительный межсетевой экран нового поколения, способный защищать периметр с пропускной способностью до 10 Гбит/с [2], а также сочетающий производительность, надежность и простоту [4].",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 739,
+      "completion_tokens": 175,
+      "total_tokens": 914,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "lab-gemma"
+  },
+  "finish_reason": "stop",
+  "seconds": 24.865,
+  "generated_at": "2026-11-12T11:57:31+00:00"
+}

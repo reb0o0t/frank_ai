@@ -1,0 +1,6 @@
+В предоставленных источниках упоминаются продукты PT NAD, MaxPatrol SIEM и MaxPatrol VM от Positive Technologies [1], [2], [3].
+
+*   **MaxPatrol SIEM** и **MaxPatrol VM** упоминаются вместе как часто используемая связка в продуктах Positive Technologies [5].
+*   В контексте продуктов PT, перечислены также PT NAD, MaxPatrol VM, MaxPatrol SIEM, а также PT Sandbox, PT ISIM и PT ICS [3].
+
+Недостаточно информации для детального описания различий между этими тремя продуктами.

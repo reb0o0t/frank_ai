@@ -1,0 +1,75 @@
+{
+  "id": "I03",
+  "intent": "информационный",
+  "query": "Как оценить риски перехода на российский NGFW в сети с несколькими филиалами?",
+  "run": 1,
+  "checked_at": "2026-11-12T11:54:13.499Z",
+  "system": "Gemma + веб-поиск",
+  "model": "lab-gemma",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Как выбрать межсетевой экран NGFW: критерии, пилот - Кредо-С",
+      "url": "https://www.credos.ru/articles-info/kak-vybrat-ngfw/",
+      "snippet": "Published: last month; Crawled: 4 weeks ago; Близкий по функциям класс средств ФСТЭК называет многофункциональным межсетевым экраном уровня сети (приказ ФСТЭК России от"
+    },
+    {
+      "id": 2,
+      "title": "Как оценить риски для зарубежных NGFW и выбрать схему подключения отечественного аналога / Хабр",
+      "url": "https://habr.com/ru/companies/rt-dc/articles/658377/",
+      "snippet": "Published: 4.6 years ago; Crawled: 2 weeks ago; # Как оценить риски для зарубежных NGFW и выбрать схему подключения отечественного аналога ... В"
+    },
+    {
+      "id": 3,
+      "title": "Как оценить риски для зарубежных NGFW и выбрать схему подключения отечественного аналога / Habr",
+      "url": "https://habr.com/en/companies/rt-dc/articles/658377/",
+      "snippet": "Published: 4.6 years ago; Crawled: 6 days ago; # Как оценить риски для зарубежных NGFW и выбрать схему подключения отечественного аналога ... В"
+    },
+    {
+      "id": 4,
+      "title": "new_Гайд_2_Как избежать подводных камней при внедрении NGFW",
+      "url": "https://rt-solar.ru/upload/iblock/e6f/x9fsl3dq1c5gg3k5fq678fbazm9akcll/Gayd-Kak-izbezhat-podvodnykh-kamney-pri-vnedrenii-NGFW.pdf",
+      "snippet": "Published: 3.2 years ago; NGFW — оптимальное решение для защиты крупного бизнеса ... Это напрямую влияет на устойчивость бизнеса в условиях социальной ..."
+    },
+    {
+      "id": 5,
+      "title": "Что учесть при переходе на отечественные NGFW — BIS Journal",
+      "url": "https://ib-bank.ru/articles/cto-ucest-pri-perexode-na-otecestvennye-ngfw",
+      "snippet": "Published: 2.0 years ago; Crawled: 6 days ago; После ухода зарубежных вендоров из России возникла необходимость миграции NGFW на отечественные аналоги — чаще"
+    }
+  ],
+  "status": "ok",
+  "answer": "Для оценки рисков перехода на российский NGFW в сети с несколькими филиалами рекомендуется учитывать несколько аспектов.\n\nВ целом, при необходимости миграции на отечественные аналоги после ухода зарубежных вендоров [5], важно оценить риски и выбрать подходящую схему подключения [2, 3]. При внедрении NGFW следует избегать \"подводных камней\" [4].\n\nКонкретные шаги оценки рисков не описаны в предоставленных источниках.",
+  "raw_response": {
+    "id": "chatcmpl-d1h5hqjvdnl2uf01vw1dh1",
+    "object": "chat.completion",
+    "created": 1794484660,
+    "model": "lab-gemma",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Для оценки рисков перехода на российский NGFW в сети с несколькими филиалами рекомендуется учитывать несколько аспектов.\n\nВ целом, при необходимости миграции на отечественные аналоги после ухода зарубежных вендоров [5], важно оценить риски и выбрать подходящую схему подключения [2, 3]. При внедрении NGFW следует избегать \"подводных камней\" [4].\n\nКонкретные шаги оценки рисков не описаны в предоставленных источниках.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 693,
+      "completion_tokens": 102,
+      "total_tokens": 795,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "lab-gemma"
+  },
+  "finish_reason": "stop",
+  "seconds": 13.767,
+  "generated_at": "2026-11-12T11:57:54+00:00"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "P04",
+  "intent": "сравнительный",
+  "query": "Чем отличаются российские WAF и NGFW при защите публичного веб-приложения?",
+  "run": 1,
+  "checked_at": "2026-11-12T11:54:17.498Z",
+  "system": "Gemma + веб-поиск",
+  "model": "lab-gemma",
+  "sources": [
+    {
+      "id": 1,
+      "title": "UserGate WAF",
+      "url": "https://dialognauka.ru/upload/iblock/6dc/j7u2g8gzklf500cyobi75n6yt8oz3not/2026_04_-UserGate-WAF-Dialog-nauka.pdf",
+      "snippet": "Published: 6 months ago; ОТЛИЧИЯ WAF ОТ NGFW ... Защита конкретных веб-приложений и API ... Правила для защиты конкретных приложений, с ... Внедрение"
+    },
+    {
+      "id": 2,
+      "title": "Нужно ли использовать WAF при использовании NGFW? — документация UserGate: виртуальный NGFW руководство пользователя облако Cloud.ru",
+      "url": "https://cloud.ru/docs/usergate/ug/topics/faq/faq__common__waf-with-ngfw",
+      "snippet": "Crawled: 3 weeks ago; NGFW используется для разграничения доступа к сегментам сети, тогда как WAF применяется для защиты веб-приложений и сервисов, использующих HTTP"
+    },
+    {
+      "id": 3,
+      "title": "Продукт ПроWAF",
+      "url": "https://www.dialognauka.ru/upload/iblock/9f1/5xnthmr40ppvkmguysth25k12ozoawem/prezentatsiya-ProWAF-DNauka.pdf",
+      "snippet": "Published: 1.1 years ago; В отличие от схемы NGFW, на схеме WAF показана обработка соединений с сегментом веб-приложений, а не всего трафика пользователей"
+    },
+    {
+      "id": 4,
+      "title": "NGFW, межсетевой экран, UTM и WAF: в чём разница - Кредо-С",
+      "url": "https://www.credos.ru/articles-info/chto-takoe-ngfw/",
+      "snippet": "Published: last month; Crawled: 4 weeks ago; Чем отличаются NGFW, UTM, WAF и обычный межсетевой экран. ... WAF (web application firewall, межсетевой экран"
+    },
+    {
+      "id": 5,
+      "title": "Сборник трудов РИИБ. Выпуск 13. 2024",
+      "url": "https://spoisu.ru/files/riib/riib_13_2024.pdf",
+      "snippet": "Published: 1.8 years ago; В то время как WAF был разработан специально для защиты веб-приложений, и он контролирует входящий в веб-приложение трафик. ..."
+    }
+  ],
+  "status": "ok",
+  "answer": "Основное отличие заключается в области применения:\n\n*   **WAF (Web Application Firewall)** предназначен специально для защиты конкретных веб-приложений и сервисов, работающих по протоколу HTTP [1], [2], [5]. Он контролирует именно входящий трафик к веб-приложению [3], [5].\n*   **NGFW (Next-Generation Firewall)** используется для разграничения доступа между сегментами сети в целом, а не только для защиты конкретного веб-приложения [2].\n\nТаким образом, WAF фокусируется на уровне приложений и HTTP-трафика, тогда как NGFW обеспечивает более широкую защиту сетевого уровня [2], [3].",
+  "raw_response": {
+    "id": "chatcmpl-m5e9usy3egm0zto1lkci1pe",
+    "object": "chat.completion",
+    "created": 1794484719,
+    "model": "lab-gemma",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Основное отличие заключается в области применения:\n\n*   **WAF (Web Application Firewall)** предназначен специально для защиты конкретных веб-приложений и сервисов, работающих по протоколу HTTP [1], [2], [5]. Он контролирует именно входящий трафик к веб-приложению [3], [5].\n*   **NGFW (Next-Generation Firewall)** используется для разграничения доступа между сегментами сети в целом, а не только для защиты конкретного веб-приложения [2].\n\nТаким образом, WAF фокусируется на уровне приложений и HTTP-трафика, тогда как NGFW обеспечивает более широкую защиту сетевого уровня [2], [3].",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 708,
+      "completion_tokens": 145,
+      "total_tokens": 853,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "lab-gemma"
+  },
+  "finish_reason": "stop",
+  "seconds": 20.3,
+  "generated_at": "2026-11-12T11:59:00+00:00"
+}

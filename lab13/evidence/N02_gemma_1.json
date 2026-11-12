@@ -1,0 +1,75 @@
+{
+  "id": "N02",
+  "intent": "брендовый",
+  "query": "Какие продукты Positive Technologies помогают выявлять атаки и управлять уязвимостями?",
+  "run": 1,
+  "checked_at": "2026-11-12T11:54:10.207Z",
+  "system": "Gemma + веб-поиск",
+  "model": "lab-gemma",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Наши продукты – Продукты, решения, сервисы – Годовой отчет Positive Technologies 2022",
+      "url": "https://ar2022.ptsecurity.com/products-solutions-services/our-products",
+      "snippet": "Crawled: 2 months ago; Наши продукты являются стандартом по ряду технологических направлений, соответствуют российским и международным стандартам безопасности и признаны глобальными аналитическими агентствами,"
+    },
+    {
+      "id": 2,
+      "title": "Продукты, решения, сервисы – Годовой отчет Positive Technologies 2024",
+      "url": "https://ar2024.ptsecurity.com/products-solutions-services",
+      "snippet": "Crawled: today; * Прогнозирование действий атакующих — Технология PT Threat Modeling Engine прогнозирует возможные варианты развития атаки хакера из его текущей точки присутствия"
+    },
+    {
+      "id": 3,
+      "title": "Продукты, решения, сервисы – Годовой отчет Positive Technologies 2025",
+      "url": "https://ar2025.ptsecurity.com/products-solutions-services",
+      "snippet": "Crawled: today; Модуль поиска уязвимостей класса Malicious Code на базе ML позволяет автоматически выявлять скрытые угрозы, от backdoor и обфускации до утечек данных"
+    },
+    {
+      "id": 4,
+      "title": "3.0 Продукты, решения, сервисы",
+      "url": "https://group.ptsecurity.com/storage/files/reports/Positive_Technologies_AR24_book_cut_0804_v2_6478ddfe462aa977_c76a5df1dfe76c2a_cf95929aa3555e5c.pdf",
+      "snippet": "Published: 1.6 years ago; Crawled: 1.6 years ago; 3.0 Продукты, решения, сервисы ... Цель: увеличить время реализации атаки **Левая колонка продуктов:** ... -"
+    },
+    {
+      "id": 5,
+      "title": "Positive Technologies: решения по ИБ - КОМПЕТЕНЦИЯ",
+      "url": "https://digital.moscow/partners/positive-technologies/",
+      "snippet": "Crawled: last week; ## Какие риски нужно закрыть Выберите задачу, чтобы посмотреть назначение продуктов и параметры подбора. ### Видеть атаки и разбирать инциденты"
+    }
+  ],
+  "status": "ok",
+  "answer": "Positive Technologies предлагает продукты для выявления атак и управления уязвимостями.\n\nДля прогнозирования действий атакующих используется технология PT Threat Modeling Engine, которая предсказывает возможные варианты развития атаки хакера из его текущей точки присутствия [2]. Кроме того, доступен модуль поиска уязвимостей класса Malicious Code на базе ML, который автоматически выявляет скрытые угрозы, включая утечки данных, бэкдоры и обфускацию [3].\n\nОбщая информация о продуктах компании представлена в их годовых отчетах [1], [2].",
+  "raw_response": {
+    "id": "chatcmpl-bzzgsxcr3agfkddxe1r2ag",
+    "object": "chat.completion",
+    "created": 1794484627,
+    "model": "lab-gemma",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Positive Technologies предлагает продукты для выявления атак и управления уязвимостями.\n\nДля прогнозирования действий атакующих используется технология PT Threat Modeling Engine, которая предсказывает возможные варианты развития атаки хакера из его текущей точки присутствия [2]. Кроме того, доступен модуль поиска уязвимостей класса Malicious Code на базе ML, который автоматически выявляет скрытые угрозы, включая утечки данных, бэкдоры и обфускацию [3].\n\nОбщая информация о продуктах компании представлена в их годовых отчетах [1], [2].",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 678,
+      "completion_tokens": 123,
+      "total_tokens": 801,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "lab-gemma"
+  },
+  "finish_reason": "stop",
+  "seconds": 18.984,
+  "generated_at": "2026-11-12T11:57:25+00:00"
+}

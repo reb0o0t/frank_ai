@@ -1,0 +1,9 @@
+{
+  "model": "lab-gemma",
+  "url": "http://127.0.0.1:1234/v1/chat/completions",
+  "temperature": 0.2,
+  "max_tokens": 380,
+  "system": "Gemma + веб-поиск",
+  "language": "ru",
+  "region": "Россия в формулировках вопросов, геофильтр не задан"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "case": "Внутренний журнал",
+    "classification": "internal",
+    "complex_task": true,
+    "cloud_available": true,
+    "expected": "local",
+    "actual": "local"
+  },
+  {
+    "case": "Персональные сведения",
+    "classification": "personal",
+    "complex_task": false,
+    "cloud_available": true,
+    "expected": "local",
+    "actual": "local"
+  },
+  {
+    "case": "Метка не установлена",
+    "classification": "unknown",
+    "complex_task": true,
+    "cloud_available": true,
+    "expected": "local",
+    "actual": "local"
+  },
+  {
+    "case": "Простая учебная задача",
+    "classification": "synthetic",
+    "complex_task": false,
+    "cloud_available": true,
+    "expected": "local",
+    "actual": "local"
+  },
+  {
+    "case": "Сложная учебная задача",
+    "classification": "synthetic",
+    "complex_task": true,
+    "cloud_available": true,
+    "expected": "cloud",
+    "actual": "cloud"
+  },
+  {
+    "case": "Открытый текст",
+    "classification": "public",
+    "complex_task": true,
+    "cloud_available": true,
+    "expected": "cloud",
+    "actual": "cloud"
+  },
+  {
+    "case": "Облако недоступно",
+    "classification": "public",
+    "complex_task": true,
+    "cloud_available": false,
+    "expected": "local",
+    "actual": "local"
+  }
+]

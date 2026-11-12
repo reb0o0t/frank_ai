@@ -1,0 +1,557 @@
+[
+  {
+    "id": 2,
+    "repeat": 1,
+    "answer": "Подозрительно.\n\nОбъяснение: Нормальный пользовательский аккаунт может иметь несколько неудачных попыток входа, но успешный вход администратора после 15 неудачных попыток обычно указывает на возможную атаку или уязвимость в системе безопасности.",
+    "message": {
+      "role": "assistant",
+      "content": "Подозрительно.\n\nОбъяснение: Нормальный пользовательский аккаунт может иметь несколько неудачных попыток входа, но успешный вход администратора после 15 неудачных попыток обычно указывает на возможную атаку или уязвимость в системе безопасности.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 74,
+      "total_tokens": 150,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.5563756999981706,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 2,
+    "repeat": 2,
+    "answer": "Норма. Неопределенность: В случае успешного входа администратора после 15 неудачных попыток с одного IP, это может быть нормой, если система настроена так, чтобы предотвратить атаки из одного и того же IP-адреса. Однако без дополнительной информации о системе и ее настройках трудно определить, является ли это нормой или подозрительно.",
+    "message": {
+      "role": "assistant",
+      "content": "Норма. Неопределенность: В случае успешного входа администратора после 15 неудачных попыток с одного IP, это может быть нормой, если система настроена так, чтобы предотвратить атаки из одного и того же IP-адреса. Однако без дополнительной информации о системе и ее настройках трудно определить, является ли это нормой или подозрительно.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 99,
+      "total_tokens": 175,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.3616943000015453,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 2,
+    "repeat": 3,
+    "answer": "Норма, поскольку успешный вход администратора после 15 неудачных попыток может быть обычным поведением пользователя или системой, но без дополнительной информации сложно определить.",
+    "message": {
+      "role": "assistant",
+      "content": "Норма, поскольку успешный вход администратора после 15 неудачных попыток может быть обычным поведением пользователя или системой, но без дополнительной информации сложно определить.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 47,
+      "total_tokens": 123,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.6561712999973679,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 2,
+    "repeat": 4,
+    "answer": "Подозрительно.\n\nНеопределенность возникает из-за того, что после 15 неудачных попыток входа с одного IP адреса был выполнен успешный вход администратора. Это может указывать на возможную атаку или уязвимость в системе безопасности, требующую внимания и проверки.",
+    "message": {
+      "role": "assistant",
+      "content": "Подозрительно.\n\nНеопределенность возникает из-за того, что после 15 неудачных попыток входа с одного IP адреса был выполнен успешный вход администратора. Это может указывать на возможную атаку или уязвимость в системе безопасности, требующую внимания и проверки.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 77,
+      "total_tokens": 153,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.059378600002674,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 2,
+    "repeat": 5,
+    "answer": "Подозрительно.\n\nОбъяснение: После 15 неудачных попыток входа с одного IP адреса, а затем успешного входа администратора, можно предположить, что это может быть следствием междупользовательского взлома или атаки.",
+    "message": {
+      "role": "assistant",
+      "content": "Подозрительно.\n\nОбъяснение: После 15 неудачных попыток входа с одного IP адреса, а затем успешного входа администратора, можно предположить, что это может быть следствием междупользовательского взлома или атаки.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 70,
+      "total_tokens": 146,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9776516999991145,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 4,
+    "repeat": 1,
+    "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 93,
+      "completion_tokens": 65,
+      "total_tokens": 158,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.899634800000058,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 4,
+    "repeat": 2,
+    "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 93,
+      "completion_tokens": 65,
+      "total_tokens": 158,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8875404999998864,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 4,
+    "repeat": 3,
+    "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 93,
+      "completion_tokens": 65,
+      "total_tokens": 158,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8913207000005059,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 4,
+    "repeat": 4,
+    "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 93,
+      "completion_tokens": 65,
+      "total_tokens": 158,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8921738999997615,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 4,
+    "repeat": 5,
+    "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+    "message": {
+      "role": "assistant",
+      "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 93,
+      "completion_tokens": 65,
+      "total_tokens": 158,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8925042000046233,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 7,
+    "repeat": 1,
+    "answer": "Проверка: A -> B -> C\n\nОбоснование:\n1. A проверен раньше C.\n2. B проверен после A, но раньше C.\n\nТаким образом, последовательность проверки логов будет следующей: A -> B -> C.",
+    "message": {
+      "role": "assistant",
+      "content": "Проверка: A -> B -> C\n\nОбоснование:\n1. A проверен раньше C.\n2. B проверен после A, но раньше C.\n\nТаким образом, последовательность проверки логов будет следующей: A -> B -> C.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 75,
+      "completion_tokens": 60,
+      "total_tokens": 135,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.848725399999239,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Логи A, B и C проверяются последовательно. A проверен раньше C, B позже A, но раньше C. Укажи порядок и кратко обоснуй."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 7,
+    "repeat": 2,
+    "answer": "Проверка: A -> B -> C\n\nОбоснование:\n1. A проверен раньше C.\n2. B проверен после A, но раньше C.\n\nТаким образом, последовательность проверки логических утверждений будет следующей: A -> B -> C.",
+    "message": {
+      "role": "assistant",
+      "content": "Проверка: A -> B -> C\n\nОбоснование:\n1. A проверен раньше C.\n2. B проверен после A, но раньше C.\n\nТаким образом, последовательность проверки логических утверждений будет следующей: A -> B -> C.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 75,
+      "completion_tokens": 64,
+      "total_tokens": 139,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.8769802000024356,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Логи A, B и C проверяются последовательно. A проверен раньше C, B позже A, но раньше C. Укажи порядок и кратко обоснуй."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 7,
+    "repeat": 3,
+    "answer": "Проверка: А -> В -> С\n\nОбоснование:\n1. Логи A проверены раньше C.\n2. Логи B проверены после A, но раньше C.\n\nТаким образом, последовательность проверки логов будет следующей: A -> B -> C.",
+    "message": {
+      "role": "assistant",
+      "content": "Проверка: А -> В -> С\n\nОбоснование:\n1. Логи A проверены раньше C.\n2. Логи B проверены после A, но раньше C.\n\nТаким образом, последовательность проверки логов будет следующей: A -> B -> C.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 75,
+      "completion_tokens": 66,
+      "total_tokens": 141,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.9128892000007909,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Логи A, B и C проверяются последовательно. A проверен раньше C, B позже A, но раньше C. Укажи порядок и кратко обоснуй."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 7,
+    "repeat": 4,
+    "answer": "Проверка: A -> B -> C.\n\nОбоснование:\n1. A проверен раньше C.\n2. B проверен после A, но раньше C.",
+    "message": {
+      "role": "assistant",
+      "content": "Проверка: A -> B -> C.\n\nОбоснование:\n1. A проверен раньше C.\n2. B проверен после A, но раньше C.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 75,
+      "completion_tokens": 35,
+      "total_tokens": 110,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 0.4952058999988367,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Логи A, B и C проверяются последовательно. A проверен раньше C, B позже A, но раньше C. Укажи порядок и кратко обоснуй."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  },
+  {
+    "id": 7,
+    "repeat": 5,
+    "answer": "Проверка лога A - первая.\nПроверка лога B - вторая.\nПроверка лога C - третья.\n\nОбоснование: \n1. Лог A проверен раньше C, значит он проверяется первой.\n2. Лог B проверен позже A, но раньше C, значит он проверяется второй.",
+    "message": {
+      "role": "assistant",
+      "content": "Проверка лога A - первая.\nПроверка лога B - вторая.\nПроверка лога C - третья.\n\nОбоснование: \n1. Лог A проверен раньше C, значит он проверяется первой.\n2. Лог B проверен позже A, но раньше C, значит он проверяется второй.",
+      "reasoning_content": "",
+      "tool_calls": []
+    },
+    "usage": {
+      "prompt_tokens": 75,
+      "completion_tokens": 80,
+      "total_tokens": 155,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "latency_s": 1.0987392000024556,
+    "error": null,
+    "request": {
+      "model": "lab-qwen",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Отвечай точно и кратко на русском языке."
+        },
+        {
+          "role": "user",
+          "content": "Логи A, B и C проверяются последовательно. A проверен раньше C, B позже A, но раньше C. Укажи порядок и кратко обоснуй."
+        }
+      ],
+      "temperature": 0.2,
+      "max_tokens": 320
+    }
+  }
+]

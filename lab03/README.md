@@ -70,17 +70,11 @@ Python 3.12. Qwen2.5 VL 3B Q4_K_M; локальный LM Studio; три верс
 
 Подробные оценки всех 36 ответов: [lab03_manual.json](results/lab03_manual.json). Промпты: [systems.json](data/systems.json).
 
-## Файлы
-
-- src/ - код работы.
-- data/ - запросы и учебные данные.
-- config/ - настройки запуска.
-- results/ - сохранённые ответы, оценки и измерения.
-- report/ - отчёт Word.
+Три инструкции лежат в [data/prompts](data/prompts/). Для каждой инструкции использован один и тот же [набор из 12 входов](data/tests.json).
 
 ## Запуск
 
-Открыть этот каталог, установить зависимости и запустить локальный сервер LM Studio на 127.0.0.1:1234. Использованные имена моделей задаются при загрузке:
+Команды из папки `lab03`. Для запросов нужен запущенный сервер LM Studio.
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -88,7 +82,9 @@ lms load qwen2.5-vl-3b-instruct --context-length 8192 --gpu max --identifier lab
 python src/main.py --run
 ```
 
-Без --run программа показывает список сохранённых результатов.
+## Повторный прогон
+
+Команда `python src/prompt_suite.py --run` читает data/tests.json и три файла в data/prompts. В повторе разобрались 0, 1 и 8 ответов из 12. Без флага скрипт строит сводку по исходным ответам.
 
 ## Вывод
 

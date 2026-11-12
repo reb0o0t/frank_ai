@@ -1,0 +1,439 @@
+[
+  {
+    "model": "lab-gemma",
+    "model_source": "google/gemma-4-e4b",
+    "gpu_offload": "0.65",
+    "load_s": 20.253956599997764,
+    "before_load": {
+      "ram_mib": 11529,
+      "vram_mib": 2002
+    },
+    "after_load": {
+      "ram_mib": 15297,
+      "vram_mib": 5353
+    },
+    "responses": [
+      {
+        "question_id": 1,
+        "answer": "Хеширование — это односторонний процесс, создающий уникальный отпечаток (хеш) данных. Он используется для проверки целостности, но данные восстановить нельзя.\n\nСимметричное шифрование — это процесс преобразования открытого текста в шифротекст с помощью **ключа**. Этот ключ используется как для шифрования, так и для дешифрования, позволяя получить исходные данные обратно.",
+        "message": {
+          "role": "assistant",
+          "content": "Хеширование — это односторонний процесс, создающий уникальный отпечаток (хеш) данных. Он используется для проверки целостности, но данные восстановить нельзя.\n\nСимметричное шифрование — это процесс преобразования открытого текста в шифротекст с помощью **ключа**. Этот ключ используется как для шифрования, так и для дешифрования, позволяя получить исходные данные обратно.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 50,
+          "completion_tokens": 90,
+          "total_tokens": 140,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "latency_s": 5.352980900002876,
+        "error": null,
+        "request": {
+          "model": "lab-gemma",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320,
+          "reasoning_effort": "none"
+        },
+        "memory": {
+          "ram_mib": 15346,
+          "vram_mib": 5355
+        }
+      },
+      {
+        "question_id": 3,
+        "answer": "1. **Усиление безопасности:** Внедрена многофакторная аутентификация (MFA) и отдельные учётные записи для администраторов.\n2. **Надзор и мониторинг:** Все события входа логируются и анализируются через SIEM.\n3. **Поддержание непрерывности:** Обеспечена ежедневное резервное копирование с ежемесячной проверкой восстановления.",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Усиление безопасности:** Внедрена многофакторная аутентификация (MFA) и отдельные учётные записи для администраторов.\n2. **Надзор и мониторинг:** Все события входа логируются и анализируются через SIEM.\n3. **Поддержание непрерывности:** Обеспечена ежедневное резервное копирование с ежемесячной проверкой восстановления.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 81,
+          "completion_tokens": 88,
+          "total_tokens": 169,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "latency_s": 4.639018500005477,
+        "error": null,
+        "request": {
+          "model": "lab-gemma",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "Сожми в 3 тезиса: В учебной сети включили MFA. Администраторы получают отдельные учётные записи. Резервные копии создаются ежедневно. Восстановление проверяется ежемесячно. События входа поступают в SIEM."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320,
+          "reasoning_effort": "none"
+        },
+        "memory": {
+          "ram_mib": 15536,
+          "vram_mib": 5373
+        }
+      },
+      {
+        "question_id": 2,
+        "answer": "**Подозрительно.**\n\n**Объяснение:** Серия из 15 неудачных попыток входа, за которой следует успешный вход (особенно с одного IP), является классическим признаком атаки методом перебора паролей (brute force). Хотя сам по себе успешный вход не является критической угрозой, он сигнализирует о том, что злоумышленник успешно обошел механизмы защиты или угадал учетные данные. Это требует немедленной проверки активности и усиления мер безопасности.",
+        "message": {
+          "role": "assistant",
+          "content": "**Подозрительно.**\n\n**Объяснение:** Серия из 15 неудачных попыток входа, за которой следует успешный вход (особенно с одного IP), является классическим признаком атаки методом перебора паролей (brute force). Хотя сам по себе успешный вход не является критической угрозой, он сигнализирует о том, что злоумышленник успешно обошел механизмы защиты или угадал учетные данные. Это требует немедленной проверки активности и усиления мер безопасности.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 111,
+          "total_tokens": 174,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "latency_s": 5.4178839000014705,
+        "error": null,
+        "request": {
+          "model": "lab-gemma",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320,
+          "reasoning_effort": "none"
+        },
+        "memory": {
+          "ram_mib": 15591,
+          "vram_mib": 5381
+        }
+      },
+      {
+        "question_id": 4,
+        "answer": "```json\n{\n  \"ip\": \"192.0.2.10\",\n  \"user\": \"student\",\n  \"timestamp\": \"2026-11-08T03:17:00\",\n  \"event_type\": \"неуспешный вход\"\n}\n```",
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"ip\": \"192.0.2.10\",\n  \"user\": \"student\",\n  \"timestamp\": \"2026-11-08T03:17:00\",\n  \"event_type\": \"неуспешный вход\"\n}\n```",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 86,
+          "completion_tokens": 75,
+          "total_tokens": 161,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "latency_s": 3.7772831999973278,
+        "error": null,
+        "request": {
+          "model": "lab-gemma",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320,
+          "reasoning_effort": "none"
+        },
+        "memory": {
+          "ram_mib": 15612,
+          "vram_mib": 5381
+        }
+      },
+      {
+        "question_id": 5,
+        "answer": "```python\nimport hashlib\n\ndef sha256_matches(text: str, expected_hex: str) -> bool:\n    \"\"\"\n    Проверяет, соответствует ли SHA-256 хеш переданной строки (UTF-8) \n    ожидаемому шестнадцатеричному представлению.\n\n    Args:\n        text: Строка для хеширования.\n        expected_hex: Ожидаемый хеш в виде шестнадцатеричной строки.\n\n    Returns:\n        True, если хеш совпадает, иначе False.\n    \"\"\"\n    # Хешируем строку как UTF-8 и получаем объект хеша\n    hasher = hashlib.sha256()\n    hasher.update(text.encode('utf-8'))\n    actual_hex = hasher.hexdigest()\n\n    return actual_hex == expected_hex\n\nif __name__ == '__main__':\n    # Пример использования: SHA-256 для строки \"hello world\"\n    test_text = \"hello world\"\n    expected_hash = \"b94d27b9934d3e08a52e52d7da7deb19f8c4ac08dfd2d26592b2e932e63ad17\"\n    \n    # Тест 1: Успешное совпадение\n    result_true = sha256",
+        "message": {
+          "role": "assistant",
+          "content": "```python\nimport hashlib\n\ndef sha256_matches(text: str, expected_hex: str) -> bool:\n    \"\"\"\n    Проверяет, соответствует ли SHA-256 хеш переданной строки (UTF-8) \n    ожидаемому шестнадцатеричному представлению.\n\n    Args:\n        text: Строка для хеширования.\n        expected_hex: Ожидаемый хеш в виде шестнадцатеричной строки.\n\n    Returns:\n        True, если хеш совпадает, иначе False.\n    \"\"\"\n    # Хешируем строку как UTF-8 и получаем объект хеша\n    hasher = hashlib.sha256()\n    hasher.update(text.encode('utf-8'))\n    actual_hex = hasher.hexdigest()\n\n    return actual_hex == expected_hex\n\nif __name__ == '__main__':\n    # Пример использования: SHA-256 для строки \"hello world\"\n    test_text = \"hello world\"\n    expected_hash = \"b94d27b9934d3e08a52e52d7da7deb19f8c4ac08dfd2d26592b2e932e63ad17\"\n    \n    # Тест 1: Успешное совпадение\n    result_true = sha256",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 62,
+          "completion_tokens": 320,
+          "total_tokens": 382,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "length",
+        "latency_s": 15.884302799997386,
+        "error": null,
+        "request": {
+          "model": "lab-gemma",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "Напиши Python-функцию sha256_matches(text, expected_hex), которая проверяет SHA-256 строки UTF-8. Верни код."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320,
+          "reasoning_effort": "none"
+        },
+        "memory": {
+          "ram_mib": 15703,
+          "vram_mib": 5381
+        }
+      }
+    ]
+  },
+  {
+    "model": "lab-qwen",
+    "model_source": "qwen2.5-vl-3b-instruct",
+    "gpu_offload": "max",
+    "load_s": 9.996549800001958,
+    "before_load": {
+      "ram_mib": 10467,
+      "vram_mib": 1945
+    },
+    "after_load": {
+      "ram_mib": 13474,
+      "vram_mib": 5444
+    },
+    "responses": [
+      {
+        "question_id": 1,
+        "answer": "Хеширование преобразует данные в уникальный код, не восстанавливая исходные данные. Симметричное шифрование заменяет данные на зашифрованный вариант без возможности их дешифрации без ключа.",
+        "message": {
+          "role": "assistant",
+          "content": "Хеширование преобразует данные в уникальный код, не восстанавливая исходные данные. Симметричное шифрование заменяет данные на зашифрованный вариант без возможности их дешифрации без ключа.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 60,
+          "total_tokens": 123,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "latency_s": 0.908898900001077,
+        "error": null,
+        "request": {
+          "model": "lab-qwen",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "Объясни разницу между хешированием и симметричным шифрованием. Не более 80 слов."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320
+        },
+        "memory": {
+          "ram_mib": 13488,
+          "vram_mib": 5444
+        }
+      },
+      {
+        "question_id": 3,
+        "answer": "1. В учебной сети внедрена MFA для администраторов.\n2. Ежедневные резервные копии создаются.\n3. Восстановление проверяется ежемесячно, а события входа поступают в SIEM.",
+        "message": {
+          "role": "assistant",
+          "content": "1. В учебной сети внедрена MFA для администраторов.\n2. Ежедневные резервные копии создаются.\n3. Восстановление проверяется ежемесячно, а события входа поступают в SIEM.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 65,
+          "total_tokens": 173,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "latency_s": 0.9240654999957769,
+        "error": null,
+        "request": {
+          "model": "lab-qwen",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "Сожми в 3 тезиса: В учебной сети включили MFA. Администраторы получают отдельные учётные записи. Резервные копии создаются ежедневно. Восстановление проверяется ежемесячно. События входа поступают в SIEM."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320
+        },
+        "memory": {
+          "ram_mib": 13480,
+          "vram_mib": 5444
+        }
+      },
+      {
+        "question_id": 2,
+        "answer": "Подозрительно.\n\nНеопределенность: Несмотря на успешный вход администратора, количество попыток входа с одного IP может указывать на возможную атаку или попытку взлома.",
+        "message": {
+          "role": "assistant",
+          "content": "Подозрительно.\n\nНеопределенность: Несмотря на успешный вход администратора, количество попыток входа с одного IP может указывать на возможную атаку или попытку взлома.",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 76,
+          "completion_tokens": 51,
+          "total_tokens": 127,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "latency_s": 0.7340350000013132,
+        "error": null,
+        "request": {
+          "model": "lab-qwen",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "После 15 неудачных входов с одного IP выполнен успешный вход администратора. Выбери норма / подозрительно / критично и объясни неопределённость."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320
+        },
+        "memory": {
+          "ram_mib": 13495,
+          "vram_mib": 5444
+        }
+      },
+      {
+        "question_id": 4,
+        "answer": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n    \"ip\": \"192.0.2.10\",\n    \"user\": \"student\",\n    \"timestamp\": \"2026-11-08T03:17:00\",\n    \"event_type\": \"unsuccessful_login\"\n}\n```",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 93,
+          "completion_tokens": 65,
+          "total_tokens": 158,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "latency_s": 0.9349010000005364,
+        "error": null,
+        "request": {
+          "model": "lab-qwen",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "Извлеки только JSON с ключами ip, user, timestamp, event_type: 2026-11-08T03:17:00 пользователь student с IP 192.0.2.10 выполнил неуспешный вход."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320
+        },
+        "memory": {
+          "ram_mib": 13497,
+          "vram_mib": 5444
+        }
+      },
+      {
+        "question_id": 5,
+        "answer": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```",
+        "message": {
+          "role": "assistant",
+          "content": "```python\nimport hashlib\n\ndef sha256_matches(text, expected_hex):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest() == expected_hex\n```",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "usage": {
+          "prompt_tokens": 64,
+          "completion_tokens": 39,
+          "total_tokens": 103,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "finish_reason": "stop",
+        "latency_s": 0.5690369000003557,
+        "error": null,
+        "request": {
+          "model": "lab-qwen",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Отвечай точно и кратко на русском языке."
+            },
+            {
+              "role": "user",
+              "content": "Напиши Python-функцию sha256_matches(text, expected_hex), которая проверяет SHA-256 строки UTF-8. Верни код."
+            }
+          ],
+          "temperature": 0.2,
+          "max_tokens": 320
+        },
+        "memory": {
+          "ram_mib": 13495,
+          "vram_mib": 5446
+        }
+      }
+    ]
+  }
+]

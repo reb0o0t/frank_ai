@@ -51,17 +51,11 @@ Python 3.12. BGE-M3 Q8_0 в LM Studio; NumPy, TF-IDF и FAISS; вектор 1024
 
 ![Окно LM Studio](results/lmstudio-embeddings.jpg)
 
-## Файлы
-
-- src/ - код работы.
-- data/ - запросы и учебные данные.
-- config/ - настройки запуска.
-- results/ - сохранённые ответы, оценки и измерения.
-- report/ - отчёт Word.
+В [data](data/) находятся регламенты и вопросы с ожидаемыми документами. В [results](results/) сохранены ранжирования и сравнение индексов.
 
 ## Запуск
 
-Открыть этот каталог, установить зависимости и запустить локальный сервер LM Studio на 127.0.0.1:1234. Использованные имена моделей задаются при загрузке:
+Команды из папки `lab07`. Для запросов нужен запущенный сервер LM Studio.
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -69,8 +63,6 @@ lms load text-embedding-bge-m3 --gpu off -y
 python src/main.py --run
 python src/vector_index_experiment.py
 ```
-
-Без --run программа показывает список сохранённых результатов.
 
 ## Вывод
 

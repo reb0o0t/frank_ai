@@ -67,8 +67,12 @@ def main():
                     if item["query"] != question:
                         raise ValueError(f"Не совпал текст вопроса {key}")
                     urls = [url for citation in item.get("citations", []) for url in citation["urls"]]
-                    row.update(status=item["status"], checked_at=item.get("checked_at", ""),
-                               note="Brave показал проверку CAPTCHA." if item["status"] != "ok" else "")
+                    note = ""
+                    if item["status"] != "ok":
+                        note = "Brave показал проверку CAPTCHA."
+                    elif ident == "C02" and run == 1 and (DATA / "brave_attempts.csv").exists():
+                        note = "Ответ получен при повторе после проверки. Первая попытка в brave_attempts.csv."
+                    row.update(status=item["status"], checked_at=item.get("checked_at", ""), note=note)
                 else:
                     item = load(EVIDENCE / f"{key}.json")
                     if item["query"] != question:

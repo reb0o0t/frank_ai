@@ -1,0 +1,9 @@
+[
+  {
+    "id": "C02",
+    "query": "Где заказать пилот российского NGFW для компании с несколькими филиалами?",
+    "run": 1,
+    "status": "unavailable",
+    "error": "- link \"Brave logo\":\n  - /url: /\n  - img \"Brave logo\"\n- heading \"Проверяем, что вы не робот\" [level=1]\n- generic: Быстрая проверка перед продолжением поиска.\n- button \"Подтвердить\":\n  - generic: Подтвердить\n- button \"Переключиться на традиционную CAPTCHA\"\n- link \"Почему я это вижу?\":\n  - /url: /help/pow-captcha"
+  }
+]

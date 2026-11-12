@@ -1,107 +1,144 @@
 ﻿url,checked_at,http,final_url,reachable,error
-http://www.securitylab.ru/blog/personal/RUIB/363161.php,2026-11-12T12:05:33+00:00,200,http://www.securitylab.ru/blog/personal/RUIB/363161.php,1,
-https://ar2022.ptsecurity.com/products-solutions-services/our-products,2026-11-12T12:05:33+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>
-https://ar2024.ptsecurity.com/products-solutions-services,2026-11-12T12:05:33+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>
-https://ar2025.ptsecurity.com/products-solutions-services,2026-11-12T12:05:33+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>
-https://assets.zlonov.ru/booklets/%D0%91%D1%80%D0%BE%D1%88%D1%8E%D1%80%D0%B0%20PT%20NGFW.pdf,2026-11-12T12:05:33+00:00,200,https://assets.zlonov.ru/booklets/%D0%91%D1%80%D0%BE%D1%88%D1%8E%D1%80%D0%B0%20PT%20NGFW.pdf,1,
-https://b2bay.ru/guide/ngfw-mezhsetevye-ekrany/,2026-11-12T12:05:33+00:00,200,https://b2bay.ru/guide/ngfw-mezhsetevye-ekrany/,1,
-https://base.garant.ru/412297280/,2026-11-12T12:05:33+00:00,200,https://base.garant.ru/412297280/,1,
-https://base.garant.ru/413395790/53f89421bbdaf741eb2d1ecc4ddb4c33/,2026-11-12T12:05:33+00:00,200,https://base.garant.ru/413395790/53f89421bbdaf741eb2d1ecc4ddb4c33/,1,
-https://blog.infra-tech.ru/maxpatrol-siem-obzor/,2026-11-12T12:05:33+00:00,200,https://blog.infra-tech.ru/maxpatrol-siem-obzor/,1,
-https://blog.infra-tech.ru/next-generation-firewall-review/,2026-11-12T12:05:33+00:00,200,https://blog.infra-tech.ru/next-generation-firewall-review/,1,
-https://blog.infra-tech.ru/sertifikat-usergate/,2026-11-12T12:05:34+00:00,200,https://blog.infra-tech.ru/sertifikat-usergate/,1,
-https://checkroi.ru/blog/chto-takoe-ngfw/,2026-11-12T12:05:34+00:00,200,https://checkroi.ru/blog/chto-takoe-ngfw/,1,
-https://cisoclub.ru/ngfw-segodnja-shifrovannyj-trafik-http-3-zero-trust-i-perehod-na-otechestvennye-reshenija/,2026-11-12T12:05:34+00:00,200,https://cisoclub.ru/ngfw-segodnja-shifrovannyj-trafik-http-3-zero-trust-i-perehod-na-otechestvennye-reshenija/,1,
-https://cisoclub.ru/rossijskij-rynok-ngfw-perepolnen-i-bolshinstvo-reshenij-ischeznut-v-blizhajshie-gody/,2026-11-12T12:05:34+00:00,200,https://cisoclub.ru/rossijskij-rynok-ngfw-perepolnen-i-bolshinstvo-reshenij-ischeznut-v-blizhajshie-gody/,1,
-https://cloud.ru/docs/usergate/ug/topics/faq/faq__common__waf-with-ngfw,2026-11-12T12:05:34+00:00,200,https://cloud.ru/docs/usergate/ug/topics/faq/faq__common__waf-with-ngfw,1,
-https://commsoft.ru/catalog/positive-technologies/maxpatrol-vm/,2026-11-12T12:05:34+00:00,,,0,The read operation timed out
-https://crimea.portal-yug.ru/blog/rossiyskie-mezhsetevye-ekrany-novogo-pokoleniya-ngfw/,2026-11-12T12:05:34+00:00,404,https://crimea.portal-yug.ru/blog/rossiyskie-mezhsetevye-ekrany-novogo-pokoleniya-ngfw/,0,Not Found
-https://dcs.peremena.ru/firewall/,2026-11-12T12:05:34+00:00,200,https://dcs.peremena.ru/firewall/,1,
-https://dialognauka.ru/upload/iblock/6dc/j7u2g8gzklf500cyobi75n6yt8oz3not/2026_04_-UserGate-WAF-Dialog-nauka.pdf,2026-11-12T12:05:34+00:00,200,https://dialognauka.ru/upload/iblock/6dc/j7u2g8gzklf500cyobi75n6yt8oz3not/2026_04_-UserGate-WAF-Dialog-nauka.pdf,1,
-https://docs.selectel.ru/security-guide/network-security/,2026-11-12T12:05:34+00:00,200,https://docs.selectel.ru/security-guide/network-security/,1,
-https://economics.ihbt.ifmo.ru/file/article/10584.pdf,2026-11-12T12:05:34+00:00,200,https://economics.ihbt.ifmo.ru/file/article/10584.pdf,1,
-https://el-shop-keys.ru/rostelekom-svernul-razrabotku-mezhsetevyh-jekranov-i-ishhet-postavshhika/,2026-11-12T12:05:34+00:00,200,https://el-shop-keys.ru/rostelekom-svernul-razrabotku-mezhsetevyh-jekranov-i-ishhet-postavshhika/,1,
-https://etecs.ru/start_rubicon_ngfw/,2026-11-12T12:05:35+00:00,200,https://etecs.ru/start_rubicon_ngfw/,1,
-https://fsb.infobezopasnost.ru/stati/prikaz-fsb-554-ustanovleny-novye-trebovaniya-k-sredstvam-obnaruzheniya-i-reagirovaniya-na-kompjuternye-ataki/,2026-11-12T12:05:35+00:00,200,https://fsb.infobezopasnost.ru/stati/prikaz-fsb-554-ustanovleny-novye-trebovaniya-k-sredstvam-obnaruzheniya-i-reagirovaniya-na-kompjuternye-ataki/,1,
-https://global.ptsecurity.com/en/products/ngfw/,2026-11-12T12:05:35+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
-https://gosanalitika.ru/zakupki/postavki-programmno-0818500000826005699/,2026-11-12T12:05:35+00:00,,,0,The read operation timed out
-https://gramotaib.ru/calculators/reestr-sertificirovannyh-szi,2026-11-12T12:05:35+00:00,200,https://gramotaib.ru/calculators/reestr-sertificirovannyh-szi,1,
-https://greenpoint.by/company/partners/positive-technologies/,2026-11-12T12:05:35+00:00,200,https://greenpoint.by/company/partners/positive-technologies/,1,
-https://habr.com/en/companies/rt-dc/articles/658377/,2026-11-12T12:05:35+00:00,200,https://habr.com/en/companies/rt-dc/articles/658377/,1,
-https://habr.com/ru/companies/k2tech/articles/783332/,2026-11-12T12:05:35+00:00,200,https://habr.com/ru/companies/k2tech/articles/783332/,1,
-https://habr.com/ru/companies/rt-dc/articles/658377/,2026-11-12T12:05:35+00:00,200,https://habr.com/ru/companies/rt-dc/articles/658377/,1,
-https://habr.com/ru/companies/usergate/articles/859980/,2026-11-12T12:05:35+00:00,200,https://habr.com/ru/companies/usergate/articles/859980/,1,
-https://habr.com/ru/news/861260/,2026-11-12T12:05:36+00:00,200,https://habr.com/ru/articles/861260/,1,
-https://ib-bank.ru/articles/cto-ucest-pri-perexode-na-otecestvennye-ngfw,2026-11-12T12:05:36+00:00,200,https://ib-bank.ru/articles/cto-ucest-pri-perexode-na-otecestvennye-ngfw,1,
-https://ibcourses.ru/katalog-ib-resheniy,2026-11-12T12:05:36+00:00,200,https://ibcourses.ru/katalog-ib-resheniy,1,
-https://ideco.ru/luchshie_mezhsetevye_ekrany_2025_goda_reyting_i_sravnenie,2026-11-12T12:05:36+00:00,403,https://ideco.ru/luchshie_mezhsetevye_ekrany_2025_goda_reyting_i_sravnenie,0,Forbidden
-https://ideco.ru/ngfw_dlya_biznesa_kak_vybrat_zashchitu_dlya_korporativnoy_seti,2026-11-12T12:05:36+00:00,200,https://ideco.ru/ngfw_dlya_biznesa_kak_vybrat_zashchitu_dlya_korporativnoy_seti,1,
-https://ideco.ru/rossikie_mezhsetevye_ekrany_novogo_pokoleniya_ngfw,2026-11-12T12:05:36+00:00,200,https://ideco.ru/rossikie_mezhsetevye_ekrany_novogo_pokoleniya_ngfw,1,
-https://innostage-group.ru/press/blog/review/importozameshchenie-ngfw-opyt-vnedreniya-otechestvennykh-resheniy/,2026-11-12T12:05:37+00:00,200,https://innostage-group.ru/press/blog/review/importozameshchenie-ngfw-opyt-vnedreniya-otechestvennykh-resheniy/,1,
-https://it-enigma.ru/produktyi/zashhita-ot-czelevyix-atak-i-upravleniya-informaczionnoj-bezopasnostyu/sistemyi-kontrolya-sootvetstviya-standartam-ib/maxpatrol-vm,2026-11-12T12:05:37+00:00,,,0,<urlopen error _ssl.c:1064: The handshake operation timed out>
-https://it4pro.ru/kak-vybrat-ngfw-8-kriteriev-sravnenie/,2026-11-12T12:05:37+00:00,200,https://it4pro.ru/kak-vybrat-ngfw-8-kriteriev-sravnenie/,1,
-https://k-integration.ru/ngfw/,2026-11-12T12:05:37+00:00,200,https://k-integration.ru/ngfw/,1,
-https://migsoft.ru/articles/besplatnoe-vnedrenie-positive-technologies,2026-11-12T12:05:37+00:00,200,https://migsoft.ru/articles/besplatnoe-vnedrenie-positive-technologies,1,
-https://nbzb.ru/blog/kakie-dokumenty-zaprosit-u-kontragenta/,2026-11-12T12:05:38+00:00,200,https://nbzb.ru/blog/kakie-dokumenty-zaprosit-u-kontragenta/,1,
-https://netland.by/o-kompanii/partners/positive-technologies/,2026-11-12T12:05:38+00:00,200,https://netland.by/o-kompanii/partners/positive-technologies/,1,
-https://nevaat.ru/tpost/as3bas5ps1-resheniya-ot-rossiiskih-vendorov-v-sfere,2026-11-12T12:05:38+00:00,200,https://nevaat.ru/tpost/as3bas5ps1-resheniya-ot-rossiiskih-vendorov-v-sfere,1,
-https://npo-echelon.ru/wp-content/uploads/2025/09/6-firewall_testing.pdf,2026-11-12T12:05:38+00:00,200,https://npo-echelon.ru/wp-content/uploads/2025/09/6-firewall_testing.pdf,1,
-https://portal-yug.ru/blog/ngfw-chto-eto-takoe-i-chem-on-otlichaetsya-ot-obychnogo-mezhsetevogo-ekrana/,2026-11-12T12:05:38+00:00,404,https://portal-yug.ru/blog/ngfw-chto-eto-takoe-i-chem-on-otlichaetsya-ot-obychnogo-mezhsetevogo-ekrana/,0,Not Found
-https://psvz.ru/biblioteka/dokumenty-dlya-postavok-elektroniki-v-rf-v2,2026-11-12T12:05:38+00:00,200,https://psvz.ru/biblioteka/dokumenty-dlya-postavok-elektroniki-v-rf-v2,1,
-https://pt-ngfw.global-it.ru/wp-content/uploads/2024/06/PT_NGFW_A4_RUS_0001_05_JUN_2024_WEB_94e7175391.pdf,2026-11-12T12:05:38+00:00,200,https://pt-ngfw.global-it.ru/wp-content/uploads/2024/06/PT_NGFW_A4_RUS_0001_05_JUN_2024_WEB_94e7175391.pdf,1,
-https://pt-research.storage.yandexcloud.net/positive_research_2023_rus_d12fb58c7d.pdf,2026-11-12T12:05:38+00:00,200,https://pt-research.storage.yandexcloud.net/positive_research_2023_rus_d12fb58c7d.pdf,1,
-https://ptsecurity.com/about/,2026-11-12T12:05:38+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
-https://ptsecurity.com/about/history/history-details-company/,2026-11-12T12:05:38+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
-https://ptsecurity.com/about/news/a-new-pt-ngfw-model-has-been-released-for-protecting-data-centers-and-high-load-corporate-networks/,2026-11-12T12:05:39+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
-https://ptsecurity.com/our-technologies/agent-for-end-devices/,2026-11-12T12:05:39+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
-https://ptsecurity.com/products/,2026-11-12T12:05:39+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
-https://ptsecurity.com/products/af/,2026-11-12T12:05:39+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
-https://ptsecurity.com/products/ngfw/,2026-11-12T12:05:39+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
-https://rate.tssolution.ru/ngfw,2026-11-12T12:05:39+00:00,200,https://rate.tssolution.ru/ngfw,1,
-https://rnt.ru/glossary/reestr-fstek/,2026-11-12T12:05:39+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
-https://rt-solar.ru/mss/uploads/files/na-chto-obratit-vnimanie-pri-vybore-mezhsetevyh-ehkranov.pdf,2026-11-12T12:05:39+00:00,200,https://rt-solar.ru/mss/uploads/files/na-chto-obratit-vnimanie-pri-vybore-mezhsetevyh-ehkranov.pdf,1,
-https://rt-solar.ru/upload/iblock/e6f/x9fsl3dq1c5gg3k5fq678fbazm9akcll/Gayd-Kak-izbezhat-podvodnykh-kamney-pri-vnedrenii-NGFW.pdf,2026-11-12T12:05:39+00:00,200,https://rt-solar.ru/upload/iblock/e6f/x9fsl3dq1c5gg3k5fq678fbazm9akcll/Gayd-Kak-izbezhat-podvodnykh-kamney-pri-vnedrenii-NGFW.pdf,1,
-https://ru.wikipedia.org/wiki/Positive_Technologies,2026-11-12T12:05:39+00:00,200,https://ru.wikipedia.org/wiki/Positive_Technologies,1,
-https://rusiem.com/ru/company/pressroom/news/tpost/0gnece3xy1-obzor-rossiiskih-reshenii-dlya-kompleksn,2026-11-12T12:05:39+00:00,200,https://rusiem.com/ru/company/pressroom/news/tpost/0gnece3xy1-obzor-rossiiskih-reshenii-dlya-kompleksn,1,
-https://safe.cnews.ru/news/line/2026-02-25_positive_technologies_vypustila_novuyu,2026-11-12T12:05:39+00:00,200,https://safe.cnews.ru/news/line/2026-02-25_positive_technologies_vypustila_novuyu,1,
-https://sec.ussc.ru/solutions/ngfw,2026-11-12T12:05:39+00:00,200,https://sec.ussc.ru/solutions/ngfw,1,
-https://secradar.ru/klass/api-security/,2026-11-12T12:05:39+00:00,200,https://secradar.ru/klass/api-security/,1,
-https://secradar.ru/klass/ngfw/,2026-11-12T12:05:39+00:00,,,0,The read operation timed out
-https://secradar.ru/klass/waf/,2026-11-12T12:05:40+00:00,,,0,The read operation timed out
-https://secradar.ru/radar/api-security/,2026-11-12T12:05:40+00:00,200,https://secradar.ru/radar/api-security/,1,
-https://secradar.ru/radar/ngfw/,2026-11-12T12:05:40+00:00,200,https://secradar.ru/radar/ngfw/,1,
-https://securitymedia.org/analytics/obzor-produktov-ib-klassa-vm.html,2026-11-12T12:05:40+00:00,200,https://securitymedia.org/analytics/obzor-produktov-ib-klassa-vm.html,1,
-https://securitymedia.org/analytics/obzor-produktov-ib-po-upravleniu-uiazvimostyami.html,2026-11-12T12:05:40+00:00,200,https://securitymedia.org/analytics/obzor-produktov-ib-po-upravleniu-uiazvimostyami.html,1,
-https://securitymedia.org/info/ot-fw-k-ngfw-spetsifika-mezhsetevykh-ekranov-i-kriterii-vybora.html,2026-11-12T12:05:40+00:00,200,https://securitymedia.org/info/ot-fw-k-ngfw-spetsifika-mezhsetevykh-ekranov-i-kriterii-vybora.html,1,
-https://servernews.ru/1114321,2026-11-12T12:05:40+00:00,200,https://servernews.ru/1114321,1,
-https://softlist.biz/company/news/ngfw-firewall-sertifitsirovannye-fstek-obzor-resheniy-i-kriterii-vybora-2026/,2026-11-12T12:05:40+00:00,200,https://softlist.biz/company/news/ngfw-firewall-sertifitsirovannye-fstek-obzor-resheniy-i-kriterii-vybora-2026/,1,
-https://soware.ru/categories/penetrations-%28attacks%29-detection-and-prevention-systems/made-in-rus,2026-11-12T12:05:40+00:00,404,https://soware.ru/categories/penetrations-%28attacks%29-detection-and-prevention-systems/made-in-rus,0,Not Found
-https://soware.ru/categories/penetrations-attacks-detection-and-prevention-systems/made-in-rus,2026-11-12T12:05:40+00:00,200,https://soware.ru/categories/penetrations-attacks-detection-and-prevention-systems/made-in-rus,1,
-https://spoisu.ru/files/riib/riib_13_2024.pdf,2026-11-12T12:05:41+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1082)>
-https://sudact.ru/law/metodicheskii-dokument-sostav-i-soderzhanie-meropriiatii-i/,2026-11-12T12:05:41+00:00,200,https://sudact.ru/law/metodicheskii-dokument-sostav-i-soderzhanie-meropriiatii-i/,1,
-https://sudact.ru/law/trebovaniia-po-bezopasnosti-informatsii-k-sredstvam-obnaruzheniia/,2026-11-12T12:05:41+00:00,200,https://sudact.ru/law/trebovaniia-po-bezopasnosti-informatsii-k-sredstvam-obnaruzheniia/,1,
-https://tchk.net/services/ngfw-deployment/,2026-11-12T12:05:41+00:00,200,https://tchk.net/services/ngfw-deployment/,1,
-https://tpp-dialog.ru/blog/dokumenty-u-inostrannogo-postavshchika,2026-11-12T12:05:42+00:00,403,https://tpp-dialog.ru/blog/dokumenty-u-inostrannogo-postavshchika,0,Forbidden
-https://tssolution.ru/reshenie/pt-maxpatrol-vm,2026-11-12T12:05:42+00:00,403,https://tssolution.ru/reshenie/pt-maxpatrol-vm,0,Forbidden
-https://tssolution.ru/ts-labs,2026-11-12T12:05:42+00:00,403,https://tssolution.ru/ts-labs,0,Forbidden
-https://usergate.com/products/next-generation-firewall/c151,2026-11-12T12:05:42+00:00,200,https://usergate.com/products/next-generation-firewall/c151,1,
-https://www.anti-malware.ru/analytics/Technology_Analysis/Comparative-analysis-of-Russian-NGFWs,2026-11-12T12:05:42+00:00,200,https://www.anti-malware.ru/analytics/Technology_Analysis/Comparative-analysis-of-Russian-NGFWs,1,
-https://www.anti-malware.ru/compare/NGFW-2026,2026-11-12T12:05:42+00:00,200,https://www.anti-malware.ru/compare/NGFW-2026,1,
-https://www.anti-malware.ru/news/2025-11-18-111332/48090,2026-11-12T12:05:42+00:00,200,https://www.anti-malware.ru/news/2025-11-18-111332/48090,1,
-https://www.architect-design.ru/ideco/shluz-bezopasnosti-ideco-utm/,2026-11-12T12:05:42+00:00,200,https://www.architect-design.ru/catalog/product/shluz-bezopasnosti-ideco-utm/,1,
-https://www.azone-it.ru/mezhsetevye-ekrany/sravnenie-ngfw,2026-11-12T12:05:42+00:00,200,https://www.azone-it.ru/mezhsetevye-ekrany/sravnenie-ngfw,1,
-https://www.cnews.ru/news/top/2026-07-23_ot_svoego_k_pokupnomu_rostelekom,2026-11-12T12:05:43+00:00,200,https://www.cnews.ru/news/top/2026-07-23_ot_svoego_k_pokupnomu_rostelekom,1,
-https://www.credos.ru/articles-info/kak-vybrat-ngfw/,2026-11-12T12:05:43+00:00,200,https://www.credos.ru/articles-info/kak-vybrat-ngfw/,1,
-https://www.dialognauka.ru/upload/iblock/9f1/5xnthmr40ppvkmguysth25k12ozoawem/prezentatsiya-ProWAF-DNauka.pdf,2026-11-12T12:05:43+00:00,200,https://www.dialognauka.ru/upload/iblock/9f1/5xnthmr40ppvkmguysth25k12ozoawem/prezentatsiya-ProWAF-DNauka.pdf,1,
-https://www.garant.ru/products/ipo/prime/doc/413295790/,2026-11-12T12:05:43+00:00,200,https://www.garant.ru/products/ipo/prime/doc/413295790/,1,
-https://www.garant.ru/products/ipo/prime/doc/56942619/,2026-11-12T12:05:43+00:00,200,https://www.garant.ru/products/ipo/prime/doc/56942619/,1,
-https://www.itsec.ru/articles/pyat-glavnyh-oshibok-pri-vybore-ngfw,2026-11-12T12:05:43+00:00,200,https://www.itsec.ru/articles/pyat-glavnyh-oshibok-pri-vybore-ngfw,1,
-https://www.kommersant.ru/doc/8193654,2026-11-12T12:05:43+00:00,200,https://www.kommersant.ru/doc/8193654,1,
-https://www.livebusiness.ru/tags/ngfw/,2026-11-12T12:05:43+00:00,200,https://www.livebusiness.ru/tags/ngfw/,1,
-https://www.securitylab.ru/blog/personal/RUIB/362189.php,2026-11-12T12:05:43+00:00,200,https://www.securitylab.ru/blog/personal/RUIB/362189.php,1,
-https://www.securitylab.ru/blog/personal/RUIB/362273.php,2026-11-12T12:05:43+00:00,200,https://www.securitylab.ru/blog/personal/RUIB/362273.php,1,
-https://www.securitylab.ru/blog/personal/RUIB/363161.php,2026-11-12T12:05:43+00:00,200,https://www.securitylab.ru/blog/personal/RUIB/363161.php,1,
-https://www.securitylab.ru/blog/personal/Technolady/361474.php,2026-11-12T12:05:43+00:00,200,https://www.securitylab.ru/blog/personal/Technolady/361474.php,1,
-https://www.securno.ru/tags/ngfw/,2026-11-12T12:05:43+00:00,,,0,The read operation timed out
-https://www.syssoft.ru/blog/setevaya-bezopasnost/kak-vybrat-ngfw-v-2026-godu-obzor-rossiyskogo-rynka-trendy-i-kriterii-sravneniya/,2026-11-12T12:05:43+00:00,200,https://www.syssoft.ru/blog/setevaya-bezopasnost/kak-vybrat-ngfw-v-2026-godu-obzor-rossiyskogo-rynka-trendy-i-kriterii-sravneniya/,1,
-https://xserver.a-real.ru/blog/useful/mezhsetevoj-ekran/kak-vybrat-mezhsetevoj-ekran/,2026-11-12T12:05:44+00:00,200,https://xserver.a-real.ru/blog/useful/mezhsetevoj-ekran/kak-vybrat-mezhsetevoj-ekran/,1,
+http://www.securitylab.ru/blog/personal/RUIB/363161.php,2026-11-12T12:33:22+00:00,200,http://www.securitylab.ru/blog/personal/RUIB/363161.php,1,
+https://ar2022.ptsecurity.com/products-solutions-services/our-products,2026-11-12T12:33:22+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>
+https://ar2024.ptsecurity.com/products-solutions-services,2026-11-12T12:33:22+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>
+https://ar2025.ptsecurity.com/products-solutions-services,2026-11-12T12:33:22+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>
+https://assets.zlonov.ru/booklets/%D0%91%D1%80%D0%BE%D1%88%D1%8E%D1%80%D0%B0%20PT%20NGFW.pdf,2026-11-12T12:33:22+00:00,200,https://assets.zlonov.ru/booklets/%D0%91%D1%80%D0%BE%D1%88%D1%8E%D1%80%D0%B0%20PT%20NGFW.pdf,1,
+https://b2bay.ru/guide/ngfw-mezhsetevye-ekrany/,2026-11-12T12:33:22+00:00,200,https://b2bay.ru/guide/ngfw-mezhsetevye-ekrany/,1,
+https://base.garant.ru/412297280/,2026-11-12T12:33:22+00:00,200,https://base.garant.ru/412297280/,1,
+https://base.garant.ru/413395790/53f89421bbdaf741eb2d1ecc4ddb4c33/,2026-11-12T12:33:22+00:00,200,https://base.garant.ru/413395790/53f89421bbdaf741eb2d1ecc4ddb4c33/,1,
+https://batrankov.ru/ngfw/vybor/,2026-11-12T12:33:22+00:00,200,https://batrankov.ru/ngfw/vybor/,1,
+https://blog.infra-tech.ru/maxpatrol-siem-obzor/,2026-11-12T12:33:22+00:00,200,https://blog.infra-tech.ru/maxpatrol-siem-obzor/,1,
+https://blog.infra-tech.ru/next-generation-firewall-review/,2026-11-12T12:33:22+00:00,200,https://blog.infra-tech.ru/next-generation-firewall-review/,1,
+https://blog.infra-tech.ru/sertifikat-usergate/,2026-11-12T12:33:22+00:00,200,https://blog.infra-tech.ru/sertifikat-usergate/,1,
+https://centin.ru/production/cert/,2026-11-12T12:33:22+00:00,200,https://centin.ru/production/cert/,1,
+https://checkroi.ru/blog/chto-takoe-ngfw/,2026-11-12T12:33:22+00:00,200,https://checkroi.ru/blog/chto-takoe-ngfw/,1,
+https://cisoclub.ru/ngfw-segodnja-shifrovannyj-trafik-http-3-zero-trust-i-perehod-na-otechestvennye-reshenija/,2026-11-12T12:33:22+00:00,200,https://cisoclub.ru/ngfw-segodnja-shifrovannyj-trafik-http-3-zero-trust-i-perehod-na-otechestvennye-reshenija/,1,
+https://cisoclub.ru/rossijskie-sistemy-monitoringa-v-artimate-opisali-kakie-trebovanija-proverit-do-vybora,2026-11-12T12:33:23+00:00,200,https://cisoclub.ru/rossijskie-sistemy-monitoringa-v-artimate-opisali-kakie-trebovanija-proverit-do-vybora,1,
+https://cisoclub.ru/rossijskij-rynok-ngfw-perepolnen-i-bolshinstvo-reshenij-ischeznut-v-blizhajshie-gody/,2026-11-12T12:33:23+00:00,200,https://cisoclub.ru/rossijskij-rynok-ngfw-perepolnen-i-bolshinstvo-reshenij-ischeznut-v-blizhajshie-gody/,1,
+https://cisoclub.ru/sertifikaciya-fstek/,2026-11-12T12:33:23+00:00,200,https://cisoclub.ru/sertifikaciya-fstek/,1,
+https://cloud.ru/docs/usergate/ug/topics/faq/faq__common__waf-with-ngfw,2026-11-12T12:33:23+00:00,200,https://cloud.ru/docs/usergate/ug/topics/faq/faq__common__waf-with-ngfw,1,
+https://codeby.net/threads/rossiiskiye-skanery-uyazvimostei-sravneniye-maxpatrol-vm-redcheck-i-scanfactory-na-real-noi-infrastrukture.92887/,2026-11-12T12:33:23+00:00,200,https://codeby.net/threads/rossiiskiye-skanery-uyazvimostei-sravneniye-maxpatrol-vm-redcheck-i-scanfactory-na-real-noi-infrastrukture.92887/,1,
+https://codeby.net/threads/rossiiskiye-waf-i-ngfw-sravneniye-pt-af-usergate-i-kontinent-glazami-pentestera.92901/,2026-11-12T12:33:23+00:00,200,https://codeby.net/threads/rossiiskiye-waf-i-ngfw-sravneniye-pt-af-usergate-i-kontinent-glazami-pentestera.92901/,1,
+https://commsoft.ru/catalog/positive-technologies/maxpatrol-vm/,2026-11-12T12:33:23+00:00,404,https://commsoft.ru/catalog/positive-technologies/maxpatrol-vm/,0,Not Found
+https://crimea.portal-yug.ru/blog/rossiyskie-mezhsetevye-ekrany-novogo-pokoleniya-ngfw/,2026-11-12T12:33:23+00:00,404,https://crimea.portal-yug.ru/blog/rossiyskie-mezhsetevye-ekrany-novogo-pokoleniya-ngfw/,0,Not Found
+https://dcs.peremena.ru/firewall/,2026-11-12T12:33:23+00:00,200,https://dcs.peremena.ru/firewall/,1,
+https://dialognauka.ru/upload/iblock/6dc/j7u2g8gzklf500cyobi75n6yt8oz3not/2026_04_-UserGate-WAF-Dialog-nauka.pdf,2026-11-12T12:33:23+00:00,200,https://dialognauka.ru/upload/iblock/6dc/j7u2g8gzklf500cyobi75n6yt8oz3not/2026_04_-UserGate-WAF-Dialog-nauka.pdf,1,
+https://docs.selectel.ru/security-guide/network-security/,2026-11-12T12:33:23+00:00,200,https://docs.selectel.ru/security-guide/network-security/,1,
+https://economics.ihbt.ifmo.ru/file/article/10584.pdf,2026-11-12T12:33:23+00:00,200,https://economics.ihbt.ifmo.ru/file/article/10584.pdf,1,
+https://el-shop-keys.ru/rostelekom-svernul-razrabotku-mezhsetevyh-jekranov-i-ishhet-postavshhika/,2026-11-12T12:33:24+00:00,200,https://el-shop-keys.ru/rostelekom-svernul-razrabotku-mezhsetevyh-jekranov-i-ishhet-postavshhika/,1,
+https://etecs.ru/start_rubicon_ngfw/,2026-11-12T12:33:24+00:00,200,https://etecs.ru/start_rubicon_ngfw/,1,
+https://fsb.infobezopasnost.ru/stati/prikaz-fsb-554-ustanovleny-novye-trebovaniya-k-sredstvam-obnaruzheniya-i-reagirovaniya-na-kompjuternye-ataki/,2026-11-12T12:33:24+00:00,200,https://fsb.infobezopasnost.ru/stati/prikaz-fsb-554-ustanovleny-novye-trebovaniya-k-sredstvam-obnaruzheniya-i-reagirovaniya-na-kompjuternye-ataki/,1,
+https://gendalf.ru/news/zpdn/chto-skryvayut-ustarevshie-faervoly-i-ka/,2026-11-12T12:33:24+00:00,200,https://gendalf.ru/news/zpdn/chto-skryvayut-ustarevshie-faervoly-i-ka/,1,
+https://gendalf.ru/news/zpdn/vybor-i-sertifikatsiya-ngfw-klassy-zashch/,2026-11-12T12:33:24+00:00,200,https://gendalf.ru/news/zpdn/vybor-i-sertifikatsiya-ngfw-klassy-zashch/,1,
+https://global.ptsecurity.com/en/products/ngfw/,2026-11-12T12:33:24+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://gosanalitika.ru/zakupki/postavki-programmno-0818500000826005699/,2026-11-12T12:33:24+00:00,403,https://gosanalitika.ru/zakupki/postavki-programmno-0818500000826005699/,0,Forbidden
+https://gramotaib.ru/calculators/reestr-sertificirovannyh-szi,2026-11-12T12:33:24+00:00,200,https://gramotaib.ru/calculators/reestr-sertificirovannyh-szi,1,
+https://greenpoint.by/company/partners/positive-technologies/,2026-11-12T12:33:24+00:00,200,https://greenpoint.by/company/partners/positive-technologies/,1,
+https://gse.kz/blog/ndr-protiv-edr-siem-riski-dengi-pilot-voprosy,2026-11-12T12:33:24+00:00,200,https://gse.kz/blog/ndr-protiv-edr-siem-riski-dengi-pilot-voprosy,1,
+https://gse.kz/blog/vybor-ngfw-realnyj-trafik-proizvoditelnost-pilot,2026-11-12T12:33:25+00:00,200,https://gse.kz/blog/vybor-ngfw-realnyj-trafik-proizvoditelnost-pilot,1,
+https://habr.com/en/companies/rt-dc/articles/658377/,2026-11-12T12:33:25+00:00,200,https://habr.com/en/companies/rt-dc/articles/658377/,1,
+https://habr.com/ru/companies/k2tech/articles/783332/,2026-11-12T12:33:25+00:00,200,https://habr.com/ru/companies/k2tech/articles/783332/,1,
+https://habr.com/ru/companies/rt-dc/articles/658377/,2026-11-12T12:33:25+00:00,200,https://habr.com/ru/companies/rt-dc/articles/658377/,1,
+https://habr.com/ru/companies/usergate/articles/859980/,2026-11-12T12:33:25+00:00,200,https://habr.com/ru/companies/usergate/articles/859980/,1,
+https://habr.com/ru/news/861260/,2026-11-12T12:33:25+00:00,200,https://habr.com/ru/articles/861260/,1,
+https://helpdesk.bitrix24.ru/manual/fstec/l/31606/?LESSON_PATH=31604.31606,2026-11-12T12:33:25+00:00,200,https://helpdesk.bitrix24.ru/manual/fstec/l/31606/?LESSON_PATH=31604.31606,1,
+https://hightime.media/services/sistemy-obnaruzheniya-vtorzheniy-ids-ips/,2026-11-12T12:33:25+00:00,200,https://hightime.media/services/sistemy-obnaruzheniya-vtorzheniy-ids-ips/,1,
+https://ib-bank.ru/articles/cto-ucest-pri-perexode-na-otecestvennye-ngfw,2026-11-12T12:33:25+00:00,200,https://ib-bank.ru/articles/cto-ucest-pri-perexode-na-otecestvennye-ngfw,1,
+https://ibcourses.ru/katalog-ib-resheniy,2026-11-12T12:33:26+00:00,200,https://ibcourses.ru/katalog-ib-resheniy,1,
+https://ideco.ru/luchshie_mezhsetevye_ekrany_2025_goda_reyting_i_sravnenie,2026-11-12T12:33:26+00:00,403,https://ideco.ru/luchshie_mezhsetevye_ekrany_2025_goda_reyting_i_sravnenie,0,Forbidden
+https://ideco.ru/ngfw_dlya_biznesa_kak_vybrat_zashchitu_dlya_korporativnoy_seti,2026-11-12T12:33:26+00:00,403,https://ideco.ru/ngfw_dlya_biznesa_kak_vybrat_zashchitu_dlya_korporativnoy_seti,0,Forbidden
+https://ideco.ru/rossikie_mezhsetevye_ekrany_novogo_pokoleniya_ngfw,2026-11-12T12:33:26+00:00,403,https://ideco.ru/rossikie_mezhsetevye_ekrany_novogo_pokoleniya_ngfw,0,Forbidden
+https://innostage-group.ru/press/blog/review/importozameshchenie-ngfw-opyt-vnedreniya-otechestvennykh-resheniy/,2026-11-12T12:33:26+00:00,200,https://innostage-group.ru/press/blog/review/importozameshchenie-ngfw-opyt-vnedreniya-otechestvennykh-resheniy/,1,
+https://it-enigma.ru/produktyi/zashhita-ot-czelevyix-atak-i-upravleniya-informaczionnoj-bezopasnostyu/sistemyi-kontrolya-sootvetstviya-standartam-ib/maxpatrol-vm,2026-11-12T12:33:26+00:00,,,0,<urlopen error _ssl.c:1064: The handshake operation timed out>
+https://it4pro.ru/kak-vybrat-ngfw-8-kriteriev-sravnenie/,2026-11-12T12:33:26+00:00,200,https://it4pro.ru/kak-vybrat-ngfw-8-kriteriev-sravnenie/,1,
+https://k-integration.ru/ngfw/,2026-11-12T12:33:26+00:00,200,https://k-integration.ru/ngfw/,1,
+https://kurshub.ru/journal/blog/chto-takoe-ngfw/,2026-11-12T12:33:26+00:00,200,https://journal.kurshub.ru/blog/chto-takoe-ngfw/,1,
+https://migsoft.ru/articles/besplatnoe-vnedrenie-positive-technologies,2026-11-12T12:33:26+00:00,200,https://migsoft.ru/articles/besplatnoe-vnedrenie-positive-technologies,1,
+https://migsoft.ru/articles/sertifikaty-fstek-fsb-reestr-klassy,2026-11-12T12:33:27+00:00,200,https://migsoft.ru/articles/sertifikaty-fstek-fsb-reestr-klassy,1,
+https://nbzb.ru/blog/kakie-dokumenty-zaprosit-u-kontragenta/,2026-11-12T12:33:27+00:00,200,https://nbzb.ru/blog/kakie-dokumenty-zaprosit-u-kontragenta/,1,
+https://netland.by/o-kompanii/partners/positive-technologies/,2026-11-12T12:33:27+00:00,200,https://netland.by/o-kompanii/partners/positive-technologies/,1,
+https://nevaat.ru/tpost/as3bas5ps1-resheniya-ot-rossiiskih-vendorov-v-sfere,2026-11-12T12:33:27+00:00,200,https://nevaat.ru/tpost/as3bas5ps1-resheniya-ot-rossiiskih-vendorov-v-sfere,1,
+https://npo-echelon.ru/wp-content/uploads/2025/09/6-firewall_testing.pdf,2026-11-12T12:33:27+00:00,200,https://npo-echelon.ru/wp-content/uploads/2025/09/6-firewall_testing.pdf,1,
+https://passwork.ru/blog/chto-takoe-sertifikatsia-fstek/,2026-11-12T12:33:27+00:00,200,https://passwork.ru/blog/chto-takoe-sertifikatsia-fstek/,1,
+https://platforms.su/articles/6987,2026-11-12T12:33:27+00:00,200,https://platforms.su/articles/6987,1,
+https://portal-yug.ru/blog/ngfw-chto-eto-takoe-i-chem-on-otlichaetsya-ot-obychnogo-mezhsetevogo-ekrana/,2026-11-12T12:33:27+00:00,404,https://portal-yug.ru/blog/ngfw-chto-eto-takoe-i-chem-on-otlichaetsya-ot-obychnogo-mezhsetevogo-ekrana/,0,Not Found
+https://psvz.ru/biblioteka/dokumenty-dlya-postavok-elektroniki-v-rf-v2,2026-11-12T12:33:27+00:00,200,https://psvz.ru/biblioteka/dokumenty-dlya-postavok-elektroniki-v-rf-v2,1,
+https://pt-ngfw.global-it.ru/wp-content/uploads/2024/06/PT_NGFW_A4_RUS_0001_05_JUN_2024_WEB_94e7175391.pdf,2026-11-12T12:33:27+00:00,200,https://pt-ngfw.global-it.ru/wp-content/uploads/2024/06/PT_NGFW_A4_RUS_0001_05_JUN_2024_WEB_94e7175391.pdf,1,
+https://pt-research.storage.yandexcloud.net/positive_research_2023_rus_d12fb58c7d.pdf,2026-11-12T12:33:27+00:00,200,https://pt-research.storage.yandexcloud.net/positive_research_2023_rus_d12fb58c7d.pdf,1,
+https://ptsecurity.com/about/,2026-11-12T12:33:28+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://ptsecurity.com/about/history/history-details-company/,2026-11-12T12:33:28+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://ptsecurity.com/about/news/a-new-pt-ngfw-model-has-been-released-for-protecting-data-centers-and-high-load-corporate-networks/,2026-11-12T12:33:28+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://ptsecurity.com/our-technologies/agent-for-end-devices/,2026-11-12T12:33:28+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://ptsecurity.com/products/,2026-11-12T12:33:28+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://ptsecurity.com/products/af/,2026-11-12T12:33:28+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://ptsecurity.com/products/ngfw/,2026-11-12T12:33:28+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://rate.tssolution.ru/ngfw,2026-11-12T12:33:28+00:00,200,https://rate.tssolution.ru/ngfw,1,
+https://rnt.ru/glossary/reestr-fstek/,2026-11-12T12:33:28+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://rt-solar.ru/mss/uploads/files/na-chto-obratit-vnimanie-pri-vybore-mezhsetevyh-ehkranov.pdf,2026-11-12T12:33:28+00:00,200,https://rt-solar.ru/mss/uploads/files/na-chto-obratit-vnimanie-pri-vybore-mezhsetevyh-ehkranov.pdf,1,
+https://rt-solar.ru/upload/iblock/e6f/x9fsl3dq1c5gg3k5fq678fbazm9akcll/Gayd-Kak-izbezhat-podvodnykh-kamney-pri-vnedrenii-NGFW.pdf,2026-11-12T12:33:28+00:00,200,https://rt-solar.ru/upload/iblock/e6f/x9fsl3dq1c5gg3k5fq678fbazm9akcll/Gayd-Kak-izbezhat-podvodnykh-kamney-pri-vnedrenii-NGFW.pdf,1,
+https://ru.wikipedia.org/wiki/Ideco_NGFW,2026-11-12T12:33:28+00:00,200,https://ru.wikipedia.org/wiki/Ideco_NGFW,1,
+https://ru.wikipedia.org/wiki/Positive_Technologies,2026-11-12T12:33:28+00:00,200,https://ru.wikipedia.org/wiki/Positive_Technologies,1,
+https://rusiem.com/ru/company/pressroom/news/tpost/0gnece3xy1-obzor-rossiiskih-reshenii-dlya-kompleksn,2026-11-12T12:33:29+00:00,403,https://rusiem.com/ru/company/pressroom/news/tpost/0gnece3xy1-obzor-rossiiskih-reshenii-dlya-kompleksn,0,Forbidden
+https://rusiem.com/ru/company/pressroom/news/tpost/366x0n5c61-tsennost-logov-ngfw-rozhdaetsya-v-siem,2026-11-12T12:33:29+00:00,200,https://rusiem.com/ru/company/pressroom/news/tpost/366x0n5c61-tsennost-logov-ngfw-rozhdaetsya-v-siem,1,
+https://safe.cnews.ru/articles/2024-12-09_kak_vybrat_mezhsetevoj_ekran_novogo,2026-11-12T12:33:29+00:00,200,https://safe.cnews.ru/articles/2024-12-09_kak_vybrat_mezhsetevoj_ekran_novogo,1,
+https://safe.cnews.ru/news/line/2026-02-25_positive_technologies_vypustila_novuyu,2026-11-12T12:33:29+00:00,200,https://safe.cnews.ru/news/line/2026-02-25_positive_technologies_vypustila_novuyu,1,
+https://sec.ussc.ru/solutions/ngfw,2026-11-12T12:33:29+00:00,200,https://sec.ussc.ru/solutions/ngfw,1,
+https://secpost.ru/inostranczy-ne-othodyat-ot-ekranov-kak-prohodit-importozameshhenie-ngfw-na-rossijskom-rynke,2026-11-12T12:33:29+00:00,200,https://secpost.ru/inostranczy-ne-othodyat-ot-ekranov-kak-prohodit-importozameshhenie-ngfw-na-rossijskom-rynke,1,
+https://secradar.ru/klass/api-security/,2026-11-12T12:33:29+00:00,200,https://secradar.ru/klass/api-security/,1,
+https://secradar.ru/klass/ngfw/,2026-11-12T12:33:29+00:00,,,0,The read operation timed out
+https://secradar.ru/klass/waf/,2026-11-12T12:33:29+00:00,,,0,The read operation timed out
+https://secradar.ru/radar/api-security/,2026-11-12T12:33:29+00:00,200,https://secradar.ru/radar/api-security/,1,
+https://secradar.ru/radar/ngfw/,2026-11-12T12:33:30+00:00,200,https://secradar.ru/radar/ngfw/,1,
+https://secradar.ru/sertifikaty-fstek/,2026-11-12T12:33:30+00:00,,,0,The read operation timed out
+https://securitymedia.org/analytics/obzor-produktov-ib-klassa-vm.html,2026-11-12T12:33:30+00:00,200,https://securitymedia.org/analytics/obzor-produktov-ib-klassa-vm.html,1,
+https://securitymedia.org/analytics/obzor-produktov-ib-po-upravleniu-uiazvimostyami.html,2026-11-12T12:33:30+00:00,200,https://securitymedia.org/analytics/obzor-produktov-ib-po-upravleniu-uiazvimostyami.html,1,
+https://securitymedia.org/info/ot-fw-k-ngfw-spetsifika-mezhsetevykh-ekranov-i-kriterii-vybora.html,2026-11-12T12:33:30+00:00,200,https://securitymedia.org/info/ot-fw-k-ngfw-spetsifika-mezhsetevykh-ekranov-i-kriterii-vybora.html,1,
+https://servernews.ru/1114321,2026-11-12T12:33:30+00:00,200,https://servernews.ru/1114321,1,
+https://setka.ru/posts/0198bd03-5c53-4942-a1b3-a580e41c35fb,2026-11-12T12:33:30+00:00,200,https://setka.ru/posts/0198bd03-5c53-4942-a1b3-a580e41c35fb,1,
+https://soc.credos.ru/blog/chto-takoe-ngfw,2026-11-12T12:33:30+00:00,200,https://soc.credos.ru/blog/chto-takoe-ngfw,1,
+https://softlist.biz/company/news/chem_ndr_otlichaetsya_ot_edr_siem_i_ngfw_razbor_na_primere_pt_nad/,2026-11-12T12:33:31+00:00,200,https://softlist.biz/company/news/chem_ndr_otlichaetsya_ot_edr_siem_i_ngfw_razbor_na_primere_pt_nad/,1,
+https://softlist.biz/company/news/ngfw-firewall-sertifitsirovannye-fstek-obzor-resheniy-i-kriterii-vybora-2026/,2026-11-12T12:33:31+00:00,200,https://softlist.biz/company/news/ngfw-firewall-sertifitsirovannye-fstek-obzor-resheniy-i-kriterii-vybora-2026/,1,
+https://soware.ru/categories/penetrations-%28attacks%29-detection-and-prevention-systems/made-in-rus,2026-11-12T12:33:31+00:00,404,https://soware.ru/categories/penetrations-%28attacks%29-detection-and-prevention-systems/made-in-rus,0,Not Found
+https://soware.ru/categories/penetrations-attacks-detection-and-prevention-systems/made-in-rus,2026-11-12T12:33:31+00:00,200,https://soware.ru/categories/penetrations-attacks-detection-and-prevention-systems/made-in-rus,1,
+https://spoisu.ru/files/riib/riib_13_2024.pdf,2026-11-12T12:33:31+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1082)>
+https://streamscan.ai/ressources/ndr-vs-siem,2026-11-12T12:33:31+00:00,200,https://streamscan.ai/ressources/ndr-vs-siem,1,
+https://sudact.ru/law/metodicheskii-dokument-sostav-i-soderzhanie-meropriiatii-i/,2026-11-12T12:33:32+00:00,200,https://sudact.ru/law/metodicheskii-dokument-sostav-i-soderzhanie-meropriiatii-i/,1,
+https://sudact.ru/law/trebovaniia-po-bezopasnosti-informatsii-k-sredstvam-obnaruzheniia/,2026-11-12T12:33:32+00:00,200,https://sudact.ru/law/trebovaniia-po-bezopasnosti-informatsii-k-sredstvam-obnaruzheniia/,1,
+https://tchk.net/services/ngfw-deployment/,2026-11-12T12:33:32+00:00,200,https://tchk.net/services/ngfw-deployment/,1,
+https://tpp-dialog.ru/blog/dokumenty-u-inostrannogo-postavshchika,2026-11-12T12:33:32+00:00,403,https://tpp-dialog.ru/blog/dokumenty-u-inostrannogo-postavshchika,0,Forbidden
+https://triz.tech/news/certificate-fstec-pt-ngfw-1.10.3,2026-11-12T12:33:32+00:00,200,https://triz.tech/media/news/certificate-fstec-pt-ngfw-1.10.3,1,
+https://tssolution.ru/reshenie/pt-maxpatrol-vm,2026-11-12T12:33:32+00:00,403,https://tssolution.ru/reshenie/pt-maxpatrol-vm,0,Forbidden
+https://tssolution.ru/ts-labs,2026-11-12T12:33:32+00:00,200,https://tssolution.ru/ts-labs,1,
+https://uibcom.ru/services/vnedrenie-i-nastroyka-azi/vnedrenie-mezhsetevogo-ekrana-ngfw/,2026-11-12T12:33:32+00:00,200,https://uibcom.ru/services/vnedrenie-i-nastroyka-azi/vnedrenie-mezhsetevogo-ekrana-ngfw/,1,
+https://usergate.com/products/next-generation-firewall/c151,2026-11-12T12:33:32+00:00,200,https://usergate.com/products/next-generation-firewall/c151,1,
+https://wikisec.ru/images/b/b3/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B0_NGFW.pdf,2026-11-12T12:33:33+00:00,200,https://wikisec.ru/images/b/b3/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B_%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B0_NGFW.pdf,1,
+https://www.1cbit.ru/blog/sertifikatsiya-fstek-prosto-bumazhka-razbiraem-5-resheniy-pod-mikroskopom/,2026-11-12T12:33:33+00:00,401,https://www.1cbit.ru/blog/sertifikatsiya-fstek-prosto-bumazhka-razbiraem-5-resheniy-pod-mikroskopom/,0,Unauthorized
+https://www.anti-malware.ru/analytics/Technology_Analysis/Comparative-analysis-of-Russian-NGFWs,2026-11-12T12:33:33+00:00,200,https://www.anti-malware.ru/analytics/Technology_Analysis/Comparative-analysis-of-Russian-NGFWs,1,
+https://www.anti-malware.ru/compare/NGFW-2026,2026-11-12T12:33:33+00:00,200,https://www.anti-malware.ru/compare/NGFW-2026,1,
+https://www.anti-malware.ru/news/2025-11-18-111332/48090,2026-11-12T12:33:33+00:00,200,https://www.anti-malware.ru/news/2025-11-18-111332/48090,1,
+https://www.architect-design.ru/ideco/shluz-bezopasnosti-ideco-utm/,2026-11-12T12:33:33+00:00,,,0,The read operation timed out
+https://www.azone-it.ru/mezhsetevye-ekrany/sravnenie-ngfw,2026-11-12T12:33:33+00:00,200,https://www.azone-it.ru/mezhsetevye-ekrany/sravnenie-ngfw,1,
+https://www.cnews.ru/news/top/2026-07-23_ot_svoego_k_pokupnomu_rostelekom,2026-11-12T12:33:34+00:00,200,https://www.cnews.ru/news/top/2026-07-23_ot_svoego_k_pokupnomu_rostelekom,1,
+https://www.credos.ru/articles-info/chto-takoe-ngfw/,2026-11-12T12:33:34+00:00,200,https://www.credos.ru/articles-info/chto-takoe-ngfw/,1,
+https://www.credos.ru/articles-info/kak-vybrat-ngfw/,2026-11-12T12:33:34+00:00,200,https://www.credos.ru/articles-info/kak-vybrat-ngfw/,1,
+https://www.dialognauka.ru/upload/iblock/9f1/5xnthmr40ppvkmguysth25k12ozoawem/prezentatsiya-ProWAF-DNauka.pdf,2026-11-12T12:33:34+00:00,200,https://www.dialognauka.ru/upload/iblock/9f1/5xnthmr40ppvkmguysth25k12ozoawem/prezentatsiya-ProWAF-DNauka.pdf,1,
+https://www.garant.ru/products/ipo/prime/doc/413295790/,2026-11-12T12:33:34+00:00,200,https://www.garant.ru/products/ipo/prime/doc/413295790/,1,
+https://www.garant.ru/products/ipo/prime/doc/56942619/,2026-11-12T12:33:34+00:00,200,https://www.garant.ru/products/ipo/prime/doc/56942619/,1,
+https://www.itsec.ru/articles/pyat-glavnyh-oshibok-pri-vybore-ngfw,2026-11-12T12:33:34+00:00,200,https://www.itsec.ru/articles/pyat-glavnyh-oshibok-pri-vybore-ngfw,1,
+https://www.ittelo.ru/news/dlya-chego-nuzhen-mezhsetevoy-ekran-i-kak-rabotaet/,2026-11-12T12:33:35+00:00,200,https://www.ittelo.ru/news/dlya-chego-nuzhen-mezhsetevoy-ekran-i-kak-rabotaet/,1,
+https://www.kommersant.ru/doc/8193654,2026-11-12T12:33:35+00:00,200,https://www.kommersant.ru/doc/8193654,1,
+https://www.livebusiness.ru/tags/ngfw/,2026-11-12T12:33:35+00:00,,,0,The read operation timed out
+https://www.paloaltonetworks.com/cyberpedia/difference-between-wafs-and-ngfws,2026-11-12T12:33:35+00:00,200,https://www.paloaltonetworks.com/cyberpedia/difference-between-wafs-and-ngfws,1,
+https://www.rnt.ru/glossary/reestr-fstek/,2026-11-12T12:33:35+00:00,,,0,<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>
+https://www.securitylab.ru/analytics/503903.php,2026-11-12T12:33:35+00:00,200,https://www.securitylab.ru/analytics/503903.php,1,
+https://www.securitylab.ru/blog/personal/RUIB/362189.php,2026-11-12T12:33:35+00:00,200,https://www.securitylab.ru/blog/personal/RUIB/362189.php,1,
+https://www.securitylab.ru/blog/personal/RUIB/362273.php,2026-11-12T12:33:36+00:00,200,https://www.securitylab.ru/blog/personal/RUIB/362273.php,1,
+https://www.securitylab.ru/blog/personal/RUIB/363161.php,2026-11-12T12:33:36+00:00,200,https://www.securitylab.ru/blog/personal/RUIB/363161.php,1,
+https://www.securitylab.ru/blog/personal/Technolady/361474.php,2026-11-12T12:33:36+00:00,200,https://www.securitylab.ru/blog/personal/Technolady/361474.php,1,
+https://www.securno.ru/tags/ngfw/,2026-11-12T12:33:36+00:00,,,0,The read operation timed out
+https://www.syssoft.ru/blog/setevaya-bezopasnost/kak-vybrat-ngfw-v-2026-godu-obzor-rossiyskogo-rynka-trendy-i-kriterii-sravneniya/,2026-11-12T12:33:36+00:00,200,https://www.syssoft.ru/blog/setevaya-bezopasnost/kak-vybrat-ngfw-v-2026-godu-obzor-rossiyskogo-rynka-trendy-i-kriterii-sravneniya/,1,
+"https://www.tadviser.ru/index.php/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F:%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D1%8B%D0%BD%D0%BE%D0%BA_%D0%BC%D0%B5%D0%B6%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D1%8B%D1%85_%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%BE%D0%B2_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_(NGFW,_Next-Generation_Firewall)",2026-11-12T12:33:36+00:00,200,"https://www.tadviser.ru/index.php/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F:%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D1%8B%D0%BD%D0%BE%D0%BA_%D0%BC%D0%B5%D0%B6%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D1%8B%D1%85_%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%BE%D0%B2_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_(NGFW,_Next-Generation_Firewall)",1,
+https://www.techinsider.ru/technologies/745113-sprosite-postavshchika-informacionnoy-bezopasnosti-chto-nuzhno-znat-pri-vybore-resheniy/,2026-11-12T12:33:36+00:00,200,https://www.techinsider.ru/technologies/745113-sprosite-postavshchika-informacionnoy-bezopasnosti-chto-nuzhno-znat-pri-vybore-resheniy/,1,
+https://xn--90ao1ar.xn--p1ai/sertifikacija-fstek/,2026-11-12T12:33:36+00:00,200,https://xn--90ao1ar.xn--p1ai/sertifikacija-fstek/,1,
+https://xserver.a-real.ru/blog/useful/mezhsetevoj-ekran/kak-vybrat-mezhsetevoj-ekran/,2026-11-12T12:33:37+00:00,200,https://xserver.a-real.ru/blog/useful/mezhsetevoj-ekran/kak-vybrat-mezhsetevoj-ekran/,1,

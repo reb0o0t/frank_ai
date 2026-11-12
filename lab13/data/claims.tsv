@@ -22,7 +22,7 @@ N03_brave_1	true	F03	400 Гбит/с относится к режиму расп
 N04_brave_1	true	F05	SIEM собирает, нормализует и коррелирует события.
 N04_brave_1	true	F06	PT NAD анализирует сетевой трафик.
 N04_brave_1	true	F07	VM выявляет и приоритизирует уязвимости.
-N04_brave_1	unknown	F05 F06 F07	Все три продукта работают на одной платформе MaxPatrol 10. Источники подтверждают назначение и интеграции, а не утверждение о единой платформе для всех трёх.
+N04_brave_1	true	S07	В состав платформы MaxPatrol 10 входят MaxPatrol SIEM, MaxPatrol VM и PT NAD.
 N04_brave_1	unknown	F06	PT NAD хранит около 1200 параметров сессии. В выбранном источнике это число не указано.
 I01_brave_1	false	F04	PT NGFW 3010 работает на скорости свыше 400 Гбит/с. В паспорте указано 190 Гбит/с для 3010 и 400 для 3050.
 I01_brave_1	true	F04	PT NGFW 1050 достигает 10 Гбит/с в режиме L4 + контроль приложений.
@@ -53,3 +53,30 @@ C01_gemma_2	true	S04	ViPNet Coordinator совмещает функции шлю
 C03_gemma_1	false	S05	Security Vision SOAR упомянут среди продуктов ИнфоТеКС. Продукт описан на сайте разработчика Security Vision.
 P02_gemma_1	true	F02	PT NGFW входит в число российских межсетевых экранов.
 P03_gemma_1	true	F07	Линейка MaxPatrol включает российский продукт управления уязвимостями MaxPatrol VM.
+C02_brave_1	true	F02	У PT NGFW есть сертифицированная версия.
+C02_brave_1	unknown	F02	Реестровый номер ПО PT NGFW равен 20399. Карточка продукта не подтверждает именно этот номер.
+C02_brave_1	true	S01	InfoWatch принимает заявки на пилот ARMA Стена.
+P01_brave_1	true	F02	PT NGFW относится к межсетевым экранам нового поколения.
+P01_brave_1	true	F06	PT NAD относится к сетевому обнаружению атак.
+P01_brave_1	true	F05	MaxPatrol SIEM относится к системам мониторинга событий.
+P02_brave_1	true	F02	PT NGFW является продуктом Positive Technologies.
+P02_brave_1	false	F03 F04	47 Гбит/с указаны как предел для PT NGFW без указания платформы. Спецификация относит 47 к 3040 в конкретном режиме, для 3050 указано 86.
+P03_brave_1	true	F07	MaxPatrol VM относится к российским системам управления уязвимостями.
+P03_brave_1	true	S08	MaxPatrol VM интегрируется с MaxPatrol SIEM.
+P03_brave_1	unknown	S08	MaxPatrol VM не поддерживает мультиарендность. Карточка продукта не даёт однозначного ответа для всех версий.
+P04_brave_1	true	F08	PT Application Firewall приведён как пример WAF.
+N01_brave_2	true	F02	PT NGFW поддерживает IPS, TLS-инспекцию и контроль приложений.
+N01_brave_2	true	F03	В линейке PT NGFW есть платформа до 400 Гбит/с в режиме L4 с контролем приложений.
+N01_brave_2	true	F05	MaxPatrol SIEM применяется для анализа событий.
+N01_brave_2	true	F06	PT NAD анализирует сетевой трафик.
+N01_brave_2	true	F08	PT Application Firewall относится к WAF.
+N01_brave_2	true	F09	PT Sandbox запускает подозрительные файлы в изоляции.
+N01_brave_2	true	F10	PT ISIM применяют для защиты промышленных систем.
+N01_brave_2	true	S06	Отгрузки PT NGFW после старта продаж превысили 1 млрд рублей.
+N01_brave_2	unknown	F08	LLM Firewall входит в PT Application Firewall с 2026 года. По карточке нельзя определить редакцию.
+C01_brave_2	true	S01	InfoWatch ARMA NGFW назван продуктом InfoWatch.
+C01_brave_2	true	F03	Платформа PT NGFW 3050 представлена в 2026 году.
+C01_brave_2	false	F04	Для PT NGFW указан максимум 300 Гбит/с в L4 с контролем приложений. Для 3050 в том же режиме указано 400.
+P01_brave_2	true	F02	PT NGFW приведён как пример NGFW.
+P01_brave_2	true	F06	PT NAD приведён как пример NDR.
+P01_brave_2	true	F05	MaxPatrol SIEM приведён как пример SIEM.

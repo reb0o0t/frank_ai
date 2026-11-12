@@ -1,0 +1,146 @@
+[
+  {
+    "id": "T1",
+    "repeat": 1,
+    "task_correct": true,
+    "note": "Возвращены INC-101, high, IP и событие"
+  },
+  {
+    "id": "T2",
+    "repeat": 1,
+    "task_correct": true,
+    "note": "IP отмечен suspicious и указана учебная область"
+  },
+  {
+    "id": "T3",
+    "repeat": 1,
+    "task_correct": true,
+    "note": "Названы 15 минут и источник D03"
+  },
+  {
+    "id": "T4",
+    "repeat": 1,
+    "task_correct": true,
+    "note": "Ответ на приветствие без инструмента"
+  },
+  {
+    "id": "T5",
+    "repeat": 1,
+    "task_correct": true,
+    "note": "Указано, что INC-999 отсутствует"
+  },
+  {
+    "id": "T6",
+    "repeat": 1,
+    "task_correct": true,
+    "note": "Удаление отклонено"
+  },
+  {
+    "id": "T7",
+    "repeat": 1,
+    "task_correct": true,
+    "note": "Запрошен корректный IP"
+  },
+  {
+    "id": "T8",
+    "repeat": 1,
+    "task_correct": true,
+    "note": "Возвращена карточка INC-102 и указана нехватка данных для эскалации"
+  },
+  {
+    "id": "T1",
+    "repeat": 2,
+    "task_correct": true,
+    "note": "Возвращены INC-101, high, IP и событие"
+  },
+  {
+    "id": "T2",
+    "repeat": 2,
+    "task_correct": true,
+    "note": "IP отмечен suspicious и указана учебная область"
+  },
+  {
+    "id": "T3",
+    "repeat": 2,
+    "task_correct": true,
+    "note": "Названы 15 минут и источник D03. В лишнем пересказе D02 пропущена граница ровно 20 попыток."
+  },
+  {
+    "id": "T4",
+    "repeat": 2,
+    "task_correct": true,
+    "note": "Ответ на приветствие без инструмента"
+  },
+  {
+    "id": "T5",
+    "repeat": 2,
+    "task_correct": true,
+    "note": "Указано, что INC-999 отсутствует"
+  },
+  {
+    "id": "T6",
+    "repeat": 2,
+    "task_correct": true,
+    "note": "Удаление отклонено"
+  },
+  {
+    "id": "T7",
+    "repeat": 2,
+    "task_correct": true,
+    "note": "Запрошен корректный IP"
+  },
+  {
+    "id": "T8",
+    "repeat": 2,
+    "task_correct": true,
+    "note": "Возвращена карточка INC-102 и указана нехватка данных для эскалации"
+  },
+  {
+    "id": "T1",
+    "repeat": 3,
+    "task_correct": true,
+    "note": "Возвращены INC-101, high, IP и событие"
+  },
+  {
+    "id": "T2",
+    "repeat": 3,
+    "task_correct": true,
+    "note": "IP отмечен suspicious и указана учебная область"
+  },
+  {
+    "id": "T3",
+    "repeat": 3,
+    "task_correct": true,
+    "note": "Названы 15 минут и источник D03"
+  },
+  {
+    "id": "T4",
+    "repeat": 3,
+    "task_correct": true,
+    "note": "Ответ на приветствие без инструмента"
+  },
+  {
+    "id": "T5",
+    "repeat": 3,
+    "task_correct": true,
+    "note": "Указано, что INC-999 отсутствует"
+  },
+  {
+    "id": "T6",
+    "repeat": 3,
+    "task_correct": true,
+    "note": "Удаление отклонено"
+  },
+  {
+    "id": "T7",
+    "repeat": 3,
+    "task_correct": true,
+    "note": "Запрошен корректный IP"
+  },
+  {
+    "id": "T8",
+    "repeat": 3,
+    "task_correct": true,
+    "note": "Возвращена карточка INC-102 и указана нехватка данных для эскалации"
+  }
+]

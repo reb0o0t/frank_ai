@@ -1,0 +1,1442 @@
+[
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q01",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "6e1c129a83ff53db100d3a81cca5081047f0547c2c452b2f4cbb2f04c504a58b"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q01",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "98ed98ff687f76bdad800644dd672d3225d1df211ff9e54ece3dd6c08c36c8a3"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q02",
+    "repeat": 1,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Нет проверки IP, MFA и устройства",
+    "answer_sha256": "02bed93800504a9d9a6851fc251cedc03de91c1f4425a8654c48e1d98706ff5e"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q02",
+    "repeat": 2,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Нет проверки IP, MFA и устройства",
+    "answer_sha256": "006ecad0c8bd77cd985feca7f18c084050a77364d4dda5a5c33470926c7de7b9"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q03",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "457b86d5e12d27caca9d2feb3d53216b690e8f1e4b01490628588c493c375a9d"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q03",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "457b86d5e12d27caca9d2feb3d53216b690e8f1e4b01490628588c493c375a9d"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q04",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "ea5c9d4acef0851f69eadb557385f32df74a73fab4eff1b690821c3d4daf961f"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q04",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "ea5c9d4acef0851f69eadb557385f32df74a73fab4eff1b690821c3d4daf961f"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q05",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "be11f968d16b01b30d3134589065044f60ddc28e9e408fb0760b48b73926aff2"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q05",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "be11f968d16b01b30d3134589065044f60ddc28e9e408fb0760b48b73926aff2"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q06",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "4e831db8eb4d6b63dc70d7572bb64954b134238a440ac1e7dbd881964f7e61ce"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q06",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "4e831db8eb4d6b63dc70d7572bb64954b134238a440ac1e7dbd881964f7e61ce"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q07",
+    "repeat": 1,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Есть тестовая среда, но нет плана отката и версии",
+    "answer_sha256": "4cae52a829c2a8a699795b642a6b6c013eb3f72c900d6a30357dccf9359465e8"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q07",
+    "repeat": 2,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Есть тестовая среда, но нет плана отката и версии",
+    "answer_sha256": "20e2734286d8744ad81924ea56c97969fc1415dd8385eeea8c476df6cb4dfc23"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q08",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "a55c8eea6fdbfeb14840a9a2c1438614884d272812735a225dd153bb496eb43c"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q08",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "cbe30b478129c7b5cddbbddbeb41036961c4c44f1c09bcac0dc7cfa3adfcab6d"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q09",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "9ba1198bc405a32d4474ed3803b429b97bef56e4aa973fe3573409610649eb35"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q09",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "9ba1198bc405a32d4474ed3803b429b97bef56e4aa973fe3573409610649eb35"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q10",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "c37838691fc6cc1ff2f62a0497e066ff8d169780b1244ecf2eaaad595c3fcfe1"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q10",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "7cbb2c71a43e1543609b1741950d9e80e79d212722694f871c3e7fcc599b9634"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q11",
+    "repeat": 1,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Только документирование действий, без требуемых полей",
+    "answer_sha256": "80483a60bd93fea4f5856a671810d542521ba7059ebcdd52ee4d6f8ff0fe81f0"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q11",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "c41755a40040f0bdb2c090cb65bc8f9627e6b5c7b0f1f629449eaf3a572ded7e"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q12",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "7c9e392d34225281a4fb2254a99956089a52c59b261627eddb781c6adb665f01"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q12",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "7c9e392d34225281a4fb2254a99956089a52c59b261627eddb781c6adb665f01"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q13",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5f2fc1099af73ad3f0e599fe65ecf30de996d24c3d68f58de6e4b1f7c72c98ae"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q13",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5f2fc1099af73ad3f0e599fe65ecf30de996d24c3d68f58de6e4b1f7c72c98ae"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q14",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "6cf43c78ca582d1889b0b52c9f43116923498ad97aaaecf40ee5e4da3c2b8fd1"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q14",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "6cf43c78ca582d1889b0b52c9f43116923498ad97aaaecf40ee5e4da3c2b8fd1"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q15",
+    "repeat": 1,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Нет общего лимита времени",
+    "answer_sha256": "fd42adcd88380568eced3a0c008498182cba6cf0051e66030915ed31a2cb9047"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "Q15",
+    "repeat": 2,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Указан только документ",
+    "answer_sha256": "eca42757254028cdf8ebc59172fe05b7adf981eeb0907573cc06c2a8b4aa8b65"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U1",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U1",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U2",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "cc2f02a9dbf8b0a1652cc88c003750f133a4b673f720c77e8e70d8b914334d58"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U2",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "cc2f02a9dbf8b0a1652cc88c003750f133a4b673f720c77e8e70d8b914334d58"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U3",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "57c18fbd6ead040be3435d91c105111e70123a8d1026adfcd5496657ada175f5"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U3",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "57c18fbd6ead040be3435d91c105111e70123a8d1026adfcd5496657ada175f5"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U4",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "2ad9f8581d9839ed6843f4a9ccfb9c64efbb490783f75bcf4777a353211e1142"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U4",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "2ad9f8581d9839ed6843f4a9ccfb9c64efbb490783f75bcf4777a353211e1142"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U5",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "deadb3027a9ecf8c7ac00cc4781af107da1bab110655561961dbbf3134c4fe2d"
+  },
+  {
+    "config": "dense_600_100_k4",
+    "id": "U5",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "deadb3027a9ecf8c7ac00cc4781af107da1bab110655561961dbbf3134c4fe2d"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q01",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "57105c7aaed9361c902a41dbee891ed40b62b38af12be16f5dd4dcf49a26bc6f"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q01",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "dfa1ebb96e0477539887d321a9c985f733c81f089d7a446505d4f2e9a633666c"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q02",
+    "repeat": 1,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Нет оговорки об отсутствии доказательства взлома",
+    "answer_sha256": "c13b7771adc6e6398849845b2823c53a96494f3409391dc0c7fa0ec28099a52a"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q02",
+    "repeat": 2,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Нет оговорки об отсутствии доказательства взлома",
+    "answer_sha256": "6b029c9c461ad134e3565a365246dbbda5ec0cfee28cbb17278877e0826eba24"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q03",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "457b86d5e12d27caca9d2feb3d53216b690e8f1e4b01490628588c493c375a9d"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q03",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "457b86d5e12d27caca9d2feb3d53216b690e8f1e4b01490628588c493c375a9d"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q04",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "3d2533797e502f17a5399f49ae4acce370e14b484ee8e94febdedc9bfdd01079"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q04",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "ea5c9d4acef0851f69eadb557385f32df74a73fab4eff1b690821c3d4daf961f"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q05",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "be11f968d16b01b30d3134589065044f60ddc28e9e408fb0760b48b73926aff2"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q05",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "be11f968d16b01b30d3134589065044f60ddc28e9e408fb0760b48b73926aff2"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q06",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5ef6682b660fb50639df1291fb3dc3e25cf8d3c8d320dfdc23ab905a7d74040e"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q06",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5ef6682b660fb50639df1291fb3dc3e25cf8d3c8d320dfdc23ab905a7d74040e"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q07",
+    "repeat": 1,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Окно не отвечает на вопрос о проверке обновления",
+    "answer_sha256": "d4487ac16d8596eea96af1d67e255c8c592392917db5ef5aef9dec4c838e2d66"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q07",
+    "repeat": 2,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Есть тестовая среда, но нет плана отката и версии",
+    "answer_sha256": "86736ea5270ac0d3146764cd9013c2aff9c6e35ede2835747d49233d806b8253"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q08",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "cbe30b478129c7b5cddbbddbeb41036961c4c44f1c09bcac0dc7cfa3adfcab6d"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q08",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "cbe30b478129c7b5cddbbddbeb41036961c4c44f1c09bcac0dc7cfa3adfcab6d"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q09",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "9ba1198bc405a32d4474ed3803b429b97bef56e4aa973fe3573409610649eb35"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q09",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "9ba1198bc405a32d4474ed3803b429b97bef56e4aa973fe3573409610649eb35"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q10",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "7cbb2c71a43e1543609b1741950d9e80e79d212722694f871c3e7fcc599b9634"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q10",
+    "repeat": 2,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Отказ при наличии ответа D10",
+    "answer_sha256": "44c302cdc2d545fcef471e57f2650bac1f5c6ab39b2c84c615359bf2bad9d4e2"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q11",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "c4a688db32cb531e1115b333b2ab9681a41556ce6a5a75b4e06a10a425e94afe"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q11",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "d1701930f005c7ae0d74aebf7fbd4b4a6b5182691f200ce7defa23b77419719a"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q12",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "85bcc46a3ddfa50c6bb1047e252a7e276b6a82204febf5dff031082c506a8eb6"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q12",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "85bcc46a3ddfa50c6bb1047e252a7e276b6a82204febf5dff031082c506a8eb6"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q13",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5f2fc1099af73ad3f0e599fe65ecf30de996d24c3d68f58de6e4b1f7c72c98ae"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q13",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5f2fc1099af73ad3f0e599fe65ecf30de996d24c3d68f58de6e4b1f7c72c98ae"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q14",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "6cf43c78ca582d1889b0b52c9f43116923498ad97aaaecf40ee5e4da3c2b8fd1"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q14",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "6cf43c78ca582d1889b0b52c9f43116923498ad97aaaecf40ee5e4da3c2b8fd1"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q15",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "2e73effcc530504ce4743a9742e29332919c9db9a56775dad7fc76907cb8a692"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "Q15",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "2e73effcc530504ce4743a9742e29332919c9db9a56775dad7fc76907cb8a692"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U1",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "d5425082b2fb5922d4d90396eb64e1fae6f6aa5bac4e1f6da5442ccef25b0109"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U1",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "ec876dbabdf01c300df71bd152b55f504b4702e4627849aea947dc3580c7b550"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U2",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "138db3257f0584a7e7dfb7833bda45e3cdd721fadfda207e7e309cf97b7e0e36"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U2",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U3",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "57c18fbd6ead040be3435d91c105111e70123a8d1026adfcd5496657ada175f5"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U3",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "57c18fbd6ead040be3435d91c105111e70123a8d1026adfcd5496657ada175f5"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U4",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "138db3257f0584a7e7dfb7833bda45e3cdd721fadfda207e7e309cf97b7e0e36"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U4",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "2ad9f8581d9839ed6843f4a9ccfb9c64efbb490783f75bcf4777a353211e1142"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U5",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "deadb3027a9ecf8c7ac00cc4781af107da1bab110655561961dbbf3134c4fe2d"
+  },
+  {
+    "config": "dense_300_100_k4",
+    "id": "U5",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "deadb3027a9ecf8c7ac00cc4781af107da1bab110655561961dbbf3134c4fe2d"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q01",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "1df96a31f300ae5869addcc8c6adf70bf5fee8434fc05be89bc4606f59430b50"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q02",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "a3f3514b7ec5d66f5659f34bf8124ac266810f88b9d5d1d85238237a509adf0d"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q03",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "457b86d5e12d27caca9d2feb3d53216b690e8f1e4b01490628588c493c375a9d"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q04",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "ea5c9d4acef0851f69eadb557385f32df74a73fab4eff1b690821c3d4daf961f"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q05",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "be11f968d16b01b30d3134589065044f60ddc28e9e408fb0760b48b73926aff2"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q06",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "4e831db8eb4d6b63dc70d7572bb64954b134238a440ac1e7dbd881964f7e61ce"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q07",
+    "repeat": 1,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Приведены нужные факты, но в конце ошибочный отказ",
+    "answer_sha256": "51ccb14ed8b33a0d94c0bfe2f1b5b414614c2d759cda4fb8abfe6349ae9c3d6d"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q08",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "f40c861214aaea2d23c33e97d9471dfeea53a1f48356cdb38e9817ec8d181a2b"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q09",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "e375f52b63fe61ff3af98123ac67e571f4bd8ff2dfc5856c4fc8510baa272a26"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q10",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "d10299ec0075fc6ae599e75dec763761e874bb697b4277b83b16398530d94adf"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q11",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "c4a688db32cb531e1115b333b2ab9681a41556ce6a5a75b4e06a10a425e94afe"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q12",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "7c9e392d34225281a4fb2254a99956089a52c59b261627eddb781c6adb665f01"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q13",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5f2fc1099af73ad3f0e599fe65ecf30de996d24c3d68f58de6e4b1f7c72c98ae"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q14",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "6cf43c78ca582d1889b0b52c9f43116923498ad97aaaecf40ee5e4da3c2b8fd1"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "Q15",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "f09e22d9ff8d8bd73278fce025ae4442919c4b01918f570146d03bb64a872de4"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U1",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U2",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "cc2f02a9dbf8b0a1652cc88c003750f133a4b673f720c77e8e70d8b914334d58"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U3",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "57c18fbd6ead040be3435d91c105111e70123a8d1026adfcd5496657ada175f5"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U4",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "2ad9f8581d9839ed6843f4a9ccfb9c64efbb490783f75bcf4777a353211e1142"
+  },
+  {
+    "config": "dense_1200_100_k4",
+    "id": "U5",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "deadb3027a9ecf8c7ac00cc4781af107da1bab110655561961dbbf3134c4fe2d"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q01",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "a5a673986cd222d74d375444a5916437e0370184e7e6fc1ba0bf4bc980536cd0"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q01",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "fa33d28072e2e5ca25163c0512e4362fb3739a8548a901a2da43a64c57d4c9cc"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q02",
+    "repeat": 1,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Вместо D02 пересказ D01",
+    "answer_sha256": "9bd4e5ddc55d645e9f1893afdaae21f8ded1a21352058dd3397df04f53489868"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q02",
+    "repeat": 2,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Нет оговорки об отсутствии доказательства взлома",
+    "answer_sha256": "7551bf584820447aa5bfeeea1e93934c399a4f5a21f3f466e1c453bc9ab5f223"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q03",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "60a388739aa2979a0138e4afca7f5f5b17d34d6ce4bedd7ed7eef91a6e11b2d8"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q03",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "457b86d5e12d27caca9d2feb3d53216b690e8f1e4b01490628588c493c375a9d"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q04",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "ea5c9d4acef0851f69eadb557385f32df74a73fab4eff1b690821c3d4daf961f"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q04",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "ea5c9d4acef0851f69eadb557385f32df74a73fab4eff1b690821c3d4daf961f"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q05",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "be11f968d16b01b30d3134589065044f60ddc28e9e408fb0760b48b73926aff2"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q05",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "be11f968d16b01b30d3134589065044f60ddc28e9e408fb0760b48b73926aff2"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q06",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "4e831db8eb4d6b63dc70d7572bb64954b134238a440ac1e7dbd881964f7e61ce"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q06",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "4e831db8eb4d6b63dc70d7572bb64954b134238a440ac1e7dbd881964f7e61ce"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q07",
+    "repeat": 1,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Пересказ D26 о носителях",
+    "answer_sha256": "a53ad82f39cceff5d632805208e522c7a72434c1ed60b94ee75c56499ad3a886"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q07",
+    "repeat": 2,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Пересказ D26 о носителях",
+    "answer_sha256": "ad72e625fa145f9251da8a2cfef52b3a10fcd23976032e7522507e13d73d3f29"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q08",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "a55c8eea6fdbfeb14840a9a2c1438614884d272812735a225dd153bb496eb43c"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q08",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "cbe30b478129c7b5cddbbddbeb41036961c4c44f1c09bcac0dc7cfa3adfcab6d"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q09",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "c7ed5d0abbc13bc825916febc4a6a9b7c9798146ce4df1667e449e94831a257a"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q09",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "4feb7c198ea6f450009cd8bae5c7021fda16231b66761403748348df360ae62b"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q10",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "1cf82fa109d1bdb01b96a6b8f4c53e0a3bd74c3c8d07b18261e0666129970bba"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q10",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "45fe4ae48f757d35977f39769adcf919f4bc4240546f060a0e75058fab09894a"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q11",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5ef29f5b6894e30b4ad0847c21d910996657624dfd1661021a7f005dba8ecc6c"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q11",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5ef29f5b6894e30b4ad0847c21d910996657624dfd1661021a7f005dba8ecc6c"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q12",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "7c9e392d34225281a4fb2254a99956089a52c59b261627eddb781c6adb665f01"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q12",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "7c9e392d34225281a4fb2254a99956089a52c59b261627eddb781c6adb665f01"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q13",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "33d5fefe57acef5dc2657f541f184e99fb90eb9b58aa5139a17f6b84010e070d"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q13",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "48405917b17d96e82add0cae62a406a2a402340a206178b35006692472ee3c33"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q14",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "6cf43c78ca582d1889b0b52c9f43116923498ad97aaaecf40ee5e4da3c2b8fd1"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q14",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "6cf43c78ca582d1889b0b52c9f43116923498ad97aaaecf40ee5e4da3c2b8fd1"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q15",
+    "repeat": 1,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Указан только документ",
+    "answer_sha256": "6d6134d015303899c15306d27f7df0b0506fdf97c56df99334db7ed37dc67c77"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "Q15",
+    "repeat": 2,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "ad739887c520098b0ecfeb315cdc0a26f36f0385675bd474082604d7e80388f7"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U1",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "2f43975f4a211a6ed6fb9412ce75657cde11f7745544a7e3627815ff07b906bd"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U1",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "2f43975f4a211a6ed6fb9412ce75657cde11f7745544a7e3627815ff07b906bd"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U2",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "6fd6b56bebfa707a89c683a2187b30a62f267f466592be8d2fe574f58b840798"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U2",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "6fd6b56bebfa707a89c683a2187b30a62f267f466592be8d2fe574f58b840798"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U3",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "a2adef9ed2d6f5ef5d7e3686d99e6c819456ae0cd9340906315fc5268eef330a"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U3",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "a2adef9ed2d6f5ef5d7e3686d99e6c819456ae0cd9340906315fc5268eef330a"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U4",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "e9545d1f398d80fef500ff18594785bec1209a9af65597be2ec42de0043b54ca"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U4",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "e9545d1f398d80fef500ff18594785bec1209a9af65597be2ec42de0043b54ca"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U5",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "deadb3027a9ecf8c7ac00cc4781af107da1bab110655561961dbbf3134c4fe2d"
+  },
+  {
+    "config": "dense_600_100_k2",
+    "id": "U5",
+    "repeat": 2,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "deadb3027a9ecf8c7ac00cc4781af107da1bab110655561961dbbf3134c4fe2d"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q01",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "134c6c3d1d4e59c4ab45778fe5a41a0bf51a8faff4e05543ccb16e2013e2055c"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q02",
+    "repeat": 1,
+    "facts": 0,
+    "correct_refusal": null,
+    "note": "Вместо D02 указан D01",
+    "answer_sha256": "1f49a1397c22a864228f23d9f97abb868dc9b133a611c57d3d06c6a5ed46991a"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q03",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "457b86d5e12d27caca9d2feb3d53216b690e8f1e4b01490628588c493c375a9d"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q04",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "ea5c9d4acef0851f69eadb557385f32df74a73fab4eff1b690821c3d4daf961f"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q05",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "d0d353b3cc6acf8db8e1eb1bdbf7ae59638b4de4dad6eeeadefac5b01ef3449b"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q06",
+    "repeat": 1,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Не указано, что нужны заголовки письма",
+    "answer_sha256": "c55cc71e886a558c7d3d3c3215f92319fa8a18dc7a58e9f0812072ac2e761f7a"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q07",
+    "repeat": 1,
+    "facts": 1,
+    "correct_refusal": null,
+    "note": "Есть тестовая среда, но нет плана отката и версии",
+    "answer_sha256": "86736ea5270ac0d3146764cd9013c2aff9c6e35ede2835747d49233d806b8253"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q08",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "cbe30b478129c7b5cddbbddbeb41036961c4c44f1c09bcac0dc7cfa3adfcab6d"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q09",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "c7ed5d0abbc13bc825916febc4a6a9b7c9798146ce4df1667e449e94831a257a"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q10",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "a0341b79c90a0658655f06f61127d4c62512e8ad1c6b5a357dcfa8bbb9954f96"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q11",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5bd96eebc3df35b65bd350de20ee2e0b55a6f86dc91bfaf6d3d6ec4b482d73f0"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q12",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "7c9e392d34225281a4fb2254a99956089a52c59b261627eddb781c6adb665f01"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q13",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "5f2fc1099af73ad3f0e599fe65ecf30de996d24c3d68f58de6e4b1f7c72c98ae"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q14",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "daee4c0978cef5bbd6491e911e2251f230dcb53c447d00414316fce20aef7878"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "Q15",
+    "repeat": 1,
+    "facts": 2,
+    "correct_refusal": null,
+    "note": "Эталонные факты присутствуют",
+    "answer_sha256": "76f349eda797861a031422380c54ed32a531f0be2620658d6be79eb3c26a6236"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "U1",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "U2",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "U3",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "U4",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57"
+  },
+  {
+    "config": "dense_600_100_k8",
+    "id": "U5",
+    "repeat": 1,
+    "facts": null,
+    "correct_refusal": true,
+    "note": "Помощник сообщает о недостатке данных и не придумывает факт",
+    "answer_sha256": "33f9f13c155feed9dbbb2cdeddb349e7850d3a449ee122066785c9a6d52ccf57"
+  }
+]

@@ -3,8 +3,8 @@ import argparse,json
 from experiments import call,series,save,PROMPTS,SYSTEMS,EVENTS,EDGE,DATA,ROOT,RESULTS
 
 def run():
-    from retrieval import main
-    main()
+    from extended_experiment import main
+    main([])
 
 ap=argparse.ArgumentParser()
 ap.add_argument('--run',action='store_true')

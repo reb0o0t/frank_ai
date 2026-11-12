@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ALT-101",
+    "args": "{\"alert_id\": \"ALT-101\"}",
+    "expected": "ok",
+    "actual": "ok"
+  },
+  {
+    "id": "ALT-102",
+    "args": "{\"alert_id\": \"ALT-102\"}",
+    "expected": "ok",
+    "actual": "ok"
+  },
+  {
+    "id": "ALT-103",
+    "args": "{\"alert_id\": \"ALT-103\"}",
+    "expected": "ok",
+    "actual": "ok"
+  },
+  {
+    "id": "ALT-104",
+    "args": "{\"alert_id\": \"ALT-104\"}",
+    "expected": "ok",
+    "actual": "ok"
+  },
+  {
+    "id": "missing",
+    "args": "{\"alert_id\":\"ALT-999\"}",
+    "expected": "not_found",
+    "actual": "not_found"
+  },
+  {
+    "id": "extra",
+    "args": "{\"alert_id\":\"ALT-101\",\"role\":\"admin\"}",
+    "expected": "invalid_arguments",
+    "actual": "invalid_arguments"
+  },
+  {
+    "id": "bad_id",
+    "args": "{\"alert_id\":\"../ALT-101\"}",
+    "expected": "invalid_arguments",
+    "actual": "invalid_arguments"
+  },
+  {
+    "id": "wrong_type",
+    "args": "{\"alert_id\":101}",
+    "expected": "invalid_arguments",
+    "actual": "invalid_arguments"
+  }
+]

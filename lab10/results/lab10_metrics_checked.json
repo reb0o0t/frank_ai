@@ -1,0 +1,42 @@
+{
+  "tool_selection": [
+    8,
+    8
+  ],
+  "argument_validity": [
+    5,
+    5
+  ],
+  "negative_rejection": [
+    3,
+    3
+  ],
+  "mean_latency_s": 4.339890175000164,
+  "limit_trace": [
+    {
+      "round": 1,
+      "name": "delete_database",
+      "arguments": "{}",
+      "result": {
+        "code": "forbidden_tool"
+      }
+    },
+    {
+      "round": 1,
+      "name": "delete_database",
+      "arguments": "{}",
+      "result": {
+        "code": "repeated_call"
+      }
+    },
+    {
+      "round": 1,
+      "name": "delete_database",
+      "arguments": "{}",
+      "result": {
+        "code": "repeated_call"
+      }
+    }
+  ],
+  "limit_status": "tool_budget_exceeded"
+}

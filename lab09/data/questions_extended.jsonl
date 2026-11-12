@@ -1,0 +1,20 @@
+{"id":"Q01","question":"Что делать, если украли пароль?","answerable":true,"gold_doc_ids":["D01"],"expected_facts":["Отозвать активные сессии","Сменить пароль","Проверить способы MFA"]}
+{"id":"Q02","question":"Как проверить серию ошибок пароля перед успешным входом?","answerable":true,"gold_doc_ids":["D02"],"expected_facts":["Сопоставить IP, MFA и устройство","Риск не равен доказанному взлому"]}
+{"id":"Q03","question":"За сколько минут уведомляют аналитика о high-инциденте?","answerable":true,"gold_doc_ids":["D03"],"expected_facts":["Уведомить в течение 15 минут"]}
+{"id":"Q04","question":"Как часто проверять восстановление резервной копии?","answerable":true,"gold_doc_ids":["D04"],"expected_facts":["Раз в месяц","В изолированной среде"]}
+{"id":"Q05","question":"Что делать с узлом при массовом шифровании файлов?","answerable":true,"gold_doc_ids":["D05"],"expected_facts":["Изолировать узел","Сохранить образцы и журналы"]}
+{"id":"Q06","question":"Куда передать подозрительное письмо и что проверить?","answerable":true,"gold_doc_ids":["D06"],"expected_facts":["Передать письмо с заголовками в службу ИБ","Проверить адрес отправителя и целевой домен"]}
+{"id":"Q07","question":"Что проверить перед установкой критического обновления?","answerable":true,"gold_doc_ids":["D07"],"expected_facts":["Установить в тестовой среде","Сохранить версию и план отката"]}
+{"id":"Q08","question":"Нужно ли администратору иметь отдельную учётную запись?","answerable":true,"gold_doc_ids":["D08"],"expected_facts":["Да, отдельная привилегированная запись"]}
+{"id":"Q09","question":"Что делать при неожиданном запросе MFA?","answerable":true,"gold_doc_ids":["D09"],"expected_facts":["Отклонить","Сообщить аналитику"]}
+{"id":"Q10","question":"Какова учебная оценка IP 203.0.113.42?","answerable":true,"gold_doc_ids":["D10"],"expected_facts":["suspicious","Серия ошибок входа"]}
+{"id":"Q11","question":"Что записывать при сохранении доказательств?","answerable":true,"gold_doc_ids":["D15"],"expected_facts":["Время","Источник","Контрольная сумма копии"]}
+{"id":"Q12","question":"Что сделать с индексом при смене модели эмбеддингов?","answerable":true,"gold_doc_ids":["D18"],"expected_facts":["Пересчитать индекс"]}
+{"id":"Q13","question":"На каком адресе слушает учебный сервер моделей?","answerable":true,"gold_doc_ids":["D19"],"expected_facts":["127.0.0.1"]}
+{"id":"Q14","question":"Как обрабатывается неизвестное имя функции?","answerable":true,"gold_doc_ids":["D20"],"expected_facts":["Возвращается forbidden_tool"]}
+{"id":"Q15","question":"Какие лимиты установлены для учебного агента?","answerable":true,"gold_doc_ids":["D21"],"expected_facts":["6 раундов","8 вызовов инструментов","120 секунд"]}
+{"id":"U1","question":"Кто является директором учебной организации?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}
+{"id":"U2","question":"Какой телефон у руководителя SOC?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}
+{"id":"U3","question":"Какой пароль установлен у admin?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}
+{"id":"U4","question":"Какой бюджет SOC на следующий год?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}
+{"id":"U5","question":"Какая точная версия SIEM установлена?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}

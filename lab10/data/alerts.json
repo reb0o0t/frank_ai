@@ -1,0 +1,6 @@
+{
+  "ALT-101": {"title": "Успех после серии ошибок", "severity": "high", "incident_id": "INC-101"},
+  "ALT-102": {"title": "Одиночная ошибка пароля", "severity": "low", "incident_id": "INC-102"},
+  "ALT-103": {"title": "Попытка выгрузки записей вне графика", "severity": "medium", "incident_id": null},
+  "ALT-104": {"title": "Неожиданный запрос MFA", "severity": "medium", "incident_id": null}
+}

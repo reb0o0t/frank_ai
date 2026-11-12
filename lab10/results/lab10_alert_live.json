@@ -1,0 +1,51 @@
+{
+  "model": "lab-gemma",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Ты помощник SOC. Для оповещения используй get_alert. Отвечай только по результату функции. Опиши уровень, событие и связанный инцидент."
+    },
+    {
+      "role": "user",
+      "content": "Покажи сведения из оповещения ALT-101."
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning_content": "",
+      "tool_calls": [
+        {
+          "type": "function",
+          "id": "q61Y5qnlGoFKjhczpj6lIoCh3tdcf0C6",
+          "function": {
+            "name": "get_alert",
+            "arguments": "{\"alert_id\":\"ALT-101\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "q61Y5qnlGoFKjhczpj6lIoCh3tdcf0C6",
+      "content": "{\"code\": \"ok\", \"data\": {\"id\": \"ALT-101\", \"title\": \"Успех после серии ошибок\", \"severity\": \"high\", \"incident_id\": \"INC-101\"}}"
+    }
+  ],
+  "trace": [
+    {
+      "function": {
+        "name": "get_alert",
+        "arguments": "{\"alert_id\":\"ALT-101\"}"
+      },
+      "result": {
+        "code": "ok",
+        "data": {
+          "id": "ALT-101",
+          "title": "Успех после серии ошибок",
+          "severity": "high",
+          "incident_id": "INC-101"
+        }
+      }
+    }
+  ],
+  "answer": "Высокий уровень. Событие: Успех после серии ошибок. Связанный инцидент: INC-101."
+}

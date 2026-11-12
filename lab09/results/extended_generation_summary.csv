@@ -1,0 +1,6 @@
+﻿config,n,answerable,unanswerable,fully_correct,average_facts,correct_citations,correct_refusals,context_chars,mean_s,prompt_tokens
+dense_600_100_k4,40,30,10,23,1.667,25,10,1236.3,1.048,527.1
+dense_300_100_k4,40,30,10,25,1.767,27,10,873.1,0.898,424.3
+dense_1200_100_k4,20,15,5,14,1.933,13,5,1236.3,1.073,527.1
+dense_600_100_k2,40,30,10,25,1.7,22,10,585.8,0.88,319.4
+dense_600_100_k8,20,15,5,12,1.733,13,5,2527.4,1.249,940.3

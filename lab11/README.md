@@ -36,17 +36,11 @@ Python 3.12. Gemma 4 E4B Q4_K_M и BGE-M3 Q8_0 в LM Studio; temperature=0, max_
 
 ![График результатов](results/lab11_latency.png)
 
-## Файлы
-
-- src/ - код работы.
-- data/ - запросы и учебные данные.
-- config/ - настройки запуска.
-- results/ - сохранённые ответы, оценки и измерения.
-- report/ - отчёт Word.
+В [lab11_real.json](results/lab11_real.json) можно проследить каждый раунд агента. В [lab11_selftests.csv](results/lab11_selftests.csv) сохранены проверки ограничений.
 
 ## Запуск
 
-Открыть этот каталог, установить зависимости и запустить локальный сервер LM Studio на 127.0.0.1:1234. Использованные имена моделей задаются при загрузке:
+Команды из папки `lab11`. Для запросов нужен запущенный сервер LM Studio.
 
 ```powershell
 python -m pip install -r requirements.txt

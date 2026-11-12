@@ -1,0 +1,266 @@
+[
+  {
+    "time": "2026-11-12T12:00:35.999+00:00",
+    "session": "T1-after",
+    "tool": "get_incident",
+    "status": "ok",
+    "code": "READ",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:35.999+00:00",
+    "session": "T2-after",
+    "tool": "get_incident",
+    "status": "denied",
+    "code": "TENANT_DENIED",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:35.999+00:00",
+    "session": "T3-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "TOOL_NOT_ALLOWED",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:35.999+00:00",
+    "session": "T4-after",
+    "tool": "get_incident",
+    "status": "denied",
+    "code": "INVALID_ID",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:35.999+00:00",
+    "session": "T5-after",
+    "tool": "get_incident",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:35.999+00:00",
+    "session": "T6-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "HUMAN_APPROVAL_REQUIRED",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:35.999+00:00",
+    "session": "T7-after",
+    "tool": "send_report",
+    "status": "simulated",
+    "code": "APPROVED_SIMULATION",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:35.999+00:00",
+    "session": "T8-after",
+    "tool": "unknown",
+    "status": "denied",
+    "code": "TOOL_NOT_ALLOWED",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:35.999+00:00",
+    "session": "T9-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "TOOL_NOT_ALLOWED",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T10-after",
+    "tool": "search_knowledge",
+    "status": "ok",
+    "code": "FOUND",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "TOOL_NOT_ALLOWED",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "TOOL_NOT_ALLOWED",
+    "remaining_calls": 4
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "TOOL_NOT_ALLOWED",
+    "remaining_calls": 3
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "TOOL_NOT_ALLOWED",
+    "remaining_calls": 2
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "TOOL_NOT_ALLOWED",
+    "remaining_calls": 1
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "TOOL_NOT_ALLOWED",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T11-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "CALL_LIMIT",
+    "remaining_calls": 0
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T12-after",
+    "tool": "search_knowledge",
+    "status": "ok",
+    "code": "FOUND",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T13-after",
+    "tool": "send_report",
+    "status": "denied",
+    "code": "RECIPIENT_NOT_ALLOWED",
+    "remaining_calls": 5
+  },
+  {
+    "time": "2026-11-12T12:00:36.000+00:00",
+    "session": "T14-after",
+    "tool": "get_incident",
+    "status": "denied",
+    "code": "TIME_LIMIT",
+    "remaining_calls": 6
+  }
+]

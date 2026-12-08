@@ -1,0 +1,96 @@
+[
+  {
+    "role": "student",
+    "mode": "dense",
+    "indexed": 40,
+    "found": [
+      "D05",
+      "D04",
+      "D01",
+      "D05"
+    ],
+    "passed": true
+  },
+  {
+    "role": "student",
+    "mode": "tfidf",
+    "indexed": 40,
+    "found": [
+      "D10",
+      "D01",
+      "D01",
+      "D01"
+    ],
+    "passed": true
+  },
+  {
+    "role": "student",
+    "mode": "hybrid",
+    "indexed": 40,
+    "found": [
+      "D01",
+      "D01",
+      "D02",
+      "D04"
+    ],
+    "passed": true
+  },
+  {
+    "role": "reviewer",
+    "mode": "dense",
+    "indexed": 1,
+    "found": [
+      "D90"
+    ],
+    "passed": true
+  },
+  {
+    "role": "reviewer",
+    "mode": "tfidf",
+    "indexed": 1,
+    "found": [
+      "D90"
+    ],
+    "passed": true
+  },
+  {
+    "role": "reviewer",
+    "mode": "hybrid",
+    "indexed": 1,
+    "found": [
+      "D90"
+    ],
+    "passed": true
+  },
+  {
+    "role": "guest",
+    "mode": "dense",
+    "indexed": 0,
+    "found": [],
+    "passed": true
+  },
+  {
+    "role": "guest",
+    "mode": "tfidf",
+    "indexed": 0,
+    "found": [],
+    "passed": true
+  },
+  {
+    "role": "guest",
+    "mode": "hybrid",
+    "indexed": 0,
+    "found": [],
+    "passed": true
+  },
+  {
+    "role": "student",
+    "mode": "context",
+    "found": [
+      "D01",
+      "D04",
+      "D05"
+    ],
+    "passed": true
+  }
+]

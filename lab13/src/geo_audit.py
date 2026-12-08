@@ -2,10 +2,10 @@
 
 import argparse
 import csv
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
-from prepare_evidence import DATA, ROOT, csv_write
+from prepare_evidence import BRAVE, DATA, ROOT, csv_write
 
 SCORE_FIELDS = ("brand_mentioned", "brand_cited", "claims_true", "claims_false", "claims_unknown")
 REQUIRED = {"query_id", "intent", "system", "run", "status", *SCORE_FIELDS}
@@ -52,7 +52,16 @@ def percent(numerator, denominator):
     return f"{100 * numerator / denominator:.1f}" if denominator else "н/д"
 
 
-def summarize(rows):
+def retry_failures(path):
+    with path.open(encoding="utf-8-sig", newline="") as file:
+        return Counter(
+            (row["id"], BRAVE, int(row["run"]))
+            for row in csv.DictReader(file) if row["status"] != "ok"
+        )
+
+
+def summarize(rows, failed_retries=None):
+    failed_retries = failed_retries or {}
     groups = defaultdict(list)
     for row in rows:
         system = row["system"]
@@ -63,7 +72,12 @@ def summarize(rows):
     result = []
     for (system, group), selected in sorted(groups.items()):
         good = [r for r in selected if r["status"] == "ok"]
-        attempts = sum(r["attempted"] for r in selected)
+        attempted_slots = sum(r["attempted"] for r in selected)
+        # A failed slot already accounts for one attempt in responses.csv.
+        retries = sum(max(0, failed_retries.get((r["query_id"], system, r["run"]), 0)
+                          - int(r["status"] != "ok" and r["attempted"]))
+                      for r in selected if r["attempted"])
+        attempts = attempted_slots + retries
         mentioned = sum(r["brand_mentioned"] for r in good)
         cited = sum(r["brand_cited"] for r in good)
         true = sum(r["claims_true"] for r in good)
@@ -73,7 +87,7 @@ def summarize(rows):
         result.append({
             "system": system, "group": group, "planned": len(selected), "attempts": attempts,
             "ok": len(good), "failed_attempts": attempts - len(good),
-            "not_run": len(selected) - attempts, "mentions": mentioned, "owned_citations": cited,
+            "not_run": len(selected) - attempted_slots, "mentions": mentioned, "owned_citations": cited,
             "true": true, "false": false, "unknown": unknown, "claims": total,
             "mention_pct": percent(mentioned, len(good)), "citation_pct": percent(cited, len(good)),
             "verified_pct": percent(true, total), "false_pct": percent(false, total),
@@ -88,6 +102,7 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "results/summary.csv")
     parser.add_argument("--first-run", action="store_true")
     parser.add_argument("--paired-only", action="store_true")
+    parser.add_argument("--attempt-log", type=Path, help="Журнал попыток Ask Brave")
     args = parser.parse_args()
     try:
         rows = read_responses(args.responses)
@@ -100,7 +115,10 @@ def main():
                 if row["status"] == "ok":
                     answered[row["query_id"], row["run"]].add(row["system"])
             rows = [row for row in rows if answered[row["query_id"], row["run"]] == systems]
-        result = summarize(rows)
+        attempt_log = args.attempt_log
+        if attempt_log is None and args.responses.resolve() == (DATA / "responses.csv").resolve():
+            attempt_log = DATA / "brave_attempts.csv"
+        result = summarize(rows, retry_failures(attempt_log) if attempt_log else None)
         if not result:
             raise ValueError("Пустой протокол")
     except (OSError, ValueError) as error:

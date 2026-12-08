@@ -51,6 +51,15 @@ class AuditTests(unittest.TestCase):
         total = next(r for r in summarize(self.load(rows=FIXTURE[-1:])) if r["group"] == "ИТОГО")
         self.assertEqual((total["mention_pct"], total["verified_pct"]), ("н/д", "н/д"))
 
+    def test_retry_counts_towards_attempts(self):
+        failures = {("N01", "Поиск_A", 1): 1, ("I01", "Поиск_B", 1): 1}
+        totals = {r["system"]: r for r in summarize(self.load(), failures)
+                  if r["group"] == "ИТОГО"}
+        self.assertEqual((totals["Поиск_A"]["attempts"], totals["Поиск_A"]["failed_attempts"],
+                          totals["Поиск_A"]["completion_pct"], totals["Поиск_A"]["not_run"]),
+                         (4, 1, "75.0", 0))
+        self.assertEqual(totals["Поиск_B"]["failed_attempts"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

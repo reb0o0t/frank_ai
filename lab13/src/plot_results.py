@@ -6,7 +6,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from label_responses import read
-from prepare_evidence import BRAVE, DATA, GEMMA, ROOT
+from prepare_evidence import BRAVE, GEMMA, ROOT
 
 RESULTS = ROOT / "results"
 CHARTS = RESULTS / "charts"
@@ -54,14 +54,10 @@ def main():
 
     fig, ax = plt.subplots(figsize=(7.6, 2.6))
     left = [0, 0]
-    attempt_log = DATA / "brave_attempts.csv"
-    failed = sum(r["status"] != "ok" for r in read(attempt_log)) if attempt_log.exists() else None
     for field, label, color in [("ok", "Ответ получен", "#315f85"),
                                 ("failed_attempts", "Сбой", "#a34943"),
                                 ("not_run", "Не отправлен", "#8d8e91")]:
         widths = [int(r[field]) for r in totals]
-        if field == "failed_attempts" and failed is not None:
-            widths[0] = failed
         if not any(widths):
             continue
         bars = ax.barh(SYSTEMS, widths, left=left, label=label, color=color)

@@ -75,7 +75,7 @@ def search_all(questions):
 def generate(job):
     row, repeat = job
     query = row["query"]
-    hits = row["results"]
+    hits = [doc for doc in row["results"] if doc.get("acl") == "student"]
     context = "\n\n".join(f'[{doc["doc_id"]}] {doc["text"]}' for doc in hits)
     prompt = f'Документы:\n{context}\n\nВопрос: {query["question"]}'
     response = call("lab-qwen", prompt, system=PROMPT, temperature=0.2, max_tokens=180)
